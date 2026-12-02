@@ -3,6 +3,6 @@
 Generated game data for the Muster list builder, downloaded by the apps to update their datasheets, points, wargear, rules and stratagems without a reinstall.
 Built from [BSData/wh40k-11e](https://github.com/BSData/wh40k-11e) and Wahapedia's data export (stratagem names, costs and timing only). Do not edit by hand: every file is replaced on each update.
 
-Data version `e5a5ae6-7d744b2d`, built 2026-11-25T00:48:33.868Z.
+Data version `e5a5ae6-c2db231c`, built 2026-12-02T22:28:25.043Z.
 
 Unofficial fan project, free and non-commercial. Not affiliated with, endorsed or sponsored by Games Workshop. Warhammer 40,000 and related names are trademarks of Games Workshop Limited.

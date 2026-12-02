@@ -8013,7 +8013,22 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "caps": [
+        {
+          "name": "Long-las",
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ],
+          "modelNames": [
+            "Recon Trooper w/ Long-las"
+          ]
+        }
+      ]
     },
     {
       "id": "a2aa-7688-dcb1-4132",
@@ -8463,6 +8478,47 @@
         "strike-force": 6,
         "onslaught": 6
       },
+      "caps": [
+        {
+          "name": "Shock Trooper",
+          "modelNames": [
+            "Shock Trooper"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 9
+            }
+          ]
+        },
+        {
+          "name": "Shock Trooper w/ Vox Caster",
+          "modelNames": [
+            "Shock Trooper w/ Vox Caster"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Shock Trooper Sergeant",
+          "modelNames": [
+            "Shock Trooper Sergeant"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        }
+      ],
       "bodyguard": {
         "maxLeaders": 2
       }
@@ -10288,6 +10344,60 @@
         "strike-force": 6,
         "onslaught": 6
       },
+      "caps": [
+        {
+          "name": "Jungle Fighter Sergeant",
+          "modelNames": [
+            "Jungle Fighter Sergeant"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Jungle Fighter w/ Vox-caster",
+          "modelNames": [
+            "Jungle Fighter w/ Vox-caster"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Jungle Fighter w/ Flamer",
+          "modelNames": [
+            "Jungle Fighter w/ Flamer"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 2
+            }
+          ]
+        },
+        {
+          "name": "Jungle Fighter",
+          "modelNames": [
+            "Jungle Fighter"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 9
+            }
+          ]
+        }
+      ],
       "bodyguard": {
         "maxLeaders": 2
       },
@@ -14045,6 +14155,125 @@
         "strike-force": 6,
         "onslaught": 6
       },
+      "caps": [
+        {
+          "name": "Death Korps Trooper",
+          "modelNames": [
+            "Death Korps Trooper"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 9
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Death Korps medi-pack",
+          "modelNames": [
+            "Death Korps Trooper w/ Death Korps medi-pack"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Vox-caster",
+          "modelNames": [
+            "Death Korps Trooper w/ Vox-caster"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Flamer",
+          "modelNames": [
+            "Death Korps Trooper w/ Flamer"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Grenade launcher",
+          "modelNames": [
+            "Death Korps Trooper w/ Grenade launcher"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Long-las",
+          "modelNames": [
+            "Death Korps Trooper w/ Long-las"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Meltagun",
+          "modelNames": [
+            "Death Korps Trooper w/ Meltagun"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Plasma gun",
+          "modelNames": [
+            "Death Korps Trooper w/ Plasma gun"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Watchmaster",
+          "modelNames": [
+            "Death Korps Watchmaster"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        }
+      ],
       "bodyguard": {
         "maxLeaders": 2
       },

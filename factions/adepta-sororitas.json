@@ -2631,6 +2631,73 @@
         "strike-force": 6,
         "onslaught": 6
       },
+      "caps": [
+        {
+          "name": "Deathwatch Veteran w/ stalker bolt rifle",
+          "modelNames": [
+            "Deathwatch Veteran w/ stalker bolt rifle"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Deathwatch Veteran w/ heavy thunder hammer",
+          "modelNames": [
+            "Deathwatch Veteran w/ heavy thunder hammer"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Deathwatch Veteran w/ carbine",
+          "modelNames": [
+            "Deathwatch Veteran w/ carbine"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Gravis Veteran w/ infernus heavy bolter",
+          "modelNames": [
+            "Gravis Veteran w/ infernus heavy bolter"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Deathwatch Veteran w/ xenophase blade",
+          "modelNames": [
+            "Deathwatch Veteran w/ xenophase blade"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 0
+            }
+          ]
+        }
+      ],
       "selfEffects": [
         {
           "rule": "Death to the Alien",

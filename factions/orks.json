@@ -6336,6 +6336,34 @@
         "strike-force": 3,
         "onslaught": 3
       },
+      "caps": [
+        {
+          "name": "Burna Boy",
+          "modelNames": [
+            "Burna Boy"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 4
+            }
+          ]
+        },
+        {
+          "name": "Spanner",
+          "modelNames": [
+            "Spanner"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        }
+      ],
       "selfEffects": [
         {
           "rule": "Pyromaniaks",
@@ -14764,6 +14792,34 @@
         {
           "fromCopy": 3,
           "points": 10
+        }
+      ],
+      "caps": [
+        {
+          "name": "Spanner",
+          "modelNames": [
+            "Spanner"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Loota",
+          "modelNames": [
+            "Loota"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 4
+            }
+          ]
         }
       ],
       "selfEffects": [

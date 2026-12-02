@@ -8585,6 +8585,55 @@
           "weaponIds": [
             "32bc-0724-a7cf-f17c"
           ]
+        },
+        {
+          "name": "Power fist",
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 3
+            },
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 6
+            }
+          ],
+          "weaponIds": [
+            "a1b4-80b4-e85e-96ec"
+          ]
+        },
+        {
+          "name": "Chainfist",
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 1
+            },
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 2
+            }
+          ],
+          "weaponIds": [
+            "d2a3-be7e-4ec8-f9f6"
+          ]
+        },
+        {
+          "name": "Paired accursed weapons",
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 1
+            }
+          ],
+          "modelNames": [
+            "Paired accursed weapons"
+          ]
         }
       ],
       "selfEffects": [
@@ -14083,6 +14132,19 @@
           ],
           "choiceIds": [
             "f61d-cf3f-4520-12ae"
+          ]
+        },
+        {
+          "name": "Mauler chainblade",
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 19,
+              "max": 1
+            }
+          ],
+          "modelNames": [
+            "Jakhal w/ mauler chainblade"
           ]
         }
       ]

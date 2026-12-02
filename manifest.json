@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "e5a5ae6-7d744b2d",
-  "date": "2026-11-25T00:48:33.868Z",
+  "dataVersion": "e5a5ae6-c2db231c",
+  "date": "2026-12-02T22:28:25.043Z",
   "source": {
     "repo": "BSData/wh40k-11e",
     "commit": "e5a5ae69b9104f703d4e52833e514e8461d65676"
@@ -11,25 +11,25 @@
       "id": "adepta-sororitas",
       "name": "Adepta Sororitas",
       "file": "factions/adepta-sororitas.json",
-      "sha256": "2f22dbc480432b85e5b5facb67f3d1494da16ffffecba66ab8be9a3a3adfe760",
+      "sha256": "fd2dfab711259534be02db254d16b58b6e84c6f60303aab232333cf0c026358e",
       "units": 112,
-      "sourceSha256": "6cbb234b1c752638c3fd207ee59b69b1d4630696f2c014d729a7f2984fe8341c"
+      "sourceSha256": "f2505634f7b9a979020932519daf66575daff511830849bd8fefdf4761745e57"
     },
     {
       "id": "adeptus-custodes",
       "name": "Adeptus Custodes",
       "file": "factions/adeptus-custodes.json",
-      "sha256": "ccf3343f054b0d5c03e31744cbe63f9dfc1fbb26d8c9783621a9ebcc43d38348",
+      "sha256": "633685a639a701a2c1e2687ea7677dbbf1dc3b38b9b8f63d49bc325de5942879",
       "units": 110,
-      "sourceSha256": "e18eaef8e0804a0fae8ff2153035268b105c34effd1d06ac8c5e71e456a4a372"
+      "sourceSha256": "5879e953993b350bc3e09a732f36f2f3299edcb1c3f9c0ccffeca3e81e3dbc7a"
     },
     {
       "id": "adeptus-mechanicus",
       "name": "Adeptus Mechanicus",
       "file": "factions/adeptus-mechanicus.json",
-      "sha256": "b3319f3aa1cfcab587741df4f29b2ace221467a345785ffae2f0ae6b27b7554e",
+      "sha256": "3912dce2704b36825bbf99b2bbf1c657bd3e129efd22be0c0d25e42267805d25",
       "units": 112,
-      "sourceSha256": "e0a98f9ccec142e6f80f96b43dae227d6d17d28f2ae75361124563295defcc4b"
+      "sourceSha256": "4524aed20f213968d912910363242ee594b0261d4e586510e3ff8fe3079ead69"
     },
     {
       "id": "craftworlds",
@@ -43,33 +43,33 @@
       "id": "agents-of-the-imperium",
       "name": "Agents of the Imperium",
       "file": "factions/agents-of-the-imperium.json",
-      "sha256": "46d27c4f402f6ce7bf07ac07bebf9b89b538b35a2eaf9c51de0a4b59555421d5",
+      "sha256": "9b1629d29df3549b9c9f9787a01893ecae147721f18ae3ed016e3353b62de1a2",
       "units": 94,
-      "sourceSha256": "cf883f0d052ab9abb367919f748c50f56cd386ad9a877e609bba7d4da2f7fd7b"
+      "sourceSha256": "aa9a93a83decfc2ae89610965b1d0cb19a2a5ee1109f93473b15d5d92a067fcd"
     },
     {
       "id": "astra-militarum",
       "name": "Astra Militarum",
       "file": "factions/astra-militarum.json",
-      "sha256": "e391332944bcf594ca7ef576aca1b187a2da24ac6b097fd8422e6f4e7269231c",
+      "sha256": "46f4369ca8e4b68a5ed09bf080757c061f0c68de0381d9d99d78f25c002e2d65",
       "units": 209,
-      "sourceSha256": "e37cb97c8993d5629d7c291b17a5b41b7d967e69a14984d2e8c7b93500e778aa"
+      "sourceSha256": "412170da62552b12439aed50bc437175d6ad6fa0e0e87965fc951898bf8b2e0f"
     },
     {
       "id": "black-templars",
       "name": "Black Templars",
       "file": "factions/black-templars.json",
-      "sha256": "c9d1d6084f387cce2a822092c54f955462fe9ba0f31e8b7843f026191c934a14",
+      "sha256": "33f0e2c1898ff9e04b6175c299d2537bb0f4f82b6bf9ae2c394196e6096eed35",
       "units": 117,
-      "sourceSha256": "3c4b8ab754a82740e20320f1570329376337052237d989be13477cfb0981201b"
+      "sourceSha256": "8f1cfe8d41d62ef90308cc57b8a4e9436bcc88d7b878c973b9bddde8139e2c98"
     },
     {
       "id": "blood-angels",
       "name": "Blood Angels",
       "file": "factions/blood-angels.json",
-      "sha256": "f6f9f1d115028b8ad2cd85d760319319f3b75bc0329553369ed22067f0514c55",
+      "sha256": "9cd002f89db809512624ad5c18e7c571f37f8279319b2019cafa7793874646bd",
       "units": 207,
-      "sourceSha256": "2a54ff570e4f6f0ced3d67e8e2a506e6b278d721d8b04155cc68a88da706c84b"
+      "sourceSha256": "7f1388c03ca2bdf3747a1d4d1bd0134e4aa392415c566ab6f2b1f8c82e525822"
     },
     {
       "id": "chaos-daemons",
@@ -91,17 +91,17 @@
       "id": "chaos-space-marines",
       "name": "Chaos Space Marines",
       "file": "factions/chaos-space-marines.json",
-      "sha256": "17153f377a358d3544b4d475165ef92f7031b0ac29b1b96c63863f2133510539",
+      "sha256": "fc17b1c7b77a63379c4a539338b94c8333f2a0d560d58df7780c9ebd992c362d",
       "units": 194,
-      "sourceSha256": "3f79e3cd8dff0d3511599d9112702f3867b9c56f7df1da4e74a077a52ddafc56"
+      "sourceSha256": "0a9951feb6b77a59a05fda156a607b2827e2cb9aa79a634f4410b1467304364f"
     },
     {
       "id": "dark-angels",
       "name": "Dark Angels",
       "file": "factions/dark-angels.json",
-      "sha256": "d8c8b6914e36357860226dbbabe7c489141b71f7d5087138ed6e14c8508b9584",
+      "sha256": "4d417a13ddd49eb151699d56922a8b8bf784100920aa914158cd0bea4e85479d",
       "units": 199,
-      "sourceSha256": "355a18b8de92f1cc7d9e95098514de64d009d8287196755dae4f93ab78f4fa73"
+      "sourceSha256": "3ab4264f0a4d6f78141596b131be9f82967a1d5b5253fa36119a0c575a4b746a"
     },
     {
       "id": "death-guard",
@@ -115,9 +115,9 @@
       "id": "deathwatch",
       "name": "Deathwatch",
       "file": "factions/deathwatch.json",
-      "sha256": "ffe970d3eec309b9fffc9e28e23b91ed2fbe19355ef8c774c428b4d280ae9402",
+      "sha256": "dc0366c31c03d9161ba4b83d0f3a05302bc3cc760fb32e21153e33de5c80608d",
       "units": 108,
-      "sourceSha256": "e93c014add1e60864d5320a988bafe0c44f614070f135b2fbb887ea978053bb6"
+      "sourceSha256": "2a8d8efae6e45b3ea01ee3ffb3e9a63dd33dbeb78a6f75d737cc05e978750674"
     },
     {
       "id": "drukhari",
@@ -139,41 +139,41 @@
       "id": "genestealer-cults",
       "name": "Genestealer Cults",
       "file": "factions/genestealer-cults.json",
-      "sha256": "ab07a5df17c39bf3a7413217b8cb1fe69aa21fe81be2ffe34035859bb5c4b754",
+      "sha256": "5df4555bcc35d16ddc8b781b4cd3c33e3bab8ba2e340edd3b49fae0eb363b898",
       "units": 118,
-      "sourceSha256": "f1a45cc2b94bda67714832954ab4cdd889ded526be7a80357e3cc677c4bf2fb0"
+      "sourceSha256": "307c070e86cde131f8c49543e40be4f2c3e5425c129b6aca8ad94a3fab6efd06"
     },
     {
       "id": "grey-knights",
       "name": "Grey Knights",
       "file": "factions/grey-knights.json",
-      "sha256": "34eca8f71793b4aaec0a052837ddcbe99ce607ad165cbb2522ddb5ef96d97ef7",
+      "sha256": "e6d64c7a02b4df608693b707eed87a8f49918fc18d94322eb509ffe4f0e99d1a",
       "units": 128,
-      "sourceSha256": "0559c5c3f3bada2f41a63c2be3b581ef069be780d7cec1fcad67b3d5d88b8725"
+      "sourceSha256": "1c662c7385c5c205b0a9c0d1cd42111f2c116dcdf8aa84df76d83351f49bd1eb"
     },
     {
       "id": "imperial-fists",
       "name": "Imperial Fists",
       "file": "factions/imperial-fists.json",
-      "sha256": "1fda4d202b4f495db0cb5d20f9dd6ad23e2072e723eff5f5125259b32267bc9d",
+      "sha256": "a3338070602bb14290e39171c5fe8077327cf120b66762ea67c165aa93215950",
       "units": 163,
-      "sourceSha256": "613c7a570fff2a0cb2d8bb87fe95a3876b631dbbbf52037461b4d79765ec78de"
+      "sourceSha256": "86890df6348e0d20b7c897964c4c1c1801fd9b25ebad423eb4ab2a189122de4c"
     },
     {
       "id": "imperial-knights",
       "name": "Imperial Knights",
       "file": "factions/imperial-knights.json",
-      "sha256": "95dff211922df8d389793430fd8575cbca624754909912b0372be17b8dd6b078",
+      "sha256": "a2f367c8c1feabe0ddff8f330ce54aabf875bfd2259a1c469802116c1dd8ad63",
       "units": 76,
-      "sourceSha256": "2442ae703e1748e2b49c23150834f97f6cd4fe650d551e401c0deb560deecc85"
+      "sourceSha256": "fb3b9639ed0326aa9857e58630ccec6d5771c39cfc02624cf02ddd30c7d5ab85"
     },
     {
       "id": "iron-hands",
       "name": "Iron Hands",
       "file": "factions/iron-hands.json",
-      "sha256": "62fd97e84057836c842ea1289ed625d702fce8b10fa52a7377cc2c20ff303826",
+      "sha256": "a90326162aba44b1e3a89c67f204d8420b004b47c8440c0a2d33fcc8f31b5d6c",
       "units": 185,
-      "sourceSha256": "40172b91ea8526e1a01371695305cfcee5b03ba9f6bfff78b3bdcf1ad6381dd7"
+      "sourceSha256": "a5eb56079ef59f6a4e97ed26fbbf869be0e8724e88636be375e3e3f3ad8cb36c"
     },
     {
       "id": "leagues-of-votann",
@@ -195,49 +195,49 @@
       "id": "orks",
       "name": "Orks",
       "file": "factions/orks.json",
-      "sha256": "fca5eb583cb2a0c9af6197157c228046f236d91e6e339f806fa0246f8b53cbe4",
+      "sha256": "47089414f64c99ff85b021a552ac674d63fa5df1afe134930cfd8e5a3a9e66f7",
       "units": 96,
-      "sourceSha256": "0d25b3c829b0c7e4288705cdd787e9dbe8e0513e1d8eef67bb934f1d44afba53"
+      "sourceSha256": "6c0546107a88864364c7bf2966630d29c5e765cde3e79ebea274580662a8f6d4"
     },
     {
       "id": "raven-guard",
       "name": "Raven Guard",
       "file": "factions/raven-guard.json",
-      "sha256": "5beb98e5d5be83b9f6dc3c3bbdda478e53928d7ddddcd2745c94ef9adf731e59",
+      "sha256": "6a61ff24754ff94aa287f0ed08cc68b4500740438d69c5720c2fceb39a63a4d7",
       "units": 185,
-      "sourceSha256": "f446c65dd07597abed29c5637c0fa3d277b78a1b9f6023a36c8c2168dac6cace"
+      "sourceSha256": "7085ba16a7f8c54ed51b8b79f803aae85cd0e3e64e319ef8eb44ac18381baee5"
     },
     {
       "id": "salamanders",
       "name": "Salamanders",
       "file": "factions/salamanders.json",
-      "sha256": "ed9254980135ad0ff73ae00ee3e03de6227c94a2a99ba9ae4cf0e3cd63f838e3",
+      "sha256": "8ff7a4ea31a05409e29d2c45ff45913d30902ebd59263689243fb2046866110d",
       "units": 163,
-      "sourceSha256": "9e1409090795b40a249597d7efbaf002a42470c410af2925fcd3ceb5ffeb9b10"
+      "sourceSha256": "4e966f38cefe14a8bf0182e1133975f7872ce5a7f7058f12fcb8914acc88ff6b"
     },
     {
       "id": "space-marines",
       "name": "Space Marines",
       "file": "factions/space-marines.json",
-      "sha256": "d3ee059eec53ed75fa91f6a716a16c18ef46262d7e61c7df4de39996542661cc",
+      "sha256": "583c050f02bfd78a8f6da76270099325e93a10ceb121e6053edbbe1dd9adbb82",
       "units": 183,
-      "sourceSha256": "84e965be8068dc93b57613ec6f72719aae762dc4ef991c5919ec4c590cf8857c"
+      "sourceSha256": "fe4b1546ce537fd0e740a478360ebc6c16b261d47be9396ed2c7636ad4453c0a"
     },
     {
       "id": "space-wolves",
       "name": "Space Wolves",
       "file": "factions/space-wolves.json",
-      "sha256": "5d817d300e08de74035c5eb7470ccc31d99e41353e1ed7f5051d69f9eb800f4c",
+      "sha256": "7930e9ef53b120251d83a19e97c43bf6c2fc342d44575f660aa4dac750e54af4",
       "units": 220,
-      "sourceSha256": "57266c475641e91847692e20af23941e317bba2870aa1cb0f8c3c9494509d092"
+      "sourceSha256": "4872b01b30f1812fb8065e67201ad81647b5c4a6ce23d8018d351c4e8d24a0fb"
     },
     {
       "id": "tau-empire",
       "name": "T'au Empire",
       "file": "factions/tau-empire.json",
-      "sha256": "2578c76f51b27c3ba80f8f3b93fa3d46dec72ab690e796453e65d1effd022427",
+      "sha256": "e23a757f514e8b435e087c95fb3419924f92cd428490aa7c6075ea97bfb52cf4",
       "units": 89,
-      "sourceSha256": "5df47cd7aaf82f991b53184cc6418964fa83591449b423f99c9cb9cb61564103"
+      "sourceSha256": "b46d042c8d6c21acb32cceda654b5b088ce245aa52eac87d9edd57ec15f1b4f0"
     },
     {
       "id": "thousand-sons",
@@ -259,25 +259,25 @@
       "id": "ultramarines",
       "name": "Ultramarines",
       "file": "factions/ultramarines.json",
-      "sha256": "d877f37006a1df8063c600a836dede914608b97babfc9cc55679e47434a84446",
+      "sha256": "81cdc9fcbdfb5ab46dddeea1392459bd7304543f0056a4f52305fcd642b3862d",
       "units": 191,
-      "sourceSha256": "d8b6462e6e226543babe895234688c1cf30abc027635f810b9d8a84467756d47"
+      "sourceSha256": "06dd98d15541cd63f152c8a955db6bdfcf96e9740f51d4aecffece6e5d1cd3cc"
     },
     {
       "id": "white-scars",
       "name": "White Scars",
       "file": "factions/white-scars.json",
-      "sha256": "b2ac34e5c815d14ef7be2d9e6484d7c719211c1a6cc70374ee107f4d51a06d65",
+      "sha256": "1bf7bcbe9be43b91e4f46fc0220f7cb407451d5892ff72f9fd35186634cc97fc",
       "units": 185,
-      "sourceSha256": "a4a1171b0d43aa449a65907f9e8d105425ca99afb27f614576ea91bd9dbcd8ec"
+      "sourceSha256": "3e537415294e95e5f527a531a99da2ce46ca53a1f844bae3a452ab52a8003f3b"
     },
     {
       "id": "world-eaters",
       "name": "World Eaters",
       "file": "factions/world-eaters.json",
-      "sha256": "a770229d6d0ba7186776a1ad01f4b7b7114630a68e48bd18d73fbfa25f433425",
+      "sha256": "42b5e97f926dc75cb1a182249edea3f72d988ec132dac748a5cac4c765a142bc",
       "units": 94,
-      "sourceSha256": "eebbf907638b1cfc76a06560709ddb59372712f58ab921a60aba6df237ad8171"
+      "sourceSha256": "b160e5c7a77249e15789b5db6b64c85b7cbf6753a5d8110fef2c550bc785e4c4"
     }
   ],
   "missions": {

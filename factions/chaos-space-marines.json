@@ -22356,6 +22356,26 @@
           ]
         }
       ],
+      "caps": [
+        {
+          "name": "Wargear",
+          "max": [
+            {
+              "minModels": 1,
+              "maxModels": 1,
+              "max": 2
+            }
+          ],
+          "choiceIds": [
+            "5ae6-2c26-117e-8a32",
+            "7b6b-9435-bb38-51ee",
+            "4998-ae39-3bd5-add6",
+            "dd7f-beb3-c302-34d9",
+            "d411-517e-a040-101c",
+            "da2d-eb79-dbff-59f9"
+          ]
+        }
+      ],
       "selfEffects": [
         {
           "rule": "Damaged: 1-4 wounds remaining",
@@ -44809,7 +44829,61 @@
         "incursion": 4,
         "strike-force": 6,
         "onslaught": 6
-      }
+      },
+      "caps": [
+        {
+          "name": "Plague Marine w/ bubotic weapons",
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 2
+            }
+          ],
+          "modelNames": [
+            "Plague Marine w/ bubotic weapons"
+          ]
+        },
+        {
+          "name": "Plague Marine w/ heavy plague weapon",
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 2
+            }
+          ],
+          "modelNames": [
+            "Plague Marine w/ heavy plague weapon"
+          ]
+        },
+        {
+          "name": "Plague Marine w/ blight launcher",
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 1
+            }
+          ],
+          "modelNames": [
+            "Plague Marine w/ blight launcher"
+          ]
+        },
+        {
+          "name": "Plague Marine w/ plague spewer",
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 1
+            }
+          ],
+          "modelNames": [
+            "Plague Marine w/ plague spewer"
+          ]
+        }
+      ]
     },
     {
       "id": "a5c9-6285-af1e-3cc3",

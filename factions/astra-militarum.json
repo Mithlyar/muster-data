@@ -3063,6 +3063,73 @@
         "strike-force": 6,
         "onslaught": 6
       },
+      "caps": [
+        {
+          "name": "Deathwatch Veteran w/ stalker bolt rifle",
+          "modelNames": [
+            "Deathwatch Veteran w/ stalker bolt rifle"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Deathwatch Veteran w/ heavy thunder hammer",
+          "modelNames": [
+            "Deathwatch Veteran w/ heavy thunder hammer"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Deathwatch Veteran w/ carbine",
+          "modelNames": [
+            "Deathwatch Veteran w/ carbine"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Gravis Veteran w/ infernus heavy bolter",
+          "modelNames": [
+            "Gravis Veteran w/ infernus heavy bolter"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Deathwatch Veteran w/ xenophase blade",
+          "modelNames": [
+            "Deathwatch Veteran w/ xenophase blade"
+          ],
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 5,
+              "max": 0
+            }
+          ]
+        }
+      ],
       "selfEffects": [
         {
           "rule": "Death to the Alien",
@@ -10836,7 +10903,22 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "caps": [
+        {
+          "name": "Long-las",
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ],
+          "modelNames": [
+            "Recon Trooper w/ Long-las"
+          ]
+        }
+      ]
     },
     {
       "id": "a2aa-7688-dcb1-4132",
@@ -11283,6 +11365,47 @@
         "strike-force": 6,
         "onslaught": 6
       },
+      "caps": [
+        {
+          "name": "Shock Trooper",
+          "modelNames": [
+            "Shock Trooper"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 9
+            }
+          ]
+        },
+        {
+          "name": "Shock Trooper w/ Vox Caster",
+          "modelNames": [
+            "Shock Trooper w/ Vox Caster"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Shock Trooper Sergeant",
+          "modelNames": [
+            "Shock Trooper Sergeant"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        }
+      ],
       "bodyguard": {
         "maxLeaders": 2
       }
@@ -13495,6 +13618,60 @@
         "strike-force": 6,
         "onslaught": 6
       },
+      "caps": [
+        {
+          "name": "Jungle Fighter Sergeant",
+          "modelNames": [
+            "Jungle Fighter Sergeant"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Jungle Fighter w/ Vox-caster",
+          "modelNames": [
+            "Jungle Fighter w/ Vox-caster"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Jungle Fighter w/ Flamer",
+          "modelNames": [
+            "Jungle Fighter w/ Flamer"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 2
+            }
+          ]
+        },
+        {
+          "name": "Jungle Fighter",
+          "modelNames": [
+            "Jungle Fighter"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 9
+            }
+          ]
+        }
+      ],
       "bodyguard": {
         "maxLeaders": 2
       },
@@ -18149,6 +18326,21 @@
         "strike-force": 3,
         "onslaught": 3
       },
+      "caps": [
+        {
+          "name": "Grenadier",
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 9
+            }
+          ],
+          "modelNames": [
+            "Grenadier"
+          ]
+        }
+      ],
       "bodyguard": {
         "leadersOf": [
           {
@@ -18772,6 +18964,125 @@
         "strike-force": 6,
         "onslaught": 6
       },
+      "caps": [
+        {
+          "name": "Death Korps Trooper",
+          "modelNames": [
+            "Death Korps Trooper"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 9
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Death Korps medi-pack",
+          "modelNames": [
+            "Death Korps Trooper w/ Death Korps medi-pack"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Vox-caster",
+          "modelNames": [
+            "Death Korps Trooper w/ Vox-caster"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Flamer",
+          "modelNames": [
+            "Death Korps Trooper w/ Flamer"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Grenade launcher",
+          "modelNames": [
+            "Death Korps Trooper w/ Grenade launcher"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Long-las",
+          "modelNames": [
+            "Death Korps Trooper w/ Long-las"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Meltagun",
+          "modelNames": [
+            "Death Korps Trooper w/ Meltagun"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Trooper w/ Plasma gun",
+          "modelNames": [
+            "Death Korps Trooper w/ Plasma gun"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        },
+        {
+          "name": "Death Korps Watchmaster",
+          "modelNames": [
+            "Death Korps Watchmaster"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 1
+            }
+          ]
+        }
+      ],
       "bodyguard": {
         "maxLeaders": 2
       },
@@ -55845,6 +56156,11 @@
           "name": "Ratling w/ tankstopper rifle",
           "max": [
             {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 0
+            },
+            {
               "minModels": 10,
               "maxModels": 10,
               "max": 1
@@ -55852,6 +56168,32 @@
           ],
           "modelNames": [
             "Ratling w/ tankstopper rifle"
+          ]
+        },
+        {
+          "name": "Demolition gear",
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 0
+            }
+          ],
+          "choiceIds": [
+            "7dca-134f-73b7-439c"
+          ]
+        },
+        {
+          "name": "Ratling Battlemutt",
+          "max": [
+            {
+              "minModels": 5,
+              "maxModels": 9,
+              "max": 0
+            }
+          ],
+          "choiceIds": [
+            "b5b8-1bac-7971-0fc0"
           ]
         }
       ]

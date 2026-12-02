@@ -1,5 +1,437 @@
 [
   {
+    "dataVersion": "e5a5ae6-c2db231c",
+    "previousDataVersion": "e5a5ae6-7d744b2d",
+    "date": "2026-12-02T22:28:25.043Z",
+    "entries": [
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Cadian Recon Squad: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Cadian Shock Troops: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Catachan Jungle Fighters: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Death Korps Grenadier Squad: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Death Korps of Krieg: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Ratlings: datasheet changed"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "changed",
+        "text": "Decimator: datasheet changed"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "changed",
+        "text": "Plague Marines: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Cadian Recon Squad: datasheet changed"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Cadian Shock Troops: datasheet changed"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Catachan Jungle Fighters: datasheet changed"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Death Korps of Krieg: datasheet changed"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Brotherhood Terminator Squad: datasheet changed"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Paladin Squad: datasheet changed"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Purgation Squad: datasheet changed"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "orks",
+        "kind": "changed",
+        "text": "Burna Boyz: datasheet changed"
+      },
+      {
+        "factionId": "orks",
+        "kind": "changed",
+        "text": "Lootas: datasheet changed"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Wolf Scouts: datasheet changed"
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "changed",
+        "text": "Vespid Stingwings: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Aquila Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Decimus Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Scout Squad: datasheet changed"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Vanguard Veteran Squad with Jump Packs: datasheet changed"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "changed",
+        "text": "Chaos Terminators: datasheet changed"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "changed",
+        "text": "Jakhals: datasheet changed"
+      }
+    ]
+  },
+  {
     "dataVersion": "e5a5ae6-7d744b2d",
     "previousDataVersion": "e5a5ae6-0abd7800",
     "date": "2026-11-25T00:48:33.868Z",
@@ -13220,198 +13652,6 @@
         "factionId": "tau-empire",
         "kind": "changed",
         "text": "Kroot Farstalkers: datasheet changed"
-      }
-    ]
-  },
-  {
-    "dataVersion": "4d2f57e-13707204",
-    "previousDataVersion": "4d2f57e-23e0dbd1",
-    "date": "2026-10-30T06:39:45.863Z",
-    "entries": [
-      {
-        "factionId": "adepta-sororitas",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-custodes",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-mechanicus",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "agents-of-the-imperium",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Cadian Shock Troops: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Catachan Jungle Fighters: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Death Korps of Krieg: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "grey-knights",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "imperial-knights",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "orks",
-        "kind": "changed",
-        "text": "Burna Boyz: datasheet changed"
-      },
-      {
-        "factionId": "orks",
-        "kind": "changed",
-        "text": "Lootas: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Wolf Scouts: datasheet changed"
-      },
-      {
-        "factionId": "tau-empire",
-        "kind": "changed",
-        "text": "Kroot Farstalkers: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Aquila Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Decimus Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "world-eaters",
-        "kind": "changed",
-        "text": "Jakhals: datasheet changed"
       }
     ]
   }
