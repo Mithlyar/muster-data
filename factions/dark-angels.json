@@ -15096,6 +15096,14 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Corrections: Company Heroes, Keywords Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/space-marines/updates"
+        }
       ]
     },
     {
@@ -69840,24 +69848,6 @@
     }
   ],
   "officialChanges": [
-    {
-      "title": "Chief Librarian Tigurius, Keyword Section",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/space-marines/updates"
-    },
-    {
-      "title": "Corrections: Company Heroes, Keywords Section",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/space-marines/updates"
-    },
-    {
-      "title": "Kaius Konorius, Keywords Section",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/space-marines/updates"
-    },
     {
       "title": "Belial Leader Options",
       "version": "v1.7",

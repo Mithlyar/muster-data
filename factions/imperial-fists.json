@@ -11810,6 +11810,14 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Corrections: Company Heroes, Keywords Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/space-marines/updates"
+        }
       ]
     },
     {
@@ -59101,26 +59109,6 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
-    }
-  ],
-  "officialChanges": [
-    {
-      "title": "Chief Librarian Tigurius, Keyword Section",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/space-marines/updates"
-    },
-    {
-      "title": "Corrections: Company Heroes, Keywords Section",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/space-marines/updates"
-    },
-    {
-      "title": "Kaius Konorius, Keywords Section",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/space-marines/updates"
     }
   ],
   "coreStratagems": [
