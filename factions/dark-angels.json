@@ -25478,6 +25478,19 @@
               "text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds."
             }
           ]
+        },
+        {
+          "rule": "Whispers of the Shadow Forest (psychic level 1)",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": -1,
+              "against": true,
+              "condition": "Only when Whispers of the Shadow Forest (psychic level 1) is chosen (Psychic Abilities): If you do Attacks that target this unit have -1 to hit rolls until the end of the phase."
+            }
+          ],
+          "condition": "Only when Whispers of the Shadow Forest (psychic level 1) is chosen (Psychic Abilities): If you do Attacks that target this unit have -1 to hit rolls until the end of the phase."
         }
       ]
     },
@@ -47434,6 +47447,43 @@
           ]
         },
         {
+          "rule": "Martial Exemplar [Aura]",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": "reroll1",
+              "kind": "melee",
+              "condition": "Only when Martial Exemplar [Aura] is chosen (Primarch of the First Legion)."
+            }
+          ],
+          "condition": "Only when Martial Exemplar [Aura] is chosen (Primarch of the First Legion)."
+        },
+        {
+          "rule": "Martial Exemplar [Aura]",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "wound",
+              "mod": "reroll1",
+              "kind": "melee",
+              "condition": "Only when Martial Exemplar [Aura] is chosen (Primarch of the First Legion)."
+            }
+          ],
+          "condition": "Only when Martial Exemplar [Aura] is chosen (Primarch of the First Legion)."
+        },
+        {
+          "rule": "No Hiding From the Watchers",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 5+ (against psychic attacks and mortal wounds)",
+              "text": "This unit has Feel No Pain 5+ against psychic attacks and mortal wounds."
+            }
+          ],
+          "condition": "Only when No Hiding From the Watchers is chosen (Primarch of the First Legion)."
+        },
+        {
           "rule": "Dark Angels Bodyguard",
           "stats": [],
           "abilities": [
@@ -47442,7 +47492,7 @@
               "text": "This unit has Lone Operative."
             }
           ],
-          "condition": "While this unit is within 3\" of a friendly Dark Angels Infantry unit, this unit has Lone Operative."
+          "condition": "While this unit is within 3\" of a friendly Adeptus Astartes Infantry unit, this unit has Lone Operative."
         }
       ],
       "officialChanges": [
@@ -53306,7 +53356,19 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "selfEffects": [
+        {
+          "rule": "Icon of Old Caliban",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Stealth",
+              "text": "This unit has Stealth."
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "ed11-25b9-a0eb-89f4",

@@ -2169,6 +2169,18 @@
               "text": "Shadow Legion Heretic Astartes models in this unit have the Deep Strike ability."
             }
           ]
+        },
+        {
+          "rule": "Shadow Lord (Aura, Psychic)",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": "reroll1",
+              "condition": "Only when Shadow Lord (Aura, Psychic) is chosen (Shadow Form)."
+            }
+          ],
+          "condition": "Only when Shadow Lord (Aura, Psychic) is chosen (Shadow Form)."
         }
       ],
       "officialChanges": [

@@ -11349,6 +11349,47 @@
           ],
           "onlyModel": true,
           "condition": "when chosen: While Empowered, if one or more units are embarked within this model, each time this model makes an attack with a ranged weapon that has the Anti ability, you can re-roll the Hit roll."
+        },
+        {
+          "rule": "Aethersails",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "advance",
+              "mod": "reroll",
+              "condition": "Only when Aethersails is chosen (Vanguard of the Dark City): While one or more Drukhari units are embarked within this model, you can re-roll Advance and Charge rolls made for this model."
+            },
+            {
+              "roll": "charge",
+              "mod": "reroll",
+              "condition": "Only when Aethersails is chosen (Vanguard of the Dark City): While one or more Drukhari units are embarked within this model, you can re-roll Advance and Charge rolls made for this model."
+            }
+          ],
+          "onlyModel": true,
+          "condition": "Only when Aethersails is chosen (Vanguard of the Dark City)."
+        },
+        {
+          "rule": "Visions of Butchery",
+          "stats": [
+            {
+              "on": "ranged",
+              "stat": "A",
+              "op": "add",
+              "value": 1,
+              "fromText": true,
+              "weaponName": "bladevane"
+            },
+            {
+              "on": "melee",
+              "stat": "A",
+              "op": "add",
+              "value": 1,
+              "fromText": true,
+              "weaponName": "bladevane"
+            }
+          ],
+          "onlyModel": true,
+          "condition": "Only when Visions of Butchery is chosen (Vanguard of the Dark City): While one or more Wracks units are embarked within this model, for each Wracks model embarked within this model, add 1 to the Attacks characteristic of this model's Bladevanes and chainsnares."
         }
       ]
     },

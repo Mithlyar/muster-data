@@ -14647,6 +14647,19 @@
               "text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds."
             }
           ]
+        },
+        {
+          "rule": "Prescience (Psychic level 2)",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "Sv",
+              "op": "add",
+              "value": -1,
+              "fromText": true
+            }
+          ],
+          "condition": "Only when Prescience (Psychic level 2) is chosen (Psychic Abilities): If you do This unit has +1 Sv until the start of your next turn."
         }
       ]
     },

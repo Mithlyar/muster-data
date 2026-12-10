@@ -1467,6 +1467,32 @@
             }
           ],
           "onlyModel": true
+        },
+        {
+          "rule": "Driven by Ultimate Rage (Aura)",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": "reroll1",
+              "kind": "melee",
+              "condition": "Only when Driven by Ultimate Rage (Aura) is chosen (Wrathful Presence)."
+            }
+          ],
+          "condition": "Only when Driven by Ultimate Rage (Aura) is chosen (Wrathful Presence)."
+        },
+        {
+          "rule": "Driven by Ultimate Rage (Aura)",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "wound",
+              "mod": "reroll1",
+              "kind": "melee",
+              "condition": "Only when Driven by Ultimate Rage (Aura) is chosen (Wrathful Presence)."
+            }
+          ],
+          "condition": "Only when Driven by Ultimate Rage (Aura) is chosen (Wrathful Presence)."
         }
       ],
       "officialChanges": [

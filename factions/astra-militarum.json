@@ -16407,6 +16407,20 @@
           "679b-f37f-2388-748"
         ]
       },
+      "selfEffects": [
+        {
+          "rule": "Inspiring Hero (Aura)",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "battleShock",
+              "mod": "reroll",
+              "condition": "Only when Inspiring Hero (Aura) is chosen (Hero of Hades Hive)."
+            }
+          ],
+          "condition": "Only when Inspiring Hero (Aura) is chosen (Hero of Hades Hive)."
+        }
+      ],
       "officialChanges": [
         {
           "title": "Cadian Castellan, Commissar Yarrick, Leman Russ Commander, Lord Marshal Dreir, Lord Solar Leontus, Rogal Dorn Commander, Ursula Creed – Faction Abilities",

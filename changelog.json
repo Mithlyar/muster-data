@@ -1,5 +1,11 @@
 [
   {
+    "dataVersion": "e5a5ae6-f83c8f10",
+    "previousDataVersion": "e5a5ae6-f7862820",
+    "date": "2026-12-10T07:00:42.096Z",
+    "entries": []
+  },
+  {
     "dataVersion": "e5a5ae6-f7862820",
     "previousDataVersion": "e5a5ae6-ea67e25d",
     "date": "2026-12-10T06:37:26.402Z",
@@ -23859,33 +23865,6 @@
         "factionId": "world-eaters",
         "kind": "changed",
         "text": "Breaching Robot: datasheet changed"
-      }
-    ]
-  },
-  {
-    "dataVersion": "4d2f57e-7db136db",
-    "previousDataVersion": "4d2f57e-912775a0",
-    "date": "2026-10-30T06:47:21.379Z",
-    "entries": [
-      {
-        "factionId": "adeptus-mechanicus",
-        "kind": "changed",
-        "text": "Skitarii Rangers: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Crusader Squad: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Red Corsairs Raiders: datasheet changed"
-      },
-      {
-        "factionId": "imperial-knights",
-        "kind": "changed",
-        "text": "Skitarii Rangers: datasheet changed"
       }
     ]
   }

@@ -35005,6 +35005,18 @@
           "name": "Rhino",
           "text": "This model has a transport capacity of 12 ^^**Grey Knights Infantry^^** models. It cannot transport ^^**Terminator^^** models."
         }
+      ],
+      "selfEffects": [
+        {
+          "rule": "Truesilver Aegis (Psychic)",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 6+ (against mortal wounds)",
+              "text": "Models in this unit have the Feel No Pain 6+ ability against mortal wounds."
+            }
+          ]
+        }
       ]
     },
     {

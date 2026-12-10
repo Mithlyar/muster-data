@@ -13247,6 +13247,39 @@
           "name": "Visions of Violence (psychic level 1)",
           "text": "At the start of the Fight phase, if this unit is not **battle-shocked**, you can make a **psychic roll** for this unit by rolling one D6. If you do:\n- On a 1, this unit is **battle-shocked**.\n- This unit has **Fights First**."
         }
+      ],
+      "selfEffects": [
+        {
+          "rule": "Warpath (psyker level 1)",
+          "stats": [
+            {
+              "on": "melee",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Lethal Hits",
+              "fromText": true
+            },
+            {
+              "on": "melee",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Psychic",
+              "fromText": true
+            }
+          ],
+          "condition": "Only when Warpath (psyker level 1) is chosen (Psychic Abilities): If you do This unit's melee attacks have [LETHAL HITS] and [PSYCHIC]."
+        },
+        {
+          "rule": "Visions of Violence (psychic level 1)",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Fights First",
+              "text": "If you do This unit has Fights First."
+            }
+          ],
+          "condition": "Only when Visions of Violence (psychic level 1) is chosen (Psychic Abilities): If you do This unit has Fights First."
+        }
       ]
     },
     {
@@ -24878,6 +24911,17 @@
             }
           ],
           "condition": "While this unit contains 10 or more models, those weapons have the [HAZARDOUS] ability."
+        },
+        {
+          "rule": "Visions of Violence (psychic level 1)",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Fights First",
+              "text": "If you do This unit has Fights First."
+            }
+          ],
+          "condition": "Only when Visions of Violence (psychic level 1) is chosen (Psychic Abilities): If you do This unit has Fights First."
         }
       ]
     },
@@ -25657,7 +25701,57 @@
         "unitIds": [
           "b7c3-d00e-daf2-76fb"
         ]
-      }
+      },
+      "selfEffects": [
+        {
+          "rule": "Da Jump (psychic level 1, once per army, per battle round)",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Deep Strike",
+              "text": "If you do This unit has Deep Strike."
+            }
+          ],
+          "condition": "Only when Da Jump (psychic level 1, once per army, per battle round) is chosen (Psychic Abilities): If you do This unit has Deep Strike."
+        },
+        {
+          "rule": "Warpath (psychic level 1)",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "wound",
+              "mod": "reroll1",
+              "kind": "melee",
+              "condition": "Only when Warpath (psychic level 1) is chosen (Psychic Abilities): If you do This unit's melee attacks can re-roll wound rolls of 1."
+            }
+          ],
+          "condition": "Only when Warpath (psychic level 1) is chosen (Psychic Abilities): If you do This unit's melee attacks can re-roll wound rolls of 1."
+        },
+        {
+          "rule": "Warpath (psychic level 1)",
+          "stats": [
+            {
+              "on": "melee",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Psychic",
+              "fromText": true
+            }
+          ],
+          "condition": "Only when Warpath (psychic level 1) is chosen (Psychic Abilities): If you do This unit's melee attacks have [PSYCHIC]."
+        },
+        {
+          "rule": "Visions of Violence (psychic level 1)",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Fights First",
+              "text": "If you do This unit has Fights First."
+            }
+          ],
+          "condition": "Only when Visions of Violence (psychic level 1) is chosen (Psychic Abilities): If you do This unit has Fights First."
+        }
+      ]
     },
     {
       "id": "ce45-db08-3795-18a9",
