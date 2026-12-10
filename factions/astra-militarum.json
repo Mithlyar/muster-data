@@ -9465,7 +9465,15 @@
             "fromText": true
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Cadian Castellan, Commissar Yarrick, Leman Russ Commander, Lord Marshal Dreir, Lord Solar Leontus, Rogal Dorn Commander, Ursula Creed – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        }
+      ]
     },
     {
       "id": "4d28-f2a7-67c1-eb2e",
@@ -16023,6 +16031,26 @@
           "name": "Orders",
           "text": "This **^^Officer^^** can issue 1 Order to **^^Regiment^^** or **^^Squadron^^** units. This **^^Officer^^** can only issue the Move! Move! Move!, Duty and Honour! and Fix Bayonets! Orders."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Commissar Graves, Abilities Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        },
+        {
+          "title": "Commissar Graves, Abilities Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        },
+        {
+          "title": "Commissar Graves, Mechanised Spearhead Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        }
       ]
     },
     {
@@ -16162,7 +16190,15 @@
           "3e90-9359-2aaa-205e",
           "679b-f37f-2388-748"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Commissar Graves on Foot, Abilities Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        }
+      ]
     },
     {
       "id": "3962-1fa9-7088-aedd",
@@ -16370,7 +16406,21 @@
           "3e90-9359-2aaa-205e",
           "679b-f37f-2388-748"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Cadian Castellan, Commissar Yarrick, Leman Russ Commander, Lord Marshal Dreir, Lord Solar Leontus, Rogal Dorn Commander, Ursula Creed – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        },
+        {
+          "title": "Commissar Yarrick - Delete Hero of the Hades Hive ability and section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        }
+      ]
     },
     {
       "id": "8b98-0ac7-a0ba-dedf",
@@ -42786,6 +42836,14 @@
           ],
           "onlyModel": true
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Cadian Castellan, Commissar Yarrick, Leman Russ Commander, Lord Marshal Dreir, Lord Solar Leontus, Rogal Dorn Commander, Ursula Creed – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        }
       ]
     },
     {
@@ -45758,7 +45816,15 @@
         "unitIds": [
           "f1a-7c78-ffdc-bf5b"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Cadian Castellan, Commissar Yarrick, Leman Russ Commander, Lord Marshal Dreir, Lord Solar Leontus, Rogal Dorn Commander, Ursula Creed – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        }
+      ]
     },
     {
       "id": "a9d-55c1-3d24-fa25",
@@ -45918,7 +45984,21 @@
           "abe4-ca71-d5a7-3883",
           "3e90-9359-2aaa-205e"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Cadian Castellan, Commissar Yarrick, Leman Russ Commander, Lord Marshal Dreir, Lord Solar Leontus, Rogal Dorn Commander, Ursula Creed – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        },
+        {
+          "title": "Lord Solar Leontus, The Lord Solar Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        }
+      ]
     },
     {
       "id": "d7a-7abb-831b-1c67",
@@ -57462,6 +57542,14 @@
           ],
           "onlyModel": true
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Cadian Castellan, Commissar Yarrick, Leman Russ Commander, Lord Marshal Dreir, Lord Solar Leontus, Rogal Dorn Commander, Ursula Creed – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        }
       ]
     },
     {
@@ -67552,7 +67640,21 @@
           "a2aa-7688-dcb1-4132",
           "abe4-ca71-d5a7-3883"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Cadian Castellan, Commissar Yarrick, Leman Russ Commander, Lord Marshal Dreir, Lord Solar Leontus, Rogal Dorn Commander, Ursula Creed – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        },
+        {
+          "title": "Ursula Creed, Tactical Genius Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/astra-militarum/updates"
+        }
+      ]
     },
     {
       "id": "3936-a532-dc5e-8498",
@@ -71099,6 +71201,56 @@
           "condition": "when DUTY AND HONOUR! is chosen"
         }
       ]
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "Abhuman Auxiliaries Detachment, Absolutist Principles Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/astra-militarum/updates"
+    },
+    {
+      "title": "Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/astra-militarum/updates"
+    },
+    {
+      "title": "Bridgehead Strike Detachment, Fire Zone Purge Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/astra-militarum/updates"
+    },
+    {
+      "title": "Combined Arms Detachment, Drill Commander Enhancement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/astra-militarum/updates"
+    },
+    {
+      "title": "Designation Force Detachment, Designated Targets Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/astra-militarum/updates"
+    },
+    {
+      "title": "Recon Element Detachment, Master of Camouflage Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/astra-militarum/updates"
+    },
+    {
+      "title": "Unit Composition, Leader Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/astra-militarum/updates"
+    },
+    {
+      "title": "Voice of Command Army Rule, 3rd Paragraph",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/astra-militarum/updates"
     }
   ],
   "coreStratagems": [

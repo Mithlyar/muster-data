@@ -17998,6 +17998,104 @@
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "Double-cross - Effect Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "DRUKHARI - Archon, Devious Mastermind Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "DRUKHARI - Archon, Lady Malys – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "DRUKHARI Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Exhibition of Slaughter Detachment, Acrobatic Display Stratagem Lore Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Exhibition of Slaughter Detachment, Acrobatic Display Stratagem Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Exhibition of Slaughter Detachment, Exacting Cruelty Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Exhibition of Slaughter Detachment, Periapt of Torments Enhancement Lore Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Exhibition of Slaughter Detachment, Periapt of Torments Enhancement Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Kabalite Agonysts Detachment, Contracted Harvest Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Power From Pain Army Rule, Gaining Pain Tokens Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Realspace Raiders Detachment, Labyrinthine Cunning Enhancement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Tools of Torment Detachment, Darkest Artifice Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Tools of Torment Detachment, Salting the Wound Stratagem, Lore Section Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Tools of Torment Detachment, Salting the Wound Stratagem Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    },
+    {
+      "title": "Tools of Torment Detachment, Urgent Metamorphosis Stratagem, Effect Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/drukhari/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

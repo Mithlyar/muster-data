@@ -25978,6 +25978,20 @@
       ]
     }
   ],
+  "officialChanges": [
+    {
+      "title": "Grot Shields",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/orks/updates"
+    },
+    {
+      "title": "Wreckas Detachment, Grab It Stratagem, Effect Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/orks/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

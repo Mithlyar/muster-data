@@ -25871,6 +25871,56 @@
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "Auxiliary Cadre Detachment, Alien Expertise Stratagem, When Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tau-empire/updates"
+    },
+    {
+      "title": "Auxiliary Cadre Detachment, Experimental Modifications Stratagem, Effect Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tau-empire/updates"
+    },
+    {
+      "title": "Auxiliary Cadre Detachment, Integrated Command Structure Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tau-empire/updates"
+    },
+    {
+      "title": "Kauyon Detachment, Photon Grenades Stratagem, Effect Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tau-empire/updates"
+    },
+    {
+      "title": "T’AU EMPIRE Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tau-empire/updates"
+    },
+    {
+      "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tau-empire/updates"
+    },
+    {
+      "title": "T’AU EMPIRE - Commander Farsight, Puretide’s Teachings Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tau-empire/updates"
+    },
+    {
+      "title": "T’AU EMPIRE - Kroot War Shaper, War Leader Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tau-empire/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

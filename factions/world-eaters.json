@@ -1468,6 +1468,14 @@
           ],
           "onlyModel": true
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/world-eaters/updates"
+        }
       ]
     },
     {
@@ -9103,6 +9111,14 @@
           "onlyModel": true,
           "condition": "Each time this model makes a Charge move, until the end of the turn, its hellforged weapons have the [DEVASTATING WOUNDS] ability."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/world-eaters/updates"
+        }
       ]
     },
     {
@@ -9237,7 +9253,15 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/world-eaters/updates"
+        }
+      ]
     },
     {
       "id": "ea51-5575-9e74-9346",
@@ -17877,7 +17901,15 @@
             "text": "While this model is leading a unit, models in that unit have the Deep Strike ability and each time a model in that unit makes a Normal, Advance, Fall Back or Charge move, it can move horizontally through models and terrain features."
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/world-eaters/updates"
+        }
+      ]
     },
     {
       "id": "ec72-f024-4283-0558",
@@ -18054,7 +18086,15 @@
             "fromText": true
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Angron, Daemon Prince of Khorne, Daemon Prince of Khorne with Wings, Lord Invocatus, Lord on Juggernaut – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/world-eaters/updates"
+        }
+      ]
     },
     {
       "id": "3b75-e314-ecd5-cd63",
@@ -25434,6 +25474,38 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "Meet Any Challenge",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/world-eaters/updates"
+    },
+    {
+      "title": "Meet Any Challenge",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/world-eaters/updates"
+    },
+    {
+      "title": "Unleash Wrath Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/world-eaters/updates"
+    },
+    {
+      "title": "WORLD EATERS Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/world-eaters/updates"
+    },
+    {
+      "title": "WORLD EATERS - Daemon Prince of Khorne, Direct the Slaughter Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/world-eaters/updates"
     }
   ],
   "coreStratagems": [

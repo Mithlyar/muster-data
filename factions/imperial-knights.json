@@ -1338,6 +1338,14 @@
           "onlyModel": true,
           "condition": "This model has a 5+ invulnerable save against ranged attacks."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Acastus Knight Asterius, Abilities Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
       ]
     },
     {
@@ -1704,6 +1712,14 @@
           ],
           "onlyModel": true,
           "condition": "Each time this model Remains Stationary, until the end of the turn, ranged weapons equipped by this model have the [LETHAL HITS] ability."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Acastus Knight Porphyrion, Abilities Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -16049,6 +16065,14 @@
           "onlyModel": true,
           "condition": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Knight Castellan, Ion Aegis Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
       ]
     },
     {
@@ -19243,6 +19267,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Knight Valiant, Ion Aegis Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -28828,6 +28860,44 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-knights/updates"
+    },
+    {
+      "title": "Army Rules, Super-heavy Walker",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-knights/updates"
+    },
+    {
+      "title": "Code Chivalric Army Rule, 4th paragraph",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-knights/updates"
+    },
+    {
+      "title": "IMPERIAL KNIGHTS Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-knights/updates"
+    },
+    {
+      "title": "IMPERIAL KNIGHTS - Canis Rex, Legendary Freeblade Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-knights/updates"
+    },
+    {
+      "title": "Using Sir Hekhtur",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-knights/updates"
     }
   ],
   "coreStratagems": [

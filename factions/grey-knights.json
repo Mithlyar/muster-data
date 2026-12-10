@@ -43594,6 +43594,26 @@
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "GREY KNIGHTS Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/grey-knights/updates"
+    },
+    {
+      "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/grey-knights/updates"
+    },
+    {
+      "title": "GREY KNIGHTS - Grand Master, Grand Master in Nemesis Dreadknight – Warrior Strategist Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/grey-knights/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

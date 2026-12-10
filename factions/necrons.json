@@ -21462,6 +21462,56 @@
       "text": "In your Command phase, select one enemy unit. Until the start of your next Command phase, each time an NOBLE, LYCHGUARD or TRIARCH unit from your army makes an attack against that unit, add 1 to the Wound roll."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "Annihilation Legion Detachment, Annihilation Protocol Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/necrons/updates"
+    },
+    {
+      "title": "Cursed Legion Detachment, Cold Fervour Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/necrons/updates"
+    },
+    {
+      "title": "Malevolent Arcing",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/necrons/updates"
+    },
+    {
+      "title": "NECRONS Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/necrons/updates"
+    },
+    {
+      "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/necrons/updates"
+    },
+    {
+      "title": "NECRONS - Imotekh the Stormlord, Grand Strategist Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/necrons/updates"
+    },
+    {
+      "title": "NECRONS - Overlord, Overlord with Translocation Shroud, My Will be Done Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/necrons/updates"
+    },
+    {
+      "title": "Reanimation Protocols Army Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/necrons/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

@@ -30504,6 +30504,44 @@
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "ARMY RULE ASSIGNED AGENTS",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-agents/updates"
+    },
+    {
+      "title": "IMPERIAL AGENTS Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-agents/updates"
+    },
+    {
+      "title": "IMPERIAL AGENTS - Inquisitor Coteaz, Spy Network Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-agents/updates"
+    },
+    {
+      "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-agents/updates"
+    },
+    {
+      "title": "IMPERIAL AGENTS - Inquisitor, Power of the Rosette Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-agents/updates"
+    },
+    {
+      "title": "Keywords",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/imperial-agents/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

@@ -4632,6 +4632,14 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Genestealers, Weapon Updates",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
       ]
     },
     {
@@ -4950,6 +4958,14 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Harpy, Weapon Updates",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
         }
       ]
     },
@@ -6106,6 +6122,14 @@
         {
           "name": "Synapse Range",
           "from": "Synapse"
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Hive Tyrant, Weapon Updates",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
         }
       ]
     },
@@ -17657,6 +17681,14 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Venomthropes, Foul Spores Datasheet Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
       ]
     },
     {
@@ -18547,6 +18579,14 @@
           "name": "Synapse Range",
           "from": "Synapse"
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Winged Hive Tyrant, Weapon Updates",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
       ]
     },
     {
@@ -19041,6 +19081,74 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "Carnifex, Weapon Updates",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "Crusher Stampede Detachment, Enraged Reserves Enhancement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "Crusher Stampede Detachment, Massive Impact Stratagem Lore Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "Crusher Stampede Detachment, Massive Impact Stratagem Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "Crusher Stampede Detachment, Null Nodes Enhancement Lore Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "Crusher Stampede Detachment, Null Nodes Enhancement Replacement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "Crusher Stampede Detachment, Untrammelled Ferocity Stratagem",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "TYRANIDS Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "TYRANIDS - Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
+    },
+    {
+      "title": "TYRANIDS - The Swarmlord, Hive Commander Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/tyranids/updates"
     }
   ],
   "coreStratagems": [

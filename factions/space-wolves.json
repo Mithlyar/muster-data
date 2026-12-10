@@ -77096,6 +77096,14 @@
           "model": "Hunting Wolf",
           "condition": "While this unit is within 6\" of a friendly Space Wolves Character model (excluding Wulfen), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Wolf Scouts, Weapon Updates",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/space-wolves/updates"
+        }
       ]
     },
     {
@@ -78001,6 +78009,62 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "Chief Librarian Tigurius, Keyword Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-marines/updates"
+    },
+    {
+      "title": "Corrections: Company Heroes, Keywords Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-marines/updates"
+    },
+    {
+      "title": "Kaius Konorius, Keywords Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-marines/updates"
+    },
+    {
+      "title": "Datasheet Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-wolves/updates"
+    },
+    {
+      "title": "Fervour of the Ancients Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-wolves/updates"
+    },
+    {
+      "title": "High King of Fenris Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-wolves/updates"
+    },
+    {
+      "title": "Restriction Added",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-wolves/updates"
+    },
+    {
+      "title": "Restriction Added",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-wolves/updates"
+    },
+    {
+      "title": "Wolf-touched",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-wolves/updates"
     }
   ],
   "coreStratagems": [

@@ -31355,6 +31355,38 @@
       "text": "Each time a LEGIONES DAEMONICA unit from your army is set up on the battlefield using the Deep Strike ability, if it is set up wholly within your army’s Shadow of Chaos, and/or if it is set up wholly within 6\" of one or more friendly BLOODTHIRSTER, GREAT UNCLEAN ONE, KAIROS FATEWEAVER, KEEPER OF SECRETS, LORD OF CHANGE, ROTIGUS, SHALAXI HELBANE or SKARBRAND units with which it shares the KHORNE, TZEENTCH, NURGLE or SLAANESH keyword, it can be set up anywhere that is more than 6\" horizontally away from all enemy models, instead of more than 8\"."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "DEATH GUARD Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/death-guard/updates"
+    },
+    {
+      "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/death-guard/updates"
+    },
+    {
+      "title": "DEATH GUARD - Daemon Prince of Nurgle, Fevered Strategist Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/death-guard/updates"
+    },
+    {
+      "title": "Shambling Wall - Effect Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/death-guard/updates"
+    },
+    {
+      "title": "Unholy Resilience Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/death-guard/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

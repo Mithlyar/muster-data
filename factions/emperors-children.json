@@ -18991,6 +18991,20 @@
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "EMPERORS CHILDREN Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/emperors-children/updates"
+    },
+    {
+      "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/emperors-children/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

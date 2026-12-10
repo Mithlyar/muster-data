@@ -8337,6 +8337,14 @@
           "onlyModel": true,
           "condition": "While this model is within 3\" of one or more friendly Thousand Sons Infantry units, this model has the Lone Operative ability."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Daemon Prince of Tzeentch, Glamour of Tzeentch Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
+        }
       ]
     },
     {
@@ -9035,6 +9043,14 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Defiler, Destroyer of Futures Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
         }
       ]
     },
@@ -26185,6 +26201,32 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "Hexwarp Thrallband Detachment, Flow of Magic Detachment Rule, 3rd paragraph",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/thousand-sons/updates"
+    },
+    {
+      "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/thousand-sons/updates"
+    },
+    {
+      "title": "THOUSAND SONS Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/thousand-sons/updates"
+    },
+    {
+      "title": "Umbralefic Crystal",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/thousand-sons/updates"
     }
   ],
   "coreStratagems": [

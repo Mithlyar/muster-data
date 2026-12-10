@@ -72619,6 +72619,32 @@
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "Chief Librarian Tigurius, Keyword Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-marines/updates"
+    },
+    {
+      "title": "Corrections: Company Heroes, Keywords Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-marines/updates"
+    },
+    {
+      "title": "Kaius Konorius, Keywords Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-marines/updates"
+    },
+    {
+      "title": "Angelic Inheritors detachment rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/blood-angels/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

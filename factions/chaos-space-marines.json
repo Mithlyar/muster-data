@@ -2653,7 +2653,21 @@
           "203d-c50f-a438-4982",
           "4e85-615b-5d49-dfa4"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        },
+        {
+          "title": "Abaddon the Despoiler, Dark Destiny Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        }
+      ]
     },
     {
       "id": "23aa-b45a-6d5d-e92b",
@@ -9140,6 +9154,20 @@
           "onlyModel": true,
           "condition": "If it does, until the end of the phase, improve the Strength, Attacks, Armour Penetration and Damage characteristics of melee weapons equipped by this model by 1."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        },
+        {
+          "title": "Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack – Lord of Chaos Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        }
       ]
     },
     {
@@ -9512,6 +9540,20 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        },
+        {
+          "title": "Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack – Lord of Chaos Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
         }
       ]
     },
@@ -12308,7 +12350,21 @@
         "unitIds": [
           "acb5-dbf2-e3a6-ad94"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        },
+        {
+          "title": "Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack – Lord of Chaos Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        }
+      ]
     },
     {
       "id": "279e-62d4-bff1-141",
@@ -28631,7 +28687,15 @@
         "unitIds": [
           "acb5-dbf2-e3a6-ad94"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        }
+      ]
     },
     {
       "id": "946c-d784-c8be-f21",
@@ -31296,6 +31360,14 @@
           "onlyModel": true,
           "condition": "While this model is within 3\" of a friendly Heretic Astartes Infantry unit, this model has Lone Operative."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        }
       ]
     },
     {
@@ -31563,7 +31635,15 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        }
+      ]
     },
     {
       "id": "7151-238f-a6eb-2f94",
@@ -31846,7 +31926,15 @@
           "615-e6bf-cfd2-9384",
           "2078-97ce-8793-3382"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        }
+      ]
     },
     {
       "id": "3594-bf68-4a46-fbf8",
@@ -37953,6 +38041,14 @@
           "onlyModel": true,
           "condition": "when chosen: Each time this model makes an attack that targets its hated foe, you can re-roll the Wound roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        }
       ]
     },
     {
@@ -39612,6 +39708,14 @@
               "condition": "Until the end of the phase, each time a model in this unit makes an attack that targets the selected unit, re-roll a Wound roll of 1."
             }
           ]
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
         }
       ]
     },
@@ -47994,6 +48098,14 @@
               "condition": "Each time this unit declares a Charge that targets one or more units that are within range of one or more objective markers, you can re-roll the Charge roll."
             }
           ]
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
         }
       ]
     },
@@ -60991,6 +61103,14 @@
           ],
           "onlyModel": true
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-space-marines/updates"
+        }
       ]
     },
     {
@@ -64844,6 +64964,44 @@
       "id": "877e-cc0c-8a1d-be46",
       "name": "Warp Rifts",
       "text": "Each time a LEGIONES DAEMONICA unit from your army is set up on the battlefield using the Deep Strike ability, if it is set up wholly within your army’s Shadow of Chaos, and/or if it is set up wholly within 6\" of one or more friendly BLOODTHIRSTER, GREAT UNCLEAN ONE, KAIROS FATEWEAVER, KEEPER OF SECRETS, LORD OF CHANGE, ROTIGUS, SHALAXI HELBANE or SKARBRAND units with which it shares the KHORNE, TZEENTCH, NURGLE or SLAANESH keyword, it can be set up anywhere that is more than 6\" horizontally away from all enemy models, instead of more than 8\"."
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/chaos-space-marines/updates"
+    },
+    {
+      "title": "Close Combat Weapon",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/chaos-space-marines/updates"
+    },
+    {
+      "title": "Combi-weapon",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/chaos-space-marines/updates"
+    },
+    {
+      "title": "Deceptors Detachment, Scrambled Coordinates Stratagem, When Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/chaos-space-marines/updates"
+    },
+    {
+      "title": "Deceptors Detachment, Soul Link Enhancement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/chaos-space-marines/updates"
+    },
+    {
+      "title": "Fellhammer Siege-Host Detachment, Siegecraft Stratagem Effect Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/chaos-space-marines/updates"
     }
   ],
   "coreStratagems": [

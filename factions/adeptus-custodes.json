@@ -35659,6 +35659,14 @@
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "Lions of the Emperor Detachment, Unleash the Lions Stratagem, Effect Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/adeptus-custodes/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

@@ -37943,6 +37943,62 @@
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "Chief Librarian Tigurius, Keyword Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-marines/updates"
+    },
+    {
+      "title": "Corrections: Company Heroes, Keywords Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-marines/updates"
+    },
+    {
+      "title": "Kaius Konorius, Keywords Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/space-marines/updates"
+    },
+    {
+      "title": "Combi-weapon - Damnatus",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/deathwatch/updates"
+    },
+    {
+      "title": "Combi-weapon - Purgatus",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/deathwatch/updates"
+    },
+    {
+      "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/deathwatch/updates"
+    },
+    {
+      "title": "Keywords",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/deathwatch/updates"
+    },
+    {
+      "title": "Plasma Cannon Strength",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/deathwatch/updates"
+    },
+    {
+      "title": "Unit Composition",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/deathwatch/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",

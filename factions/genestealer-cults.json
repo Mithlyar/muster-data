@@ -2016,6 +2016,26 @@
           ],
           "condition": "Until the end of the turn, each time this unit makes an attack that targets the selected unit, improve the Armour Penetration characteristic of that attack by 1."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Achilles Ridgerunners, Crossfire Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
+        },
+        {
+          "title": "Achilles Ridgerunners, Spotter Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
+        },
+        {
+          "title": "Achilles Ridgerunners, Survey Augur Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
+        }
       ]
     },
     {
@@ -5918,6 +5938,14 @@
           ],
           "onlyModel": true,
           "condition": "If it does, until the end of the phase, this model has a 4+ invulnerable save."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Benefictus, Core Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
         }
       ]
     },
@@ -16214,6 +16242,14 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Goliath Rockgrinder, Grinding Line-breaker Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
         }
       ]
     },
@@ -26976,7 +27012,15 @@
             "fromText": true
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Patriarch, Primus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
+        }
+      ]
     },
     {
       "id": "cabe-2c66-c8b6-de6c",
@@ -27940,7 +27984,21 @@
             "mod": 1
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Patriarch, Primus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
+        },
+        {
+          "title": "Primus, Cult Demagogue Ability, Errata Removal",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
+        }
+      ]
     },
     {
       "id": "965b-496a-3a1b-22a8",
@@ -35288,6 +35346,56 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "Biosanctic Broodsurge Detachment, Hypermorphic Fury Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/genestealer-cults/updates"
+    },
+    {
+      "title": "Cult Ambush Army Rule, Resurgence Points Section, Update to Existing Errata",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/genestealer-cults/updates"
+    },
+    {
+      "title": "Cult Ambush Army Rule, Units in Cult Ambush Section, Update to Existing Errata",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/genestealer-cults/updates"
+    },
+    {
+      "title": "GENESTEALER CULT Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/genestealer-cults/updates"
+    },
+    {
+      "title": "GENESTEALER CULT - Nexos, Battlefield Analysis Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/genestealer-cults/updates"
+    },
+    {
+      "title": "Host of Ascension Detachment, Primed and Readied Stratagem, Update to Existing Errata",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/genestealer-cults/updates"
+    },
+    {
+      "title": "Outlander Claw Detachment, Close-range Shoot-out Stratagem",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/genestealer-cults/updates"
+    },
+    {
+      "title": "Purestrain Broodswarm Detachment, Talons of the Sire Enhancement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/genestealer-cults/updates"
     }
   ],
   "coreStratagems": [

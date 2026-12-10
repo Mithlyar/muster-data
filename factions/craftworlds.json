@@ -2839,6 +2839,20 @@
           "onlyModel": true,
           "condition": "If this model is leading a Striking Scorpions unit, this model has the Infiltrators, Scouts 7\" and Stealth abilities."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Autarch, Autarch Wayleaper, Eldrad Ulthran, Prince Yriel – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        },
+        {
+          "title": "Autarch, Autarch Wayleaper, Path of Command Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
       ]
     },
     {
@@ -3458,7 +3472,21 @@
           "240f-70a4-7ba7-a538",
           "57ec-47a8-a59a-6a46"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Autarch, Autarch Wayleaper, Eldrad Ulthran, Prince Yriel – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        },
+        {
+          "title": "Autarch, Autarch Wayleaper, Path of Command Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
+      ]
     },
     {
       "id": "554c-8b4f-1059-28a7",
@@ -10064,6 +10092,20 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Autarch, Autarch Wayleaper, Eldrad Ulthran, Prince Yriel – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        },
+        {
+          "title": "Eldrad Ulthran, Diviner of Futures Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
       ]
     },
     {
@@ -16282,7 +16324,15 @@
             "condition": "While this model is leading a unit, each time a model in that unit makes an attack, that attack has the [Sustained Hits 1] ability and add 1 to the Hit roll."
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Autarch, Autarch Wayleaper, Eldrad Ulthran, Prince Yriel – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
+      ]
     },
     {
       "id": "b98b-701f-9c0c-5437",
@@ -19981,7 +20031,15 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Starfangs, Hallucinogen Grenades Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
+      ]
     },
     {
       "id": "854b-f8e-28fa-8c24",
@@ -20113,6 +20171,14 @@
           "type": "Transport",
           "name": "Starweaver",
           "text": "This model has a transport capacity of 6 Harlequins Infantry models."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Starweaver",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
         }
       ]
     },
@@ -23936,7 +24002,15 @@
           "e78a-4442-4ed2-66bf",
           "5452-c4a7-59fb-f05c"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Warlock, Runes of Fortune ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
+      ]
     },
     {
       "id": "d61-c058-6bd1-112f",
@@ -26652,6 +26726,14 @@
           "onlyModel": true,
           "condition": "While this model has 1-6 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Wraithknight, Point‑blank Devastation ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
       ]
     },
     {
@@ -26943,6 +27025,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-6 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Wraithknight with Ghostglaive, Weapon Updates",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
         }
       ]
     },
@@ -27859,7 +27949,15 @@
             "mod": "reroll1"
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Ynnari Archon, Reborn Mastermind Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
+      ]
     },
     {
       "id": "5bf7-f905-8fab-43b4",
@@ -28048,6 +28146,14 @@
         {
           "fromCopy": 3,
           "points": 10
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Ynnari Incubi, Weapon Updates",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
         }
       ]
     },
@@ -30233,6 +30339,14 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Yvraine, Herald of Ynnead Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
       ]
     }
   ],
@@ -30406,6 +30520,44 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/aeldari/updates"
+    },
+    {
+      "title": "Battle Focus Army Rule, Agile Manoeuvres, Star Engines",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/aeldari/updates"
+    },
+    {
+      "title": "Change to Transport section",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/aeldari/updates"
+    },
+    {
+      "title": "Devoted of Ynnead Detachment, Parting the Veil Stratagem, CP Cost",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/aeldari/updates"
+    },
+    {
+      "title": "Devoted of Ynnead Detachment, Strength from Death Detachment Rule, Lethal Intent",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/aeldari/updates"
+    },
+    {
+      "title": "Vyper, Harassment Fire Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/aeldari/updates"
     }
   ],
   "coreStratagems": [

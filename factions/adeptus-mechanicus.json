@@ -4146,6 +4146,14 @@
           "onlyModel": true,
           "condition": "While this model is within 3\" of one or more other friendly Adeptus Mechanicus units, this model has the Lone Operative ability."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/adeptus-mechanicus/updates"
+        }
       ]
     },
     {
@@ -36939,7 +36947,15 @@
             "text": "While this model is leading a unit, models in that unit have the Feel No Pain 5+ ability."
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/adeptus-mechanicus/updates"
+        }
+      ]
     },
     {
       "id": "c0e0-4d86-96d2-ec86",
@@ -37361,6 +37377,14 @@
             }
           ],
           "condition": "If it does, until the end of the phase, all models in this model's unit have a 4+ invulnerable save."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/adeptus-mechanicus/updates"
         }
       ]
     },
@@ -37946,6 +37970,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model is within 3\" of one or more other friendly Adeptus Mechanicus units, this model has the Lone Operative ability."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Belisarius Cawl, Tech-Priest Dominus, Tech-Priest Manipulus, Thulia Ghuld – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/adeptus-mechanicus/updates"
         }
       ]
     },
@@ -39808,6 +39840,20 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    }
+  ],
+  "officialChanges": [
+    {
+      "title": "Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/adeptus-mechanicus/updates"
+    },
+    {
+      "title": "Skitarii Hunter Cohort Detachment, Stealth Optimisation Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/adeptus-mechanicus/updates"
     }
   ],
   "coreStratagems": [

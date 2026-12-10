@@ -13608,6 +13608,80 @@
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
     }
   ],
+  "officialChanges": [
+    {
+      "title": "Army Rules",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "Hearthfyre Arsenal Detachment, First Concern Stratagem",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "Hearthfyre Arsenal Detachment, Graviton Vault Enhancement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "Hearthfyre Arsenal Detachment, Mantle of Elders Enhancement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "Hearthfyre Arsenal Detachment, Optimal Application Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "Hearthfyre Arsenal Detachment, Unwavering Accuracy Stratagem",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "LEAGUES OF VOTANN - Ûthar the Destined, Grim Efficiency Ability",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "Persecution Prospect Detachment, Assailed from Every Angle Detachment Rule",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "Persecution Prospect Detachment, Surgical Saboteur Enhancement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "Persecution Prospect Detachment, Writ of Acquisition Enhancement",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    },
+    {
+      "title": "Persecution Prospect, Dispersed Formation Stratagem",
+      "version": "v1.7",
+      "date": "2026-12-09",
+      "page": "/en/leagues-of-votann/updates"
+    }
+  ],
   "coreStratagems": [
     {
       "name": "Smokescreen",
