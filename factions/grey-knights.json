@@ -5943,6 +5943,14 @@
           ],
           "onlyModel": true
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        }
       ]
     },
     {
@@ -16711,6 +16719,20 @@
           "onlyModel": true,
           "condition": "If it does, until the end of the phase, add 3 to the Attacks and Strength characteristics of melee weapons equipped by this model."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        },
+        {
+          "title": "GREY KNIGHTS - Grand Master, Grand Master in Nemesis Dreadknight – Warrior Strategist Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        }
       ]
     },
     {
@@ -17197,6 +17219,20 @@
           ],
           "onlyModel": true
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        },
+        {
+          "title": "GREY KNIGHTS - Grand Master, Grand Master in Nemesis Dreadknight – Warrior Strategist Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        }
       ]
     },
     {
@@ -17373,6 +17409,14 @@
               "kind": "melee"
             }
           ]
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
         }
       ]
     },
@@ -43597,18 +43641,6 @@
   "officialChanges": [
     {
       "title": "GREY KNIGHTS Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/grey-knights/updates"
-    },
-    {
-      "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/grey-knights/updates"
-    },
-    {
-      "title": "GREY KNIGHTS - Grand Master, Grand Master in Nemesis Dreadknight – Warrior Strategist Ability",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/grey-knights/updates"

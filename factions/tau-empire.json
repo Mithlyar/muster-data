@@ -5620,7 +5620,21 @@
             "condition": "While this model is leading a unit, each time a model in that unit makes an attack that targets an enemy unit within 9\", add 1 to the Wound roll."
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        },
+        {
+          "title": "T’AU EMPIRE - Commander Farsight, Puretide’s Teachings Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      ]
     },
     {
       "id": "3a73-7255-c639-e89e",
@@ -6144,7 +6158,15 @@
             "fromText": true
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      ]
     },
     {
       "id": "6de0-279f-b471-65ca",
@@ -7111,7 +7133,15 @@
             "kind": "ranged"
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      ]
     },
     {
       "id": "4d0d-af9d-53c2-bc31",
@@ -7328,6 +7358,14 @@
               "kind": "ranged"
             }
           ]
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
         }
       ]
     },
@@ -14913,7 +14951,15 @@
           "d631-3ca5-e206-4e6a",
           "72f2-7d0b-80f9-43b7"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "T’AU EMPIRE - Kroot War Shaper, War Leader Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      ]
     },
     {
       "id": "7f73-6728-df6f-1446",
@@ -25898,24 +25944,6 @@
     },
     {
       "title": "T’AU EMPIRE Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/tau-empire/updates"
-    },
-    {
-      "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/tau-empire/updates"
-    },
-    {
-      "title": "T’AU EMPIRE - Commander Farsight, Puretide’s Teachings Ability",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/tau-empire/updates"
-    },
-    {
-      "title": "T’AU EMPIRE - Kroot War Shaper, War Leader Ability",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/tau-empire/updates"

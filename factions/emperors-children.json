@@ -6477,6 +6477,14 @@
           ],
           "condition": "If this unit made a Charge move this turn, improve the Armour Penetration characteristic of melee weapons equipped by this unit by 1."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
+        }
       ]
     },
     {
@@ -6627,6 +6635,14 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
         }
       ]
     },
@@ -9967,6 +9983,14 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
         }
       ]
     },
@@ -13414,6 +13438,14 @@
           "onlyModel": true,
           "condition": "If this model is attached to an Emperor's Children Battleline unit during the Declare Battle Formations step, this model has the Infiltrators and Scouts 6\" ability."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
+        }
       ]
     },
     {
@@ -13763,6 +13795,14 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
         }
       ]
     },
@@ -18994,12 +19034,6 @@
   "officialChanges": [
     {
       "title": "EMPERORS CHILDREN Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/emperors-children/updates"
-    },
-    {
-      "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/emperors-children/updates"

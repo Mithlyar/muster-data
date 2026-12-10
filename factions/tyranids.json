@@ -4574,7 +4574,7 @@
               "range": "Melee",
               "A": "4",
               "skill": "2+",
-              "S": "4",
+              "S": "6",
               "AP": "-2",
               "D": "1",
               "keywords": []
@@ -4631,14 +4631,6 @@
               "condition": "If the target is within range of one or more objective markers, re-roll a Wound roll 1 as well."
             }
           ]
-        }
-      ],
-      "officialChanges": [
-        {
-          "title": "Genestealers, Weapon Updates",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/tyranids/updates"
         }
       ]
     },
@@ -4820,13 +4812,13 @@
               "name": "Twin stranglethorn cannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D6+1",
-              "skill": "2+",
-              "S": "7",
-              "AP": "-1",
+              "A": "4",
+              "skill": "4+",
+              "S": "8",
+              "AP": "-2",
               "D": "2",
               "keywords": [
-                "Blast",
+                "Blast 2",
                 "Twin-linked"
               ]
             }
@@ -4840,13 +4832,12 @@
               "name": "Twin heavy venom cannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D3",
-              "skill": "3+",
-              "S": "9",
-              "AP": "-2",
-              "D": "3",
+              "A": "2",
+              "skill": "4+",
+              "S": "12",
+              "AP": "-3",
+              "D": "D3+3",
               "keywords": [
-                "Blast",
                 "Twin-linked"
               ]
             }
@@ -4958,14 +4949,6 @@
             }
           ],
           "onlyModel": true
-        }
-      ],
-      "officialChanges": [
-        {
-          "title": "Harpy, Weapon Updates",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/tyranids/updates"
         }
       ]
     },
@@ -5940,13 +5923,13 @@
               "name": "Stranglethorn cannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D6+1",
+              "A": "4",
               "skill": "2+",
-              "S": "7",
-              "AP": "-1",
+              "S": "8",
+              "AP": "-2",
               "D": "2",
               "keywords": [
-                "Blast"
+                "Blast 2"
               ]
             }
           ],
@@ -6126,7 +6109,13 @@
       ],
       "officialChanges": [
         {
-          "title": "Hive Tyrant, Weapon Updates",
+          "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        },
+        {
+          "title": "TYRANIDS - Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
           "version": "v1.7",
           "date": "2026-12-09",
           "page": "/en/tyranids/updates"
@@ -15534,6 +15523,14 @@
           "name": "Synapse Range",
           "from": "Synapse"
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
       ]
     },
     {
@@ -15898,6 +15895,20 @@
         {
           "name": "Synapse Range",
           "from": "Domination of the Hive Mind (Aura)"
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        },
+        {
+          "title": "TYRANIDS - The Swarmlord, Hive Commander Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
         }
       ]
     },
@@ -18439,13 +18450,13 @@
               "name": "Stranglethorn cannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D6+1",
+              "A": "4",
               "skill": "2+",
-              "S": "7",
-              "AP": "-1",
+              "S": "8",
+              "AP": "-2",
               "D": "2",
               "keywords": [
-                "Blast"
+                "Blast 2"
               ]
             }
           ],
@@ -18582,7 +18593,13 @@
       ],
       "officialChanges": [
         {
-          "title": "Winged Hive Tyrant, Weapon Updates",
+          "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        },
+        {
+          "title": "TYRANIDS - Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
           "version": "v1.7",
           "date": "2026-12-09",
           "page": "/en/tyranids/updates"
@@ -19128,24 +19145,6 @@
     },
     {
       "title": "TYRANIDS Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/tyranids/updates"
-    },
-    {
-      "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/tyranids/updates"
-    },
-    {
-      "title": "TYRANIDS - Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/tyranids/updates"
-    },
-    {
-      "title": "TYRANIDS - The Swarmlord, Hive Commander Ability",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/tyranids/updates"

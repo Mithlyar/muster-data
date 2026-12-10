@@ -3938,6 +3938,12 @@
       ],
       "officialChanges": [
         {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        },
+        {
           "title": "Chaos Acastus Knight Porphyrion, Abilities Section",
           "version": "v1.7",
           "date": "2026-12-09",
@@ -4152,6 +4158,14 @@
           ],
           "onlyModel": true,
           "condition": "This model has a 5+ invulnerable save against ranged attacks."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
         }
       ]
     },
@@ -4390,6 +4404,14 @@
           "onlyModel": true,
           "condition": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
       ]
     },
     {
@@ -4577,6 +4599,14 @@
           "onlyModel": true,
           "condition": "This model has a 5+ invulnerable save against ranged attacks."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
       ]
     },
     {
@@ -4738,6 +4768,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
         }
       ]
     },
@@ -5016,6 +5054,14 @@
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
       ]
     },
     {
@@ -5293,6 +5339,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
         }
       ]
     },
@@ -15146,6 +15200,14 @@
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
       ]
     },
     {
@@ -15417,6 +15479,12 @@
       "officialChanges": [
         {
           "title": "Knight Desecrator, Obsessive Ruthlessness Ability, Update to Existing Errata",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        },
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
           "version": "v1.7",
           "date": "2026-12-09",
           "page": "/en/chaos-knights/updates"
@@ -16008,6 +16076,14 @@
           "onlyModel": true,
           "condition": "This model has a 5+ invulnerable save against ranged attacks."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
       ]
     },
     {
@@ -16252,6 +16328,14 @@
           "onlyModel": true,
           "condition": "This model has a 5+ invulnerable save against ranged attacks."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
       ]
     },
     {
@@ -16478,6 +16562,14 @@
           ],
           "onlyModel": true,
           "condition": "This model has a 5+ invulnerable save against ranged attacks."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
         }
       ]
     },
@@ -16877,6 +16969,12 @@
       "officialChanges": [
         {
           "title": "Knight Tyrant, Infernal Aegis Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        },
+        {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
           "version": "v1.7",
           "date": "2026-12-09",
           "page": "/en/chaos-knights/updates"
@@ -27204,12 +27302,6 @@
     },
     {
       "title": "Traitoris Lance Detachment, Paragons of Terror Detachment Rule",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/chaos-knights/updates"
-    },
-    {
-      "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/chaos-knights/updates"

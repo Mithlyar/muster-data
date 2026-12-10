@@ -1720,6 +1720,12 @@
           "version": "v1.7",
           "date": "2026-12-09",
           "page": "/en/imperial-knights/updates"
+        },
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -3670,6 +3676,20 @@
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        },
+        {
+          "title": "IMPERIAL KNIGHTS - Canis Rex, Legendary Freeblade Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
       ]
     },
     {
@@ -3883,6 +3903,14 @@
           ],
           "onlyModel": true,
           "condition": "This model has a 5+ invulnerable save against ranged attacks."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -4125,6 +4153,14 @@
           "onlyModel": true,
           "condition": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
       ]
     },
     {
@@ -4319,6 +4355,14 @@
           "onlyModel": true,
           "condition": "This model has a 5+ invulnerable save against ranged attacks."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
       ]
     },
     {
@@ -4483,6 +4527,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-10 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -16068,6 +16120,12 @@
       ],
       "officialChanges": [
         {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        },
+        {
           "title": "Knight Castellan, Ion Aegis Ability",
           "version": "v1.7",
           "date": "2026-12-09",
@@ -16542,6 +16600,14 @@
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
       ]
     },
     {
@@ -16797,6 +16863,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -17628,6 +17702,14 @@
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
       ]
     },
     {
@@ -18007,6 +18089,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -18473,6 +18563,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -18961,6 +19059,14 @@
           ],
           "onlyModel": true
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
       ]
     },
     {
@@ -19270,6 +19376,12 @@
         }
       ],
       "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        },
         {
           "title": "Knight Valiant, Ion Aegis Ability",
           "version": "v1.7",
@@ -19744,6 +19856,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -22596,6 +22716,14 @@
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
       ]
     },
     {
@@ -22879,6 +23007,14 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-9 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
         }
       ]
     },
@@ -28864,12 +29000,6 @@
   ],
   "officialChanges": [
     {
-      "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/imperial-knights/updates"
-    },
-    {
       "title": "Army Rules, Super-heavy Walker",
       "version": "v1.7",
       "date": "2026-12-09",
@@ -28883,12 +29013,6 @@
     },
     {
       "title": "IMPERIAL KNIGHTS Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/imperial-knights/updates"
-    },
-    {
-      "title": "IMPERIAL KNIGHTS - Canis Rex, Legendary Freeblade Ability",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/imperial-knights/updates"

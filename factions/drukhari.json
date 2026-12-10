@@ -1823,7 +1823,21 @@
           "1529-793d-481b-82bf",
           "d20b-783-ccf6-b29d"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "DRUKHARI - Archon, Devious Mastermind Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/drukhari/updates"
+        },
+        {
+          "title": "DRUKHARI - Archon, Lady Malys – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/drukhari/updates"
+        }
+      ]
     },
     {
       "id": "62f8-6a75-5ffb-e83b",
@@ -10609,7 +10623,15 @@
           "1529-793d-481b-82bf",
           "d20b-783-ccf6-b29d"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "DRUKHARI - Archon, Lady Malys – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/drukhari/updates"
+        }
+      ]
     },
     {
       "id": "ae1b-1a96-5b4c-cecc",
@@ -18001,18 +18023,6 @@
   "officialChanges": [
     {
       "title": "Double-cross - Effect Section",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/drukhari/updates"
-    },
-    {
-      "title": "DRUKHARI - Archon, Devious Mastermind Ability",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/drukhari/updates"
-    },
-    {
-      "title": "DRUKHARI - Archon, Lady Malys – Faction Abilities",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/drukhari/updates"

@@ -14041,7 +14041,21 @@
           "73fc-a193-7da1-d9c4",
           "6db9-cede-3810-f1f0"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        },
+        {
+          "title": "IMPERIAL AGENTS - Inquisitor, Power of the Rosette Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      ]
     },
     {
       "id": "264a-fc24-3a98-31dc",
@@ -14195,7 +14209,21 @@
           "4469-7239-717e-9abd",
           "6db9-cede-3810-f1f0"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "IMPERIAL AGENTS - Inquisitor Coteaz, Spy Network Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        },
+        {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      ]
     },
     {
       "id": "f3a6-de9-584e-c394",
@@ -14352,7 +14380,15 @@
             "condition": "While this model is leading a unit, each time a model in that unit makes an attack that targets an enemy unit that does not have the IMPERIUM or CHAOS keywords, add 1 to the Hit roll."
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      ]
     },
     {
       "id": "d4d2-5f39-6a24-60ab",
@@ -14680,7 +14716,15 @@
             "condition": "While this model is leading a unit, each time a model in that unit makes an attack that targets a unit that is Below Half-strength, add 1 to the Hit roll."
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      ]
     },
     {
       "id": "c29e-e398-9588-7f30",
@@ -15335,6 +15379,14 @@
             }
           ],
           "condition": "In your Shooting phase, after this unit has shot, if this model scored a hit with its Jindarii tox-cycler, until the end of the battle, add 2 to the Strength and Damage characteristics of that weapon (to a maximum Damage characteristic of 6)."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
         }
       ]
     },
@@ -30121,6 +30173,14 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
       ]
     },
     {
@@ -30282,6 +30342,14 @@
             }
           ],
           "condition": "when chosen: This unit's attacks that target this unit's hunted unit can re-roll wound rolls of 1."
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
         }
       ]
     }
@@ -30513,24 +30581,6 @@
     },
     {
       "title": "IMPERIAL AGENTS Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/imperial-agents/updates"
-    },
-    {
-      "title": "IMPERIAL AGENTS - Inquisitor Coteaz, Spy Network Ability",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/imperial-agents/updates"
-    },
-    {
-      "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/imperial-agents/updates"
-    },
-    {
-      "title": "IMPERIAL AGENTS - Inquisitor, Power of the Rosette Ability",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/imperial-agents/updates"

@@ -1601,6 +1601,14 @@
           ],
           "onlyModel": true
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
+        }
       ]
     },
     {
@@ -8344,6 +8352,12 @@
           "version": "v1.7",
           "date": "2026-12-09",
           "page": "/en/thousand-sons/updates"
+        },
+        {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
         }
       ]
     },
@@ -8551,6 +8565,14 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
         }
       ]
     },
@@ -9269,7 +9291,15 @@
             "fromText": true
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
+        }
+      ]
     },
     {
       "id": "1724-8c9c-c385-16c6",
@@ -16658,6 +16688,14 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
         }
       ]
     },
@@ -26206,12 +26244,6 @@
   "officialChanges": [
     {
       "title": "Hexwarp Thrallband Detachment, Flow of Magic Detachment Rule, 3rd paragraph",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/thousand-sons/updates"
-    },
-    {
-      "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/thousand-sons/updates"

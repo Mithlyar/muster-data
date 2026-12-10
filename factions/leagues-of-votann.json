@@ -1884,6 +1884,14 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        }
       ]
     },
     {
@@ -2622,7 +2630,15 @@
         "incursion": 1,
         "strike-force": 1,
         "onslaught": 1
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        }
+      ]
     },
     {
       "id": "20c8-d2-586d-623",
@@ -7984,7 +8000,15 @@
             "fromText": true
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        }
+      ]
     },
     {
       "id": "cfbc-9eeb-badb-b28c",
@@ -12642,7 +12666,21 @@
             "fromText": true
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        },
+        {
+          "title": "LEAGUES OF VOTANN - Ûthar the Destined, Grim Efficiency Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        }
+      ]
     },
     {
       "id": "14fe-18ed-9c25-189c",
@@ -13641,18 +13679,6 @@
     },
     {
       "title": "Hearthfyre Arsenal Detachment, Unwavering Accuracy Stratagem",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/leagues-of-votann/updates"
-    },
-    {
-      "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/leagues-of-votann/updates"
-    },
-    {
-      "title": "LEAGUES OF VOTANN - Ûthar the Destined, Grim Efficiency Ability",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/leagues-of-votann/updates"

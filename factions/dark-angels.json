@@ -47284,7 +47284,7 @@
             "W": "16",
             "Ld": "5+",
             "OC": "4",
-            "InvSv": "3+",
+            "InvSv": "4+",
             "base": "60mm"
           },
           "loadout": [
@@ -47372,15 +47372,11 @@
         },
         {
           "name": "Dark Angels Bodyguard",
-          "text": "While this unit is within 3\" of a friendly ^^**Dark Angels Infantry**^^ unit, this unit has Lone Operative."
+          "text": "While this unit is within 3\" of a friendly ^^**Adeptus Astartes Infantry**^^ unit, this unit has Lone Operative."
         },
         {
           "name": "Master Strategist",
           "text": "In your Command phase, you can use this ability. If you do, select one combat doctrine to be active for this unit until the start of your next Command phase, in addition to any other combat doctrine."
-        },
-        {
-          "name": "The Watchers",
-          "text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds."
         }
       ],
       "rules": [
@@ -47399,11 +47395,6 @@
         {
           "id": "c6cc-c38c-dfe6-dbb8",
           "name": "Transhuman Strategist"
-        },
-        {
-          "id": "699c-55ed-7fee-65ab",
-          "name": "Feel No Pain 4+*",
-          "against": "Psychic Attacks and mortal wounds"
         }
       ],
       "maxInArmy": {
@@ -47452,33 +47443,11 @@
             }
           ],
           "condition": "While this unit is within 3\" of a friendly Dark Angels Infantry unit, this unit has Lone Operative."
-        },
-        {
-          "rule": "The Watchers",
-          "stats": [],
-          "abilities": [
-            {
-              "name": "Feel No Pain 4+ (against psychic attacks and mortal wounds)",
-              "text": "This unit has Feel No Pain 4+ against psychic attacks and mortal wounds."
-            }
-          ]
         }
       ],
       "officialChanges": [
         {
-          "title": "Lion El'Jonson, Invulnerable Save",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/dark-angels/updates"
-        },
-        {
           "title": "Lion El'Jonson, The Emperor's Shield Ability",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/dark-angels/updates"
-        },
-        {
-          "title": "Lion El'Jonson, The Watchers Ability",
           "version": "v1.7",
           "date": "2026-12-09",
           "page": "/en/dark-angels/updates"
@@ -53312,7 +53281,7 @@
       "abilities": [
         {
           "name": "Icon of Old Caliban",
-          "text": "While a friendly ^^**Dark Angels**^^ unit is within 6\" of this unit, that unit has Stealth."
+          "text": "While a friendly ^^**Adeptus Astartes**^^ unit is within 6\" of this unit, that unit has Stealth."
         }
       ],
       "rules": [
@@ -69856,18 +69825,6 @@
     },
     {
       "title": "Dark Angels Bodyguard and Primarch of the First Legion Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/dark-angels/updates"
-    },
-    {
-      "title": "Dark Angels Bodyguard and Primarch of the First Legion Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/dark-angels/updates"
-    },
-    {
-      "title": "Icon of Old Caliban",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/dark-angels/updates"

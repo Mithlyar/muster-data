@@ -6372,6 +6372,14 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
       ]
     },
     {
@@ -11073,7 +11081,21 @@
           "c4e3-f6b0-f3aa-9d90",
           "58e9-5212-f5a6-c12d"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        },
+        {
+          "title": "NECRONS - Imotekh the Stormlord, Grand Strategist Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      ]
     },
     {
       "id": "f6f8-8759-3282-2ab",
@@ -14661,6 +14683,20 @@
           ],
           "onlyModel": true
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        },
+        {
+          "title": "NECRONS - Overlord, Overlord with Translocation Shroud, My Will be Done Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
       ]
     },
     {
@@ -14828,7 +14864,21 @@
           "c4e3-f6b0-f3aa-9d90",
           "58e9-5212-f5a6-c12d"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        },
+        {
+          "title": "NECRONS - Overlord, Overlord with Translocation Shroud, My Will be Done Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      ]
     },
     {
       "id": "cabe-2c66-c8b6-de6c",
@@ -18173,6 +18223,14 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
       ]
     },
     {
@@ -19126,7 +19184,15 @@
           "c4e3-f6b0-f3aa-9d90",
           "58e9-5212-f5a6-c12d"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      ]
     },
     {
       "id": "6829-6dcb-b342-afe4",
@@ -21483,24 +21549,6 @@
     },
     {
       "title": "NECRONS Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/necrons/updates"
-    },
-    {
-      "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/necrons/updates"
-    },
-    {
-      "title": "NECRONS - Imotekh the Stormlord, Grand Strategist Ability",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/necrons/updates"
-    },
-    {
-      "title": "NECRONS - Overlord, Overlord with Translocation Shroud, My Will be Done Ability",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/necrons/updates"

@@ -26757,7 +26757,15 @@
           "8a84-a8fd-977e-9118",
           "b5d2-8681-6bba-f05b"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "GENESTEALER CULT - Nexos, Battlefield Analysis Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
+        }
+      ]
     },
     {
       "id": "d213-efd8-a2b4-42d2",
@@ -35369,12 +35377,6 @@
     },
     {
       "title": "GENESTEALER CULT Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/genestealer-cults/updates"
-    },
-    {
-      "title": "GENESTEALER CULT - Nexos, Battlefield Analysis Ability",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/genestealer-cults/updates"

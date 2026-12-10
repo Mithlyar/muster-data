@@ -6854,6 +6854,20 @@
             }
           ]
         }
+      ],
+      "officialChanges": [
+        {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        },
+        {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Fevered Strategist Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
       ]
     },
     {
@@ -6991,7 +7005,15 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      ]
     },
     {
       "id": "8597-d6dd-511e-80ae",
@@ -18413,7 +18435,15 @@
             "fromText": true
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      ]
     },
     {
       "id": "c5a7-5f07-2b1a-8f98",
@@ -18557,7 +18587,15 @@
         "unitIds": [
           "8467-b3a2-2597-de0d"
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      ]
     },
     {
       "id": "c15c-2b5a-dcab-7627",
@@ -18723,6 +18761,14 @@
               "condition": "Until the end of the phase, each time this unit makes a ranged attack that targets the selected unit, re-roll a Hit roll of 1 (if that attack is made with a Blast weapon, you can re-roll the Hit roll instead)."
             }
           ]
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
         }
       ]
     },
@@ -19722,6 +19768,14 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "officialChanges": [
+        {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
         }
       ]
     },
@@ -27751,7 +27805,15 @@
             "kind": "melee"
           }
         ]
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      ]
     },
     {
       "id": "14fe-18ed-9c25-189c",
@@ -31358,18 +31420,6 @@
   "officialChanges": [
     {
       "title": "DEATH GUARD Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/death-guard/updates"
-    },
-    {
-      "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/death-guard/updates"
-    },
-    {
-      "title": "DEATH GUARD - Daemon Prince of Nurgle, Fevered Strategist Ability",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/death-guard/updates"

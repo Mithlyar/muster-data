@@ -1,5 +1,1212 @@
 [
   {
+    "dataVersion": "e5a5ae6-f7862820",
+    "previousDataVersion": "e5a5ae6-ea67e25d",
+    "date": "2026-12-10T06:37:26.402Z",
+    "entries": [
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Inquisitor: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "3e57-b15c-5580-1de1",
+        "official": {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Inquisitor: Power of the Rosette Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "3e57-b15c-5580-1de1",
+        "official": {
+          "title": "IMPERIAL AGENTS - Inquisitor, Power of the Rosette Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Inquisitor Coteaz: Spy Network Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "264a-fc24-3a98-31dc",
+        "official": {
+          "title": "IMPERIAL AGENTS - Inquisitor Coteaz, Spy Network Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Inquisitor Coteaz: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "264a-fc24-3a98-31dc",
+        "official": {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Inquisitor Draxus: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "f3a6-de9-584e-c394",
+        "official": {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Inquisitor Greyfax: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "6e0e-b9a2-f53d-ad0e",
+        "official": {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Inquisitor Kroyle: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "2a3f-b53b-6ea4-6da9",
+        "official": {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Watch Captain Artemis: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "f158-1e0b-585b-bf40",
+        "official": {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Watch Master: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "cfa5-df26-a886-9975",
+        "official": {
+          "title": "IMPERIAL AGENTS - Inquisitor, Inquisitor Coteaz, Inquisitor Draxus, Inquisitor Greyfax, Inquisitor Kroyle, Watch Captain Artemis, Watch Master – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-agents/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Acastus Knight Porphyrion: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "fe77-6f85-5ddb-65bf",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Cerastus Knight Acheron: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "ec6e-d1d6-f7c6-d008",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Cerastus Knight Atrapos: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "8b1d-9029-f9e1-42d9",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Cerastus Knight Castigator: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "b6e5-911b-93f-476",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Cerastus Knight Lancer: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "4175-82c6-8e96-bef8",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Questoris Knight Magaera: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "2d0e-5b83-b678-56dc",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Questoris Knight Styrix: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "106c-4bdf-79a4-1c70",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Abominant: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "a78d-828b-302b-1bec",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Desecrator: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "7a51-8f1f-7290-d9d2",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Despoiler: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "0119-8c04-435e-c782",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Rampager: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "61e0-e55b-1926-44df",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Ruinator: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "c0a2-eb65-6d34-5bc6",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Tyrant: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "87ea-c7bd-6df0-f056",
+        "official": {
+          "title": "Chaos Acastus Knight Aterius, Chaos Acastus Knight Porphyrion, Chaos Cerastus Knight Acheron, Chaos Cerastus Knight Atrapos, Chaos Cerastus Knight Castigator, Chaos Cerastus Knight Lancer, Chaos Questoris Knight Magaera, Chaos Questoris Knight Styrix, Knight Abominant, Knight Desecrator, Knight Despoiler, Knight Rampager, Knight Ruinator, Knight Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/chaos-knights/updates"
+        }
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Lion El'Jonson: InvSv 3+ → 4+; ability Dark Angels Bodyguard changed; ability The Watchers gone",
+        "unitId": "15d3-ebc7-d28b-daf4"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Ravenwing Darkshroud: ability Icon of Old Caliban changed",
+        "unitId": "152b-a271-df2b-21a9"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "changed",
+        "text": "Daemon Prince of Nurgle: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "4cb3-e6b6-4e82-23bf",
+        "official": {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "changed",
+        "text": "Daemon Prince of Nurgle: Fevered Strategist Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "4cb3-e6b6-4e82-23bf",
+        "official": {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Fevered Strategist Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "changed",
+        "text": "Daemon Prince of Nurgle with wings: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "f4d7-244d-16c4-f2f3",
+        "official": {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "changed",
+        "text": "Lord of Contagion: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "8700-3d3-efbb-ef8d",
+        "official": {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "changed",
+        "text": "Lord of Poxes: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "c5a7-5f07-2b1a-8f98",
+        "official": {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "changed",
+        "text": "Lord of Virulence: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "c15c-2b5a-dcab-7627",
+        "official": {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "changed",
+        "text": "Mortarion: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "f5ac-4f37-fe7b-36b6",
+        "official": {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "changed",
+        "text": "Typhus: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "e6a4-7055-fd23-5123",
+        "official": {
+          "title": "DEATH GUARD - Daemon Prince of Nurgle, Daemon Prince of Nurgle with wings, Lord of Contagion, Lord of Poxes, Lord of Virulence, Mortarion, Typhus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/death-guard/updates"
+        }
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "changed",
+        "text": "Archon: Devious Mastermind Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "5c1c-fa4a-3234-c711",
+        "official": {
+          "title": "DRUKHARI - Archon, Devious Mastermind Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/drukhari/updates"
+        }
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "changed",
+        "text": "Archon: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "5c1c-fa4a-3234-c711",
+        "official": {
+          "title": "DRUKHARI - Archon, Lady Malys – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/drukhari/updates"
+        }
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "changed",
+        "text": "Lady Malys: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "a223-234b-7886-fccc",
+        "official": {
+          "title": "DRUKHARI - Archon, Lady Malys – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/drukhari/updates"
+        }
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "changed",
+        "text": "Daemon Prince of Slaanesh: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "ad59-b823-900d-ee2d",
+        "official": {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
+        }
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "changed",
+        "text": "Daemon Prince of Slaanesh with Wings: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "e452-08be-33e6-3864",
+        "official": {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
+        }
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "changed",
+        "text": "Fulgrim: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "1e0a-cf2b-6602-2a34",
+        "official": {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
+        }
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "changed",
+        "text": "Lord Exultant: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "7b4c-dfe0-6a0a-304a",
+        "official": {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
+        }
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "changed",
+        "text": "Lucius the Eternal: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "e390-b58b-db9-816",
+        "official": {
+          "title": "EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/emperors-children/updates"
+        }
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Nexos: Battlefield Analysis Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "55c7-90e0-419-44f9",
+        "official": {
+          "title": "GENESTEALER CULT - Nexos, Battlefield Analysis Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/genestealer-cults/updates"
+        }
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Castellan Crowe: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "9ddb-760d-8cf7-1c8a",
+        "official": {
+          "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        }
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Grand Master: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "1a56-706b-a8f1-631a",
+        "official": {
+          "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        }
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Grand Master: Warrior Strategist Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "1a56-706b-a8f1-631a",
+        "official": {
+          "title": "GREY KNIGHTS - Grand Master, Grand Master in Nemesis Dreadknight – Warrior Strategist Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        }
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Grand Master in Nemesis Dreadknight: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "3625-f9f1-122b-bf9d",
+        "official": {
+          "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        }
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Grand Master in Nemesis Dreadknight: Warrior Strategist Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "3625-f9f1-122b-bf9d",
+        "official": {
+          "title": "GREY KNIGHTS - Grand Master, Grand Master in Nemesis Dreadknight – Warrior Strategist Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        }
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Grand Master Voldus: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "7256-bb3a-3e79-31fe",
+        "official": {
+          "title": "GREY KNIGHTS - Castellan Crowe, Grand Master, Grand Master in Nemesis Dreadknight, Grand Master Voldus – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/grey-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Acastus Knight Porphyrion: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "61c9-8baf-22b4-5d84",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Canis Rex: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "55fb-9c91-1a4f-3037",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Canis Rex: Legendary Freeblade Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "55fb-9c91-1a4f-3037",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Canis Rex, Legendary Freeblade Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Cerastus Knight Acheron: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "11d3-167b-6dff-a4c2",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Cerastus Knight Atrapos: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "37a7-d156-1e4c-8fe1",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Cerastus Knight Castigator: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "1654-5c17-474e-2d84",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Cerastus Knight Lancer: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "9ee-e289-bc6c-d943",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Castellan: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "6e36-f85-1c3b-8bf3",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Crusader: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "1e27-a6de-3840-a050",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Defender: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "f12b-ca2a-9c87-79bb",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Errant: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "9efd-ec72-353f-4b23",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Gallant: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "eb4-4a67-11e9-3cb8",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Paladin: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "8441-8356-5e7c-69ee",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Preceptor: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "ebd9-7175-3f0c-72a9",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Valiant: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "8fb9-50b2-adc6-161a",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Warden: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "c609-c87e-f9dd-5006",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Questoris Knight Magaera: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "adfa-19fc-7337-7350",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Questoris Knight Styrix: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "f8f3-a438-1212-93e8",
+        "official": {
+          "title": "IMPERIAL KNIGHTS - Acastus Knight Aterius, Acastus Knight Porphyrion, Canis Rex, Cerastus Knight Acheron, Cerastus Knight Atrapos, Cerastus Knight Castigator, Cerastus Knight Lancer, Knight Castellan, Knight Crusader, Knight Defender, Knight Errant, Knight Gallant, Knight Paladin, Knight Preceptor, Knight Valiant, Knight Warden, Questoris Knight Magaera, Questoris Knight Styrix – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/imperial-knights/updates"
+        }
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "changed",
+        "text": "Berehk Stornbröw: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "c7ea-1b76-c8c1-4786",
+        "official": {
+          "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        }
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "changed",
+        "text": "Buri Aegnirssen: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "b7e1-55fd-9aae-b690",
+        "official": {
+          "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        }
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "changed",
+        "text": "Kâhl: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "1b00-2abb-718f-def6",
+        "official": {
+          "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        }
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "changed",
+        "text": "Ûthar the Destined: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "2e6e-95a1-60ad-7b1c",
+        "official": {
+          "title": "LEAGUES OF VOTANN - Berehk Stornbröw, Buri Aegnirssen, Kâhl, Ûthar the Destined – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        }
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "changed",
+        "text": "Ûthar the Destined: Grim Efficiency Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "2e6e-95a1-60ad-7b1c",
+        "official": {
+          "title": "LEAGUES OF VOTANN - Ûthar the Destined, Grim Efficiency Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/leagues-of-votann/updates"
+        }
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "Catacomb Command Barge: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "e667-b37c-61c-4893",
+        "official": {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "Imotekh the Stormlord: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "49fd-a80d-8cc0-c76b",
+        "official": {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "Imotekh the Stormlord: Grand Strategist Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "49fd-a80d-8cc0-c76b",
+        "official": {
+          "title": "NECRONS - Imotekh the Stormlord, Grand Strategist Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "Overlord: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "dbe5-257e-e2bd-1b40",
+        "official": {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "Overlord: My Will be Done Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "dbe5-257e-e2bd-1b40",
+        "official": {
+          "title": "NECRONS - Overlord, Overlord with Translocation Shroud, My Will be Done Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "Overlord with Translocation Shroud: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "2e4-afdd-efdd-c5c8",
+        "official": {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "Overlord with Translocation Shroud: My Will be Done Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "2e4-afdd-efdd-c5c8",
+        "official": {
+          "title": "NECRONS - Overlord, Overlord with Translocation Shroud, My Will be Done Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "The Silent King: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "7422-7fbf-8694-364c",
+        "official": {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "Trazyn the Infinite: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "c1e6-b88a-2003-174d",
+        "official": {
+          "title": "NECRONS - Catacomb Command Barge, Imotekh the Stormlord, Overlord, Overlord with Translocation Shroud, The Silent King, Trazyn the Infinite – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/necrons/updates"
+        }
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Logan Grimnar: ability High King of Fenris changed",
+        "unitId": "c65-46c6-3a62-80c"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Venerable Dreadnought: ability Fervour of the Ancients changed",
+        "unitId": "c125-1106-f06d-9682"
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "changed",
+        "text": "Commander Farsight: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "a67c-e2aa-41d7-e91e",
+        "official": {
+          "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "changed",
+        "text": "Commander Farsight: Puretide’s Teachings Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "a67c-e2aa-41d7-e91e",
+        "official": {
+          "title": "T’AU EMPIRE - Commander Farsight, Puretide’s Teachings Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "changed",
+        "text": "Commander in Coldstar Battlesuit: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "3a73-7255-c639-e89e",
+        "official": {
+          "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "changed",
+        "text": "Commander in Enforcer Battlesuit: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "99fa-35-ba6e-5354",
+        "official": {
+          "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "changed",
+        "text": "Commander Shadowsun: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "4d0d-af9d-53c2-bc31",
+        "official": {
+          "title": "T’AU EMPIRE - Commander Farsight, Commander in Coldstar Battlesuit, Commander in Enforcer Battlesuit, Commander Shadowsun – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "changed",
+        "text": "Kroot War Shaper: War Leader Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "e9bc-7a6e-322c-87fd",
+        "official": {
+          "title": "T’AU EMPIRE - Kroot War Shaper, War Leader Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tau-empire/updates"
+        }
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "changed",
+        "text": "Ahriman: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "3bfa-bf00-b5ed-cc81",
+        "official": {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
+        }
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "changed",
+        "text": "Daemon Prince of Tzeentch: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "eccd-e442-607b-3fd0",
+        "official": {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
+        }
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "changed",
+        "text": "Daemon Prince of Tzeentch with wings: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "66f4-929e-1769-f277",
+        "official": {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
+        }
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "changed",
+        "text": "Exalted Sorcerer: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "c3a6-8fab-45f0-2d45",
+        "official": {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
+        }
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "changed",
+        "text": "Magnus the Red: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "91dc-9aad-0505-52a8",
+        "official": {
+          "title": "THOUSAND SONS\n- Ahriman, Daemon Prince of Tzeentch, Daemon Prince of Tzeentch with Wings, Exalted Sorcerer, Exalted Sorcerer on Disk of Tzeentch, Magnus the Red – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/thousand-sons/updates"
+        }
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Genestealers: Genestealers claws and talons: S 4 → 6",
+        "unitId": "853e-48b8-4cc5-3704"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Harpy: Twin stranglethorn cannon: A D6+1 → 4, BS 2+ → 4+, S 7 → 8, AP -1 → -2, +[Blast 2], −[Blast]; Twin heavy venom cannon: A D3 → 2, BS 3+ → 4+, S 9 → 12, AP -2 → -3, D 3 → D3+3, −[Blast]",
+        "unitId": "c679-b06a-750b-e7f7"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Hive Tyrant: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "3e96-8098-3401-77af",
+        "official": {
+          "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Hive Tyrant: Will of the Hive Mind Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "3e96-8098-3401-77af",
+        "official": {
+          "title": "TYRANIDS - Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Hive Tyrant: Stranglethorn cannon: A D6+1 → 4, S 7 → 8, AP -1 → -2, +[Blast 2], −[Blast]",
+        "unitId": "3e96-8098-3401-77af"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Tervigon: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "cd6d-87b3-125a-f372",
+        "official": {
+          "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "The Swarmlord: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "13f7-1a3-eff-7393",
+        "official": {
+          "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "The Swarmlord: Hive Commander Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "13f7-1a3-eff-7393",
+        "official": {
+          "title": "TYRANIDS - The Swarmlord, Hive Commander Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Winged Hive Tyrant: Faction Abilities rewritten by Games Workshop (v1.7)",
+        "unitId": "fa68-fcb9-38c-cd0f",
+        "official": {
+          "title": "TYRANIDS - Hive Tyrant, Tervigon, The Swarmlord, Winged Hive Tyrant – Faction Abilities",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Winged Hive Tyrant: Will of the Hive Mind Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "fa68-fcb9-38c-cd0f",
+        "official": {
+          "title": "TYRANIDS - Hive Tyrant, Winged Hive Tyrant, Will of the Hive Mind Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/tyranids/updates"
+        }
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Winged Hive Tyrant: Stranglethorn cannon: A D6+1 → 4, S 7 → 8, AP -1 → -2, +[Blast 2], −[Blast]",
+        "unitId": "fa68-fcb9-38c-cd0f"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "changed",
+        "text": "Daemon Prince of Khorne: Direct the Slaughter Ability rewritten by Games Workshop (v1.7)",
+        "unitId": "40c5-9ebd-6d42-2855",
+        "official": {
+          "title": "WORLD EATERS - Daemon Prince of Khorne, Direct the Slaughter Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/world-eaters/updates"
+        }
+      }
+    ]
+  },
+  {
     "dataVersion": "e5a5ae6-ea67e25d",
     "previousDataVersion": "e5a5ae6-702d325c",
     "date": "2026-12-10T04:35:22.724Z",
@@ -22679,593 +23886,6 @@
         "factionId": "imperial-knights",
         "kind": "changed",
         "text": "Skitarii Rangers: datasheet changed"
-      }
-    ]
-  },
-  {
-    "dataVersion": "4d2f57e-912775a0",
-    "previousDataVersion": "4d2f57e-71afdaa9",
-    "date": "2026-10-30T06:46:31.287Z",
-    "entries": [
-      {
-        "factionId": "adepta-sororitas",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-custodes",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-mechanicus",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-mechanicus",
-        "kind": "changed",
-        "text": "Skitarii Rangers: datasheet changed"
-      },
-      {
-        "factionId": "agents-of-the-imperium",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Crusader Squad: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Death Company Marines: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Red Corsairs Raiders: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "genestealer-cults",
-        "kind": "changed",
-        "text": "Atalan Jackals: datasheet changed"
-      },
-      {
-        "factionId": "grey-knights",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "imperial-knights",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "imperial-knights",
-        "kind": "changed",
-        "text": "Skitarii Rangers: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Assault Squad: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Eradicator Squad with Melta Rifles: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Heavy Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Inquisitorial Agents: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Intercessor Squad: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Outrider Squad: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Scout Squad: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Sternguard Veteran Squad: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Terminator Squad: datasheet changed"
       }
     ]
   }
