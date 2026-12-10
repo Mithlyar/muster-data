@@ -2565,7 +2565,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 80
+          "points": 85
         }
       ],
       "models": [
@@ -2601,7 +2601,7 @@
               "skill": "2+",
               "S": "6",
               "AP": "-2",
-              "D": "2",
+              "D": "3",
               "keywords": [
                 "Devastating Wounds",
                 "Twin-linked"
@@ -3833,7 +3833,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "models": [
@@ -3867,7 +3867,7 @@
               "range": "36\"",
               "A": "D6+3",
               "skill": "3+",
-              "S": "9",
+              "S": "10",
               "AP": "-3",
               "D": "3",
               "keywords": [
@@ -4535,12 +4535,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 75
+          "points": 80
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 140
+          "points": 150
         }
       ],
       "models": [
@@ -4779,7 +4779,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 185
+          "points": 175
         }
       ],
       "models": [
@@ -5903,14 +5903,12 @@
               "name": "Heavy venom cannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D3",
+              "A": "2",
               "skill": "2+",
-              "S": "9",
-              "AP": "-2",
-              "D": "3",
-              "keywords": [
-                "Blast"
-              ]
+              "S": "12",
+              "AP": "-3",
+              "D": "D3+3",
+              "keywords": []
             }
           ],
           "tags": [
@@ -10735,7 +10733,7 @@
       "extraCopyCost": [
         {
           "fromCopy": 2,
-          "points": 20
+          "points": 40
         }
       ],
       "selfEffects": [
@@ -10980,7 +10978,7 @@
       "extraCopyCost": [
         {
           "fromCopy": 2,
-          "points": 20
+          "points": 30
         }
       ],
       "selfEffects": [
@@ -11075,7 +11073,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 130
+          "points": 140
         }
       ],
       "models": [
@@ -11107,7 +11105,7 @@
               "kind": "melee",
               "range": "Melee",
               "A": "6",
-              "skill": "3+",
+              "skill": "2+",
               "S": "14",
               "AP": "-3",
               "D": "D6+1",
@@ -11118,10 +11116,10 @@
               "kind": "melee",
               "range": "Melee",
               "A": "12",
-              "skill": "3+",
+              "skill": "2+",
               "S": "6",
               "AP": "-1",
-              "D": "1",
+              "D": "2",
               "keywords": []
             }
           ]
@@ -17578,12 +17576,12 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 55
+          "points": 85
         },
         {
           "minModels": 4,
           "maxModels": 6,
-          "points": 110
+          "points": 140
         }
       ],
       "models": [
@@ -18431,14 +18429,12 @@
               "name": "Heavy venom cannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D3",
+              "A": "2",
               "skill": "2+",
-              "S": "9",
-              "AP": "-2",
-              "D": "3",
-              "keywords": [
-                "Blast"
-              ]
+              "S": "12",
+              "AP": "-3",
+              "D": "D3+3",
+              "keywords": []
             }
           ],
           "tags": [

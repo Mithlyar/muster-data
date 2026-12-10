@@ -1461,12 +1461,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 140
+          "points": 150
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 280
+          "points": 300
         }
       ],
       "models": [
@@ -1514,12 +1514,14 @@
               "name": "Aberrant weapons",
               "kind": "melee",
               "range": "Melee",
-              "A": "3",
+              "A": "4",
               "skill": "3+",
               "S": "7",
               "AP": "-2",
               "D": "2",
-              "keywords": []
+              "keywords": [
+                "Lance"
+              ]
             }
           ]
         }
@@ -1611,7 +1613,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 85
+          "points": 95
         }
       ],
       "models": [
@@ -1646,8 +1648,10 @@
               "skill": "3+",
               "S": "12",
               "AP": "-2",
-              "D": "D6+1",
-              "keywords": []
+              "D": "D3+3",
+              "keywords": [
+                "Lance"
+              ]
             }
           ],
           "tags": [
@@ -2161,12 +2165,13 @@
               "name": "Heavy mining tool",
               "kind": "melee",
               "range": "Melee",
-              "A": "2",
+              "A": "3",
               "skill": "3+",
               "S": "5",
               "AP": "-2",
               "D": "3",
               "keywords": [
+                "Anti-Monster 4+",
                 "Anti-Vehicle 4+"
               ]
             }
@@ -2185,7 +2190,10 @@
               "S": "5",
               "AP": "-2",
               "D": "1",
-              "keywords": []
+              "keywords": [
+                "Anti-Monster 4+",
+                "Anti-Vehicle 4+"
+              ]
             }
           ]
         }
@@ -8054,12 +8062,12 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 70
+          "points": 65
         },
         {
           "minModels": 20,
           "maxModels": 20,
-          "points": 145
+          "points": 130
         }
       ],
       "models": [
@@ -10149,12 +10157,12 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 70
+          "points": 65
         },
         {
           "minModels": 20,
           "maxModels": 20,
-          "points": 135
+          "points": 120
         }
       ],
       "models": [
@@ -13562,12 +13570,12 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 70
+          "points": 65
         },
         {
           "minModels": 20,
           "maxModels": 20,
-          "points": 135
+          "points": 130
         }
       ],
       "models": [
@@ -16854,7 +16862,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 115
+          "points": 105
         }
       ],
       "models": [
@@ -17216,7 +17224,7 @@
         {
           "minModels": 2,
           "maxModels": 2,
-          "points": 140
+          "points": 130
         }
       ],
       "models": [
@@ -21436,7 +21444,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 195
+          "points": 180
         }
       ],
       "models": [
@@ -26862,7 +26870,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 80
+          "points": 85
         }
       ],
       "models": [
@@ -26898,7 +26906,7 @@
               "skill": "2+",
               "S": "6",
               "AP": "-2",
-              "D": "2",
+              "D": "3",
               "keywords": [
                 "Devastating Wounds",
                 "Twin-linked"
@@ -27790,7 +27798,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 60
+          "points": 75
         }
       ],
       "models": [
@@ -27953,12 +27961,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 75
+          "points": 80
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 140
+          "points": 150
         }
       ],
       "models": [
@@ -27992,7 +28000,7 @@
               "range": "Melee",
               "A": "4",
               "skill": "2+",
-              "S": "4",
+              "S": "6",
               "AP": "-2",
               "D": "1",
               "keywords": []
@@ -28467,7 +28475,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 260
+          "points": 245
         }
       ],
       "models": [
@@ -28892,7 +28900,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 290
+          "points": 275
         }
       ],
       "models": [

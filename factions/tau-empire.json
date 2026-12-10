@@ -4757,7 +4757,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 50
+          "points": 40
         }
       ],
       "models": [
@@ -9599,7 +9599,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 50
+          "points": 40
         }
       ],
       "models": [
@@ -15836,7 +15836,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 2100
+          "points": 100
         }
       ],
       "models": [
@@ -18250,7 +18250,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 190
+          "points": 180
         }
       ],
       "models": [
@@ -21147,7 +21147,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 375
+          "points": 360
         }
       ],
       "models": [
@@ -21541,7 +21541,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 70
+          "points": 65
         }
       ],
       "models": [
@@ -22801,7 +22801,7 @@
         {
           "minModels": 2,
           "maxModels": 2,
-          "points": 240
+          "points": 250
         }
       ],
       "models": [

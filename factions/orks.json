@@ -1140,7 +1140,7 @@
     {
       "id": "7d3c-eecc-1311-4e7e",
       "name": "Kaptin's Hat",
-      "points": 25,
+      "points": 35,
       "detachmentId": "f782-e3f1-c132-fe52",
       "text": "**BIG MEK/WARBOSS INFANTRY** model only. When both players have deployed their armies, you can redeploy up to three friendly **ORKS INFANTRY** units. When doing so, you can set those units up in **strategic reserves**, regardless of how many units are already in **strategic reserves**.",
       "bearers": [
@@ -1559,7 +1559,7 @@
     {
       "id": "49a8-06a7-c692-fc7b",
       "name": "Targetin' Gizmos",
-      "points": 25,
+      "points": 35,
       "detachmentId": "63cc-721f-b263-9d4a",
       "text": "**WAGON** unit only. While a **BIG MEK** model is embarked within this unit:\n- This unit's ranged attacks have **[IGNORES COVER]**.\n- If this unit is **riled up**, this unit's ranged attacks have **[SUSTAINED HITS 1]**.",
       "effects": {
@@ -1924,7 +1924,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 30
+          "points": 25
         }
       ],
       "models": [
@@ -2273,7 +2273,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 160
+          "points": 170
         }
       ],
       "models": [
@@ -3395,7 +3395,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 160
+          "points": 165
         }
       ],
       "models": [
@@ -3508,7 +3508,7 @@
       "extraCopyCost": [
         {
           "fromCopy": 3,
-          "points": 20
+          "points": 25
         }
       ],
       "selfEffects": [
@@ -5824,7 +5824,7 @@
         {
           "minModels": 6,
           "maxModels": 6,
-          "points": 120
+          "points": 110
         }
       ],
       "models": [
@@ -9271,7 +9271,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 325
+          "points": 305
         }
       ],
       "models": [
@@ -9518,7 +9518,7 @@
         {
           "minModels": 11,
           "maxModels": 20,
-          "points": 80
+          "points": 90
         }
       ],
       "models": [
@@ -13025,7 +13025,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 175
+          "points": 185
         }
       ],
       "models": [
@@ -13709,7 +13709,7 @@
         {
           "minModels": 4,
           "maxModels": 6,
-          "points": 275
+          "points": 285
         }
       ],
       "models": [
@@ -13860,7 +13860,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 125
+          "points": 115
         }
       ],
       "models": [
@@ -15644,7 +15644,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 55
+          "points": 65
         }
       ],
       "models": [
@@ -16114,7 +16114,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 345
+          "points": 325
         }
       ],
       "models": [
@@ -16528,7 +16528,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 165
+          "points": 175
         }
       ],
       "models": [
@@ -16726,12 +16726,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 115
+          "points": 110
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 230
+          "points": 220
         }
       ],
       "models": [
@@ -17056,7 +17056,7 @@
       "extraCopyCost": [
         {
           "fromCopy": 3,
-          "points": 30
+          "points": 20
         }
       ],
       "caps": [
@@ -18595,12 +18595,12 @@
         {
           "minModels": 4,
           "maxModels": 4,
-          "points": 130
+          "points": 120
         },
         {
           "minModels": 5,
           "maxModels": 8,
-          "points": 260
+          "points": 240
         }
       ],
       "models": [
@@ -19065,12 +19065,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 70
+          "points": 65
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 140
+          "points": 130
         }
       ],
       "models": [
@@ -19331,7 +19331,7 @@
         {
           "minModels": 6,
           "maxModels": 6,
-          "points": 160
+          "points": 170
         }
       ],
       "models": [
@@ -19762,7 +19762,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 60
+          "points": 70
         }
       ],
       "models": [

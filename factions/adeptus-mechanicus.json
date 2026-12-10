@@ -1006,7 +1006,7 @@
     {
       "id": "a886-5b5b-d3b2-cf38",
       "name": "Necromechanic",
-      "points": 20,
+      "points": 40,
       "detachmentId": "f67d-6f59-21b8-e1f9",
       "text": "Once per battle round, when a saving throw made for a friendly **^^Legio Cybernetica^^** or **^^Adeptus Mechanicus Vehicle^^** model within 12\" of the bearer is failed, the bearer can use this Enhancement. If they do, change the Damage characteristic of that attack to 0."
     },
@@ -3985,7 +3985,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 220
+          "points": 245
         }
       ],
       "models": [
@@ -4170,7 +4170,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 100
+          "points": 90
         }
       ],
       "models": [
@@ -6510,12 +6510,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 60
+          "points": 50
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 120
+          "points": 100
         }
       ],
       "models": [
@@ -6933,7 +6933,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -11522,7 +11522,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -11696,7 +11696,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -12840,12 +12840,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 65
+          "points": 55
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 130
+          "points": 110
         }
       ],
       "models": [
@@ -13284,7 +13284,7 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 100
+          "points": 90
         }
       ],
       "models": [
@@ -13725,7 +13725,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 90
+          "points": 80
         }
       ],
       "models": [
@@ -18856,17 +18856,17 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 80
+          "points": 85
         },
         {
           "minModels": 2,
           "maxModels": 2,
-          "points": 160
+          "points": 170
         },
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 250
+          "points": 265
         }
       ],
       "models": [
@@ -19337,7 +19337,7 @@
         {
           "minModels": 3,
           "maxModels": 4,
-          "points": 300
+          "points": 320
         }
       ],
       "models": [
@@ -19631,12 +19631,12 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 140
+          "points": 130
         },
         {
           "minModels": 4,
           "maxModels": 6,
-          "points": 290
+          "points": 260
         }
       ],
       "models": [
@@ -20664,7 +20664,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 425
+          "points": 435
         }
       ],
       "models": [
@@ -23860,7 +23860,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "models": [
@@ -27307,7 +27307,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 150
+          "points": 160
         }
       ],
       "models": [
@@ -32188,7 +32188,7 @@
         {
           "minModels": 4,
           "maxModels": 4,
-          "points": 50
+          "points": 60
         }
       ],
       "models": [
@@ -32986,7 +32986,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "models": [
@@ -33245,7 +33245,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -33957,7 +33957,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 35
+          "points": 30
         }
       ],
       "models": [
@@ -34558,7 +34558,7 @@
         {
           "minModels": 10,
           "maxModels": 15,
-          "points": 85
+          "points": 80
         }
       ],
       "models": [
@@ -35002,7 +35002,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 160
+          "points": 170
         }
       ],
       "models": [
@@ -36138,17 +36138,17 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 55
+          "points": 50
         },
         {
           "minModels": 2,
           "maxModels": 2,
-          "points": 95
+          "points": 90
         },
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 140
+          "points": 130
         }
       ],
       "models": [
@@ -36963,7 +36963,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 55
+          "points": 65
         }
       ],
       "models": [
@@ -37799,7 +37799,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 180
+          "points": 205
         }
       ],
       "models": [
@@ -38385,7 +38385,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -38770,7 +38770,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 125
+          "points": 115
         }
       ],
       "models": [

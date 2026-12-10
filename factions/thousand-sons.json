@@ -793,7 +793,7 @@
     {
       "id": "eef6-4b12-1eff-f412",
       "name": "Lord of Forbidden Lore",
-      "points": 20,
+      "points": 15,
       "detachmentId": "9aba-cb08-cd38-9e01",
       "text": "Each time the bearer manifests a Ritual, while resolving the Ritual, add 6\" to its range.",
       "keywords": [
@@ -1148,7 +1148,7 @@
     {
       "id": "ae8c-980f-21c4-5290",
       "name": "Stave Abominus",
-      "points": 20,
+      "points": 15,
       "detachmentId": "7510-5cb8-60fe-61a0",
       "text": "The bearer's melee weapons have the [Sustained Hits D3] and [Devastating Wounds] abilities.",
       "effects": {
@@ -1231,7 +1231,7 @@
     {
       "id": "44f2-27ca-fad5-70ad",
       "name": "Curse of Life",
-      "points": 20,
+      "points": 30,
       "detachmentId": "4b8b-16b7-091d-7b6f",
       "text": "When this model **heals** as a result of the **Sorcerous Invigoration detachment rule**, you can add 3 to the number of wounds **healed**.",
       "keywords": [
@@ -1456,7 +1456,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 105
+          "points": 95
         }
       ],
       "models": [
@@ -7927,7 +7927,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 185
+          "points": 175
         }
       ],
       "models": [
@@ -8177,7 +8177,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 170
+          "points": 185
         }
       ],
       "models": [
@@ -8363,7 +8363,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 170
+          "points": 160
         }
       ],
       "models": [
@@ -8512,8 +8512,8 @@
       },
       "extraCopyCost": [
         {
-          "fromCopy": 2,
-          "points": 10
+          "fromCopy": 3,
+          "points": 20
         }
       ],
       "selfEffects": [
@@ -9281,7 +9281,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 95
+          "points": 85
         }
       ],
       "models": [
@@ -10852,7 +10852,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -11380,7 +11380,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 175
+          "points": 160
         }
       ],
       "models": [
@@ -12138,7 +12138,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 105
+          "points": 100
         }
       ],
       "models": [
@@ -12338,7 +12338,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 305
+          "points": 285
         }
       ],
       "models": [
@@ -14035,7 +14035,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "models": [
@@ -15039,7 +15039,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 320
+          "points": 310
         }
       ],
       "models": [
@@ -16458,7 +16458,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 455
+          "points": 440
         }
       ],
       "models": [
@@ -17375,7 +17375,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 115
+          "points": 105
         }
       ],
       "models": [
@@ -18411,7 +18411,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 2200
+          "points": 200
         }
       ],
       "models": [
@@ -18708,12 +18708,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 115
+          "points": 105
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 210
+          "points": 190
         }
       ],
       "models": [
@@ -19105,7 +19105,7 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 200
+          "points": 190
         },
         {
           "minModels": 6,
@@ -20506,7 +20506,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 100
+          "points": 95
         }
       ],
       "models": [
@@ -24964,7 +24964,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 2600
+          "points": 600
         }
       ],
       "models": [
@@ -25331,7 +25331,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 1100
+          "points": 100
         }
       ],
       "models": [
@@ -25604,7 +25604,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 3500
+          "points": 500
         }
       ],
       "models": [

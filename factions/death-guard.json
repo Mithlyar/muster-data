@@ -540,7 +540,7 @@
     {
       "id": "8192-f68c-a482-67fb",
       "name": "Host of the Hybridised Pox",
-      "points": 40,
+      "points": 25,
       "detachmentId": "c437-a67d-c0cd-11ab",
       "text": "(Once per battle, per army) In your Command phase, you can use this ability. If you do, select one of the **Plagues** listed in **Nurgle’s Gift** (see Codex: Death Guard). Enemy units within **Contagion Range** of this unit also have the effect of that **Plague** in addition to your army’s chosen **Plague** until the end of the battle.",
       "keywords": [
@@ -550,7 +550,7 @@
     {
       "id": "9dbc-d91b-ac2e-ad5a",
       "name": "Rejuvenating Swarm",
-      "points": 20,
+      "points": 30,
       "detachmentId": "c437-a67d-c0cd-11ab",
       "text": "Attacks that target this unit with a **S** greater than this unit’s **T** have ‑1 to **wound rolls**.",
       "effects": {
@@ -910,7 +910,7 @@
     {
       "id": "aa99-5dce-1f78-7d30",
       "name": "Cornucophagus",
-      "points": 35,
+      "points": 20,
       "detachmentId": "fd92-8b6d-0ef2-e14d",
       "text": "In the Declare Battle Formations step, select one Plague. Until the end of the battle, while an enemy is within Contagion Range of the bearer, that enemy unit has the effect of that Plague in addition to any other.",
       "keywords": [
@@ -1795,7 +1795,7 @@
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 370
+          "points": 390
         }
       ],
       "models": [
@@ -6115,7 +6115,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "models": [
@@ -6716,7 +6716,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 185
+          "points": 170
         }
       ],
       "models": [
@@ -12764,7 +12764,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 265
+          "points": 255
         }
       ],
       "models": [
@@ -17296,7 +17296,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "models": [
@@ -18911,7 +18911,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 60
+          "points": 75
         }
       ],
       "models": [
@@ -19083,7 +19083,13 @@
             "condition": "While this model is leading a unit, each time a model in that unit makes an attack which targets a unit which is Afflicted, that attack has the [Sustained Hits 1] ability."
           }
         ]
-      }
+      },
+      "extraCopyCost": [
+        {
+          "fromCopy": 3,
+          "points": 10
+        }
+      ]
     },
     {
       "id": "e337-7f05-f1b3-d64e",
@@ -19545,7 +19551,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 375
+          "points": 390
         }
       ],
       "models": [
@@ -20178,7 +20184,7 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 45
+          "points": 40
         },
         {
           "minModels": 4,
@@ -20276,12 +20282,12 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 110
+          "points": 100
         },
         {
           "minModels": 4,
           "maxModels": 6,
-          "points": 220
+          "points": 200
         }
       ],
       "models": [
@@ -21498,7 +21504,7 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 90
+          "points": 100
         },
         {
           "minModels": 6,
@@ -21508,7 +21514,7 @@
         {
           "minModels": 8,
           "maxModels": 10,
-          "points": 175
+          "points": 190
         }
       ],
       "models": [
@@ -23302,7 +23308,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 115
+          "points": 105
         }
       ],
       "models": [
@@ -23901,7 +23907,7 @@
         {
           "minModels": 11,
           "maxModels": 20,
-          "points": 130
+          "points": 140
         }
       ],
       "models": [
@@ -24714,7 +24720,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 2200
+          "points": 200
         }
       ],
       "models": [
@@ -25014,7 +25020,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 280
+          "points": 270
         }
       ],
       "models": [
@@ -27638,7 +27644,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 90
+          "points": 105
         }
       ],
       "models": [
@@ -30121,7 +30127,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 2600
+          "points": 600
         }
       ],
       "models": [
@@ -30488,7 +30494,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 1100
+          "points": 100
         }
       ],
       "models": [
@@ -30761,7 +30767,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 3500
+          "points": 500
         }
       ],
       "models": [

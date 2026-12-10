@@ -1346,7 +1346,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 330
+          "points": 350
         }
       ],
       "models": [
@@ -2946,7 +2946,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 320
+          "points": 310
         }
       ],
       "models": [
@@ -7737,7 +7737,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 75
+          "points": 80
         }
       ],
       "models": [
@@ -8957,7 +8957,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 200
+          "points": 180
         }
       ],
       "models": [
@@ -10643,12 +10643,12 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 130
+          "points": 135
         },
         {
           "minModels": 4,
           "maxModels": 6,
-          "points": 260
+          "points": 270
         }
       ],
       "models": [
@@ -11589,7 +11589,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 140
+          "points": 150
         }
       ],
       "models": [
@@ -13098,7 +13098,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 175
+          "points": 155
         }
       ],
       "models": [
@@ -14327,12 +14327,12 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 170
+          "points": 180
         },
         {
           "minModels": 11,
           "maxModels": 20,
-          "points": 330
+          "points": 340
         }
       ],
       "models": [
@@ -16571,7 +16571,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "models": [
@@ -17900,7 +17900,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 95
+          "points": 105
         }
       ],
       "models": [
@@ -19820,7 +19820,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 2200
+          "points": 200
         }
       ],
       "models": [
@@ -24223,7 +24223,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 2600
+          "points": 600
         }
       ],
       "models": [
@@ -24590,7 +24590,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 1100
+          "points": 100
         }
       ],
       "models": [
@@ -24863,7 +24863,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 3500
+          "points": 500
         }
       ],
       "models": [

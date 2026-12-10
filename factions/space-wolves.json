@@ -1476,7 +1476,7 @@
     {
       "id": "7dab-7280-6618-a658",
       "name": "Wolf-Touched",
-      "points": 15,
+      "points": 25,
       "detachmentId": "98ed-f58a-3e6e-63a6",
       "text": "Adeptus Astartes model only. This unit has:\n\n\n▪ Wulfen.\n▪ +2”M.",
       "effects": {
@@ -1581,7 +1581,7 @@
     {
       "id": "342a-2485-9ec0-b0a3",
       "name": "Imperium's Sword",
-      "points": 20,
+      "points": 30,
       "detachmentId": "549e-86b2-b786-c802",
       "weapons": [
         {
@@ -2808,12 +2808,12 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 90
+          "points": 95
         },
         {
           "minModels": 4,
           "maxModels": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "models": [
@@ -2891,7 +2891,6 @@
               "AP": "-1",
               "D": "1",
               "keywords": [
-                "Close-quarters",
                 "Twin-linked"
               ]
             }
@@ -3352,7 +3351,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 75
+          "points": 95
         }
       ],
       "models": [
@@ -5156,12 +5155,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 85
+          "points": 80
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 170
+          "points": 160
         }
       ],
       "models": [
@@ -5515,12 +5514,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 95
+          "points": 90
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 190
+          "points": 180
         }
       ],
       "models": [
@@ -6172,7 +6171,7 @@
       "extraCopyCost": [
         {
           "fromCopy": 2,
-          "points": 75
+          "points": 100
         }
       ],
       "selfEffects": [
@@ -6770,12 +6769,12 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 90
+          "points": 95
         },
         {
           "minModels": 4,
           "maxModels": 6,
-          "points": 180
+          "points": 190
         }
       ],
       "models": [
@@ -7515,7 +7514,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 100
+          "points": 90
         }
       ],
       "models": [
@@ -14497,7 +14496,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "models": [
@@ -14538,7 +14537,8 @@
               "D": "1",
               "keywords": [
                 "Rapid Fire 2",
-                "Twin-linked"
+                "Twin-linked",
+                "Assault"
               ]
             }
           ]
@@ -14652,6 +14652,12 @@
               "fromText": true
             }
           ]
+        }
+      ],
+      "extraCopyCost": [
+        {
+          "fromCopy": 3,
+          "points": 10
         }
       ]
     },
@@ -14840,7 +14846,7 @@
         {
           "minModels": 4,
           "maxModels": 4,
-          "points": 125
+          "points": 135
         }
       ],
       "models": [
@@ -15047,7 +15053,7 @@
       },
       "extraCopyCost": [
         {
-          "fromCopy": 3,
+          "fromCopy": 2,
           "points": 20
         }
       ],
@@ -15705,7 +15711,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -22380,6 +22386,12 @@
           ],
           "condition": "when chosen: In your Shooting phase, when this unit is selected to shoot, you can select one of the following This unit's ranged attacks have [IGNORES COVER]."
         }
+      ],
+      "extraCopyCost": [
+        {
+          "fromCopy": 3,
+          "points": 10
+        }
       ]
     },
     {
@@ -23667,7 +23679,7 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 100
+          "points": 110
         },
         {
           "minModels": 4,
@@ -23925,7 +23937,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -24099,7 +24111,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -28833,7 +28845,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 90
+          "points": 80
         }
       ],
       "models": [
@@ -29607,7 +29619,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 70
+          "points": 90
         }
       ],
       "models": [
@@ -30251,7 +30263,7 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 90
+          "points": 95
         },
         {
           "minModels": 6,
@@ -30701,7 +30713,6 @@
               "AP": "-1",
               "D": "1",
               "keywords": [
-                "Close-quarters",
                 "Twin-linked"
               ]
             }
@@ -34527,12 +34538,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 85
+          "points": 80
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 170
+          "points": 150
         }
       ],
       "models": [
@@ -35281,7 +35292,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 135
+          "points": 145
         }
       ],
       "models": [
@@ -36851,7 +36862,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 425
+          "points": 435
         }
       ],
       "models": [
@@ -40047,7 +40058,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "models": [
@@ -41857,7 +41868,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 230
+          "points": 220
         }
       ],
       "models": [
@@ -42442,7 +42453,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 245
+          "points": 260
         }
       ],
       "models": [
@@ -42723,7 +42734,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "models": [
@@ -42894,7 +42905,13 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "extraCopyCost": [
+        {
+          "fromCopy": 3,
+          "points": 10
+        }
+      ]
     },
     {
       "id": "78eb-9334-f5c0-6095",
@@ -43142,7 +43159,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 75
+          "points": 85
         }
       ],
       "models": [
@@ -43350,6 +43367,12 @@
               "text": "This unit has Feel No Pain 4+ against psychic attacks."
             }
           ]
+        }
+      ],
+      "extraCopyCost": [
+        {
+          "fromCopy": 3,
+          "points": 10
         }
       ]
     },
@@ -46825,7 +46848,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 150
+          "points": 170
         }
       ],
       "models": [
@@ -50305,12 +50328,12 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 80
+          "points": 90
         },
         {
           "minModels": 4,
           "maxModels": 6,
-          "points": 160
+          "points": 180
         }
       ],
       "models": [
@@ -50424,7 +50447,7 @@
               "kind": "ranged",
               "range": "24\"",
               "A": "2",
-              "skill": "2+",
+              "skill": "3+",
               "S": "5",
               "AP": "-1",
               "D": "1",
@@ -53507,7 +53530,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 170
+          "points": 180
         }
       ],
       "models": [
@@ -54384,7 +54407,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 190
+          "points": 200
         }
       ],
       "models": [
@@ -54658,7 +54681,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 260
+          "points": 270
         }
       ],
       "models": [
@@ -54918,7 +54941,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 70
+          "points": 75
         }
       ],
       "models": [
@@ -57620,7 +57643,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "models": [
@@ -57879,7 +57902,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -60903,7 +60926,7 @@
       "extraCopyCost": [
         {
           "fromCopy": 3,
-          "points": 10
+          "points": 15
         }
       ],
       "selfEffects": [
@@ -60944,7 +60967,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 140
+          "points": 155
         }
       ],
       "models": [
@@ -61077,7 +61100,7 @@
       "extraCopyCost": [
         {
           "fromCopy": 3,
-          "points": 10
+          "points": 15
         }
       ],
       "selfEffects": [
@@ -63717,7 +63740,7 @@
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 340
+          "points": 360
         }
       ],
       "models": [
@@ -64013,7 +64036,7 @@
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 380
+          "points": 400
         }
       ],
       "models": [
@@ -64913,7 +64936,7 @@
       },
       "extraCopyCost": [
         {
-          "fromCopy": 3,
+          "fromCopy": 2,
           "points": 100
         }
       ],
@@ -64964,7 +64987,7 @@
         {
           "minModels": 4,
           "maxModels": 6,
-          "points": 230
+          "points": 240
         }
       ],
       "models": [
@@ -66311,12 +66334,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 110
+          "points": 100
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 220
+          "points": 210
         }
       ],
       "models": [
@@ -68210,7 +68233,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 130
+          "points": 140
         }
       ],
       "models": [
@@ -68560,7 +68583,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 165
+          "points": 140
         }
       ],
       "models": [
@@ -69021,7 +69044,13 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "extraCopyCost": [
+        {
+          "fromCopy": 3,
+          "points": 10
+        }
+      ]
     },
     {
       "id": "50a9-30aa-e03a-847d",
@@ -69354,7 +69383,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -69739,7 +69768,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 125
+          "points": 115
         }
       ],
       "models": [
@@ -75607,7 +75636,7 @@
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 365
+          "points": 385
         }
       ],
       "models": [
@@ -77509,12 +77538,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 125
+          "points": 130
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 250
+          "points": 275
         }
       ],
       "models": [
@@ -77646,7 +77675,7 @@
       "extraCopyCost": [
         {
           "fromCopy": 3,
-          "points": 20
+          "points": 30
         }
       ],
       "selfEffects": [

@@ -1195,7 +1195,7 @@
     {
       "id": "bd97-06c3-a527-9a3e",
       "name": "Symphonic Payload",
-      "points": 10,
+      "points": 15,
       "detachmentId": "3ee6-23e1-8bc0-90f7",
       "text": "This unit can re‑roll rolls to determine the **A** of a weapon.",
       "upgrade": {
@@ -4441,7 +4441,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 100
+          "points": 90
         }
       ],
       "models": [
@@ -5521,7 +5521,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 165
+          "points": 175
         }
       ],
       "models": [
@@ -6184,6 +6184,12 @@
             }
           ],
           "condition": "when chosen: Each time a model in this unit makes an attack that targets its quarry, that attack has the [Precision] ability and you can re-roll the Hit roll."
+        }
+      ],
+      "extraCopyCost": [
+        {
+          "fromCopy": 3,
+          "points": 10
         }
       ]
     },
@@ -7969,7 +7975,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -11580,7 +11586,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 40
+          "points": 30
         }
       ],
       "models": [
@@ -11713,7 +11719,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 45
+          "points": 35
         }
       ],
       "models": [
@@ -11853,7 +11859,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 90
+          "points": 100
         }
       ],
       "models": [
@@ -13530,7 +13536,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -13704,7 +13710,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -14209,7 +14215,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 175
+          "points": 180
         }
       ],
       "models": [
@@ -15573,7 +15579,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 55
+          "points": 45
         }
       ],
       "models": [
@@ -15746,7 +15752,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 100
+          "points": 110
         }
       ],
       "models": [
@@ -16007,7 +16013,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 90
+          "points": 80
         }
       ],
       "models": [
@@ -20866,7 +20872,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 135
+          "points": 155
         }
       ],
       "models": [
@@ -22084,7 +22090,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 425
+          "points": 435
         }
       ],
       "models": [
@@ -25280,7 +25286,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "models": [
@@ -28447,7 +28453,7 @@
         {
           "minModels": 2,
           "maxModels": 2,
-          "points": 130
+          "points": 140
         }
       ],
       "models": [
@@ -28816,7 +28822,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 215
+          "points": 245
         }
       ],
       "models": [
@@ -29474,7 +29480,7 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 165
+          "points": 185
         }
       ],
       "models": [
@@ -32665,7 +32671,7 @@
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 140
+          "points": 150
         }
       ],
       "models": [
@@ -32808,6 +32814,12 @@
             }
           ],
           "contains": "Repentia Superior"
+        }
+      ],
+      "extraCopyCost": [
+        {
+          "fromCopy": 3,
+          "points": 10
         }
       ]
     },
@@ -33920,7 +33932,7 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 135
+          "points": 125
         }
       ],
       "models": [
@@ -36105,7 +36117,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "models": [
@@ -36364,7 +36376,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -37078,7 +37090,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 65
+          "points": 75
         }
       ],
       "models": [
@@ -37997,7 +38009,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 245
+          "points": 260
         }
       ],
       "models": [
@@ -38627,7 +38639,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -39012,7 +39024,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 125
+          "points": 115
         }
       ],
       "models": [

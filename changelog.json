@@ -1,5 +1,4762 @@
 [
   {
+    "dataVersion": "e5a5ae6-3b232d45",
+    "previousDataVersion": "e5a5ae6-c2db231c",
+    "date": "2026-12-10T03:59:20.815Z",
+    "entries": [
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Castigator: 1 models 165 → 175"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Dialogus: 1 models 40 → 30"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Dogmata: 1 models 45 → 35"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Dominion Squad: 10 models 90 → 100"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Exorcist: 1 models 175 → 180"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Imagifier: 1 models 55 → 45"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Immolator: 1 models 100 → 110"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Intranzia Fraye: 1 models 135 → 155"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Mortifiers: 2 models 130 → 140"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Morvenn Vahl: 1 models 215 → 245"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Paragon Warsuits: 3 models 165 → 185"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Repentia Squad: 6–10 models 140 → 150"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Saint Celestine: 3 models 135 → 125"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Sororitas Rhino: 1 models 65 → 75"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Triumph of Saint Katherine: 1 models 245 → 260"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "points",
+        "text": "Enhancement Symphonic Payload: 10 → 15"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Aquilon Terminators with Solarite Power Gauntlets: 3 models 285 → 270"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Aquilon Terminators with Solarite Power Talons: 3 models 275 → 260"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Blade Champion: 1 models 175 → 165"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Contemptor-Galatus Dreadnought: 1 models 220 → 230"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Coronus Grav-carrier: 1 models 225 → 210"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Custodian Guard Sodality: 3 models 240 → 230"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Custodian Wardens: 2 models 200 → 190, 3 models 295 → 285"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Gyrfalcon Jetbike Sodality: 2 models 260 → 250"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Pallas Grav-attack: 1 models 135 → 125"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Sentinel Guard Sodality: 3 models 240 → 230"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Shield-Captain in Allarus Terminator Armour: 1 models 185 → 175"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Telemon Heavy Dreadnought: 1 models 280 → 290"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Trajann Valoris: 1 models 265 → 280"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Venatari with Kinetic Destroyers: 3 models 255 → 230"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Enhancement Superior Creation: 30 → 35"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Belisarius Cawl: 1 models 220 → 245"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Corpuscarii Electro-Priests: 5 models 60 → 50, 6–10 models 120 → 100"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Fulgurite Electro-Priests: 5 models 65 → 55, 6–10 models 130 → 110"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Hastarii Exterminators: 5 models 100 → 90"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Ironstrider Ballistarii: 1 models 80 → 85, 2 models 160 → 170, 3 models 250 → 265"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Kastelan Robots: 3–4 models 300 → 320"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Kataphron Breachers: 3 models 140 → 130, 4–6 models 290 → 260"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Onager Dunecrawler: 1 models 150 → 160"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Servitors: 4 models 50 → 60"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Skitarii Marshal: 1 models 35 → 30"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Skitarii Vanguard: 10–15 models 85 → 80"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Skorpius Disintegrator: 1 models 160 → 170"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Sydonian Dragoons with radium jezzails: 1 models 55 → 50, 2 models 95 → 90, 3 models 140 → 130"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Tech-Priest Enginseer: 1 models 55 → 65"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Thulia Ghuld: 1 models 180 → 205"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "points",
+        "text": "Enhancement Necromechanic: 20 → 40"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 90 → 80"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 90 → 100"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 100 → 90"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Cadian Shock Troops: 10 models 70 → 65, 20 models 145 → 130"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Catachan Jungle Fighters: 10 models 70 → 65, 20 models 135 → 120"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Commissar Graves: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Commissar Graves on Foot: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Commissar Yarrick: 1 models 110 → 130"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Commissar Yarrick: datasheet changed"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Death Korps of Krieg: 10 models 70 → 65, 20 models 135 → 130"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Hellhound: 1 models 115 → 105"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Hippogriff AFV: 2 models 140 → 130"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Leman Russ Commander: 1 models 195 → 180"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Militarum Tempestus Command Squad: 5 models 85 → 90"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Rogal Dorn Battle Tank: 1 models 260 → 245"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Rogal Dorn Commander: 1 models 290 → 275"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Tempestus Scions: 5 models 75 → 70"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Ursula Creed: 1 models 85 → 70"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Castellan: 1 models 75 → 65"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Chaplain Grimaldus: 4 models 120 → 110"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "High Marshal Helbrecht: 1 models 125 → 115"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 265 → 270"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Sword Brethren Squad: 4 models 115 → 105, 5 models 140 → 130, 6–9 models 250 → 235, 10 models 275 → 260"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Baal Predator: 1 models 135 → 145"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Chief Librarian Mephiston: 1 models 175 → 160"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Chief Librarian Mephiston: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Commander Dante: 1 models 140 → 130"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Death Company Dreadnought: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Death Company Marines with Jump Packs: 5 models 130 → 120, 6–10 models 260 → 240"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Sanguinary Guard: 4–6 models 275 → 290"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "The Sanguinor: 1 models 120 → 110"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Enhancement Prescient Flash: 20 → 25"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Bloodletters: 10 models 110 → 100"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Bloodmaster: 1 models 65 → 55"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Bloodthirster: 1 models 320 → 310"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Blue Horrors: 10 models 125 → 115"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Burning Chariot: 1 models 115 → 105"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Chaos Lord with Jump Pack: 1 models 85 → 75"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Chaos Terminator Squad: 6–10 models 370 → 390"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Chosen: 5 models 140 → 130, 6–10 models 280 → 260"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Contorted Epitome: 1 models 115 → 100"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Daemon Prince of Chaos: 1 models 165 → 190"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Daemon Prince of Chaos with wings: 1 models 190 → 175"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Daemonettes: 10 models 100 → 90"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Fiends: 4–6 models 190 → 180"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Great Unclean One: 1 models 265 → 255"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Havocs: 5 models 135 → 125"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Kairos Fateweaver: 1 models 305 → 285"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Knight Tyrant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Legionaries: 5 models 95 → 85, 6–10 models 180 → 165"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Lord of Change: 1 models 320 → 310"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Nurglings: 3 models 45 → 40"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Plague Drones: 3 models 110 → 100, 4–6 models 220 → 200"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Plaguebearers: 10 models 115 → 105"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Possessed: 5 models 130 → 120"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Raptors: 5 models 115 → 105, 6–10 models 225 → 210"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Reaver Titan: 1 models 2200 → 200"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Rotigus: 1 models 280 → 270"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "The Changeling: 1 models 105 → 95"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "The Masque of Slaanesh: 1 models 95 → 85"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Warbringer Nemesis Titan: 1 models 2600 → 600"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Warhound Titan: 1 models 1100 → 100"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Warlord Titan: 1 models 3500 → 500"
+      },
+      {
+        "factionId": "chaos-daemons",
+        "kind": "points",
+        "text": "Warp Talons: 5 models 130 → 115"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Bloodletters: 10 models 110 → 100"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Bloodmaster: 1 models 65 → 55"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Bloodthirster: 1 models 320 → 310"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Blue Horrors: 10 models 125 → 115"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Burning Chariot: 1 models 115 → 105"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Acastus Knight Asterius: datasheet changed"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Acastus Knight Porphyrion: datasheet changed"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Cerastus Knight Acheron: datasheet changed"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Chaos Cerastus Knight Castigator: datasheet changed"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Contorted Epitome: 1 models 115 → 100"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Daemon Prince of Chaos: 1 models 165 → 190"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Daemon Prince of Chaos with wings: 1 models 190 → 175"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Daemonettes: 10 models 100 → 90"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Fiends: 4–6 models 190 → 180"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Great Unclean One: 1 models 265 → 255"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Kairos Fateweaver: 1 models 305 → 285"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Desecrator: datasheet changed"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Despoiler: datasheet changed"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Ruinator: datasheet changed"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Knight Tyrant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "changed",
+        "text": "Knight Tyrant: datasheet changed"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Lord of Change: 1 models 320 → 310"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Nurglings: 3 models 45 → 40"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Plague Drones: 3 models 110 → 100, 4–6 models 220 → 200"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Plaguebearers: 10 models 115 → 105"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Reaver Titan: 1 models 2200 → 200"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Rotigus: 1 models 280 → 270"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "The Changeling: 1 models 105 → 95"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "The Masque of Slaanesh: 1 models 95 → 85"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Warbringer Nemesis Titan: 1 models 2600 → 600"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Warhound Titan: 1 models 1100 → 100"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Warlord Titan: 1 models 3500 → 500"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Enhancement Malevolent Heraldry: 30 → 20"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Enhancement Blade of Celerity: 35 → 25"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Enhancement Blessing of the Dark Master: 20 → 30"
+      },
+      {
+        "factionId": "chaos-knights",
+        "kind": "points",
+        "text": "Enhancement Blasphemous Engine: 35 → 25"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Bloodletters: 10 models 110 → 100"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Bloodmaster: 1 models 65 → 55"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Bloodthirster: 1 models 320 → 310"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Blue Horrors: 10 models 125 → 115"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Burning Chariot: 1 models 115 → 105"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Chaos Bikers: 3 models 80 → 75"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Chaos Lord with Jump Pack: 1 models 85 → 75"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Chaos Predator Annihilator: 1 models 140 → 130"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Chaos Predator Destructor: 1 models 145 → 135"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Chaos Rhino: 1 models 65 → 75"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Chaos Terminator Squad: 6–10 models 370 → 390"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Chaos Vindicator: 1 models 180 → 170"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Chosen: 5 models 140 → 130, 6–10 models 280 → 260"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Contorted Epitome: 1 models 115 → 100"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Cypher: 1 models 95 → 90"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Daemon Prince of Chaos: 1 models 165 → 190"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Daemon Prince of Chaos with wings: 1 models 190 → 175"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Daemonettes: 10 models 100 → 90"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Fiends: 4–6 models 190 → 180"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Great Unclean One: 1 models 265 → 255"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Haarken Worldclaimer: 1 models 95 → 85"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Havocs: 5 models 135 → 125"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Heldrake: 1 models 175 → 155"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Kairos Fateweaver: 1 models 305 → 285"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Khorne Berzerkers: 10 models 170 → 180, 11–20 models 330 → 340"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Knight Tyrant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Legionaries: 5 models 95 → 85, 6–10 models 180 → 165"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Lord of Change: 1 models 320 → 310"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Master of Executions: 1 models 75 → 65"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Masters of the Maelstrom: 5 models 150 → 140"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Noise Marines: 6 models 160 → 150"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Nurglings: 3 models 45 → 40"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Obliterators: 2 models 160 → 150"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Plague Drones: 3 models 110 → 100, 4–6 models 220 → 200"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Plague Marines: 5 models 90 → 100, 8–10 models 175 → 190"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Plaguebearers: 10 models 115 → 105"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Possessed: 5 models 130 → 120"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Raptors: 5 models 115 → 105, 6–10 models 225 → 210"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Reaver Titan: 1 models 2200 → 200"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Red Corsairs Raiders: 5 models 120 → 110, 6–10 models 220 → 200"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Rotigus: 1 models 280 → 270"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Rubric Marines: 5 models 115 → 105, 6–10 models 210 → 190"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "The Changeling: 1 models 105 → 95"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "The Masque of Slaanesh: 1 models 95 → 85"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Warbringer Nemesis Titan: 1 models 2600 → 600"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Warhound Titan: 1 models 1100 → 100"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Warlord Titan: 1 models 3500 → 500"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Warp Talons: 5 models 130 → 115"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Asurmen: 1 models 135 → 125"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Corsair Skyreavers: 5 models 75 → 70"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Corsair Voidscarred: 6–10 models 140 → 125"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Crimson Hunter: 1 models 160 → 145"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Death Jester: 1 models 65 → 60"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Eldrad Ulthran: 1 models 120 → 110"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Fire Prism: 1 models 150 → 140"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Hemlock Wraithfighter: 1 models 155 → 140"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Maugan Ra: 1 models 100 → 90"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Night Spinner: 1 models 165 → 155"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Phantom Titan: 1 models 2100 → 100"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Revenant Titan: 1 models 1100 → 100"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Shroud Runners: 3 models 90 → 85"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Skyweavers: 2 models 90 → 80, 3–4 models 180 → 160"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Solitaire: 1 models 105 → 95"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Striking Scorpions: 5 models 75 → 70, 6–10 models 145 → 130"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Swooping Hawks: 5 models 95 → 90"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Troupe: 5 models 85 → 75, 6 models 100 → 90, 7–11 models 190 → 175, 12 models 205 → 180"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Voidweaver: 1 models 115 → 105"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "points",
+        "text": "Warp Spiders: 5 models 105 → 100, 6–10 models 200 → 190"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "changed",
+        "text": "Wraithknight: datasheet changed"
+      },
+      {
+        "factionId": "craftworlds",
+        "kind": "changed",
+        "text": "Ynnari Incubi: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Deathwing Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Land Speeder Vengeance: 1 models 150 → 160"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Lion El'Jonson: 1 models 415 → 385"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Nephilim Jetfighter: 1 models 200 → 210"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Ravenwing Command Squad: 3 models 115 → 135"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Ravenwing Darkshroud: 1 models 80 → 110"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Blightlord Terminators: 6–10 models 370 → 390"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Chaos Rhino: 1 models 75 → 85"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Daemon Prince of Nurgle: 1 models 185 → 170"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Great Unclean One: 1 models 265 → 255"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Knight Tyrant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Malignant Plaguecaster: 1 models 60 → 75"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Mortarion: 1 models 375 → 390"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Nurglings: 3 models 45 → 40"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Plague Drones: 3 models 110 → 100, 4–6 models 220 → 200"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Plague Marines: 5 models 90 → 100, 8–10 models 175 → 190"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Plaguebearers: 10 models 115 → 105"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Poxwalkers: 11–20 models 130 → 140"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Reaver Titan: 1 models 2200 → 200"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Rotigus: 1 models 280 → 270"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Typhus: 1 models 90 → 105"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Warbringer Nemesis Titan: 1 models 2600 → 600"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Warhound Titan: 1 models 1100 → 100"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Warlord Titan: 1 models 3500 → 500"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Enhancement Host of the Hybridised Pox: 40 → 25"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Enhancement Rejuvenating Swarm: 20 → 30"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Enhancement Cornucophagus: 35 → 20"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Centurion Devastator Squad: 4–6 models 365 → 350"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Deathwatch Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Corsair Skyreavers: 5 models 75 → 70"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Corsair Voidscarred: 6–10 models 140 → 125"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Death Jester: 1 models 65 → 60"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Drazhar: 1 models 85 → 80"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Hand of the Archon: 10 models 115 → 110"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Kabalite Warriors: 10 models 110 → 100"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Mandrakes: 5 models 80 → 75, 6–10 models 160 → 150"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Razorwing Jetfighter: 1 models 170 → 155"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Scourges with Shardcarbines: 5 models 75 → 70"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Skyweavers: 2 models 90 → 80, 3–4 models 180 → 160"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Solitaire: 1 models 105 → 95"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Troupe: 5 models 85 → 75, 6 models 100 → 90, 7–11 models 190 → 175, 12 models 205 → 180"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Voidraven Bomber: 1 models 245 → 225"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Voidweaver: 1 models 115 → 105"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "points",
+        "text": "Chaos Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "points",
+        "text": "Daemon Prince of Slaanesh with Wings: 1 models 205 → 190"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "points",
+        "text": "Daemonettes: 10 models 100 → 90"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "points",
+        "text": "Fiends: 4–6 models 190 → 180"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "points",
+        "text": "Fulgrim: 1 models 340 → 315"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "points",
+        "text": "Heldrake: 1 models 175 → 155"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "points",
+        "text": "Infractors: 5 models 95 → 90"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "points",
+        "text": "Knight Tyrant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "points",
+        "text": "Noise Marines: 6 models 160 → 150"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Aberrants: 5 models 140 → 150, 6–10 models 280 → 300"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Aberrants: datasheet changed"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Abominant: 1 models 85 → 95"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Abominant: datasheet changed"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Acolyte Hybrids with Autopistols: datasheet changed"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Cadian Shock Troops: 10 models 70 → 65, 20 models 145 → 130"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Catachan Jungle Fighters: 10 models 70 → 65, 20 models 135 → 120"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Death Korps of Krieg: 10 models 70 → 65, 20 models 135 → 130"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Hellhound: 1 models 115 → 105"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Hippogriff AFV: 2 models 140 → 130"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Leman Russ Commander: 1 models 195 → 180"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Patriarch: 1 models 80 → 85"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Patriarch: datasheet changed"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Primus: 1 models 60 → 75"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Purestrain Genestealers: 5 models 75 → 80, 6–10 models 140 → 150"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "changed",
+        "text": "Purestrain Genestealers: datasheet changed"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Rogal Dorn Battle Tank: 1 models 260 → 245"
+      },
+      {
+        "factionId": "genestealer-cults",
+        "kind": "points",
+        "text": "Rogal Dorn Commander: 1 models 290 → 275"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Brotherhood Chaplain: 1 models 70 → 60"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Brotherhood Librarian: 1 models 95 → 85"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Grand Master Voldus: 1 models 130 → 120"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Nemesis Dreadknight: 1 models 205 → 195"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Paladin Squad: 6–8 models 385 → 370, 9–10 models 490 → 460"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Razorback: 1 models 75 → 80"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Centurion Devastator Squad: 4–6 models 365 → 350"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Acastus Knight Asterius: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Acastus Knight Porphyrion: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Cerastus Knight Acheron: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Cerastus Knight Castigator: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Castellan: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Defender: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Errant: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Paladin: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Preceptor: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Valiant: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Knight Warden: datasheet changed"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Skitarii Marshal: 1 models 35 → 30"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Skitarii Vanguard: 10–15 models 85 → 80"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Caanok Var: 1 models 100 → 110"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Centurion Devastator Squad: 4–6 models 365 → 350"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Iron Father Feirros: 1 models 85 → 105"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "points",
+        "text": "Kâhl: 1 models 65 → 75"
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "points",
+        "text": "Ûthar the Destined: 1 models 100 → 80"
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "points",
+        "text": "Enhancement Writ of Acquisition: 10 → 20"
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "points",
+        "text": "Enhancement Graviton Vault: 5 → 10"
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "points",
+        "text": "Enhancement Mantle of Elders: 10 → 15"
+      },
+      {
+        "factionId": "necrons",
+        "kind": "points",
+        "text": "Canoptek Doomstalker: 1 models 130 → 125"
+      },
+      {
+        "factionId": "necrons",
+        "kind": "points",
+        "text": "Canoptek Spyders: 1 models 65 → 60, 2 models 110 → 100"
+      },
+      {
+        "factionId": "necrons",
+        "kind": "points",
+        "text": "Chronomancer: 1 models 70 → 60"
+      },
+      {
+        "factionId": "necrons",
+        "kind": "points",
+        "text": "Geomancer: 1 models 75 → 65"
+      },
+      {
+        "factionId": "necrons",
+        "kind": "points",
+        "text": "Hexmark Destroyer: 1 models 75 → 65"
+      },
+      {
+        "factionId": "necrons",
+        "kind": "points",
+        "text": "Immortals: 6–10 models 130 → 120"
+      },
+      {
+        "factionId": "necrons",
+        "kind": "points",
+        "text": "Necron Warriors: 10 models 85 → 80, 11–20 models 190 → 180"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Bannernob: 1 models 30 → 25"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Battlewagon: 1 models 160 → 170"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Big Mek Dakkarig: 1 models 160 → 165"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Breaka Boyz: 6 models 120 → 110"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Gorkanaut: 1 models 325 → 305"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Gretchin: 11–20 models 80 → 90"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Kill Rig: 1 models 175 → 185"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Killa Kans: 4–6 models 275 → 285"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Kommandos: 10 models 125 → 115"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Mek: 1 models 55 → 65"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Morkanaut: 1 models 345 → 325"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Nazdreg: 1 models 165 → 175"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Nobz: 5 models 115 → 110, 6–10 models 230 → 220"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Squighog Boyz: 4 models 130 → 120, 5–8 models 260 → 240"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Stormboyz: 5 models 70 → 65, 6–10 models 140 → 130"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Tankbustas: 6 models 160 → 170"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Trukk: 1 models 60 → 70"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Enhancement Kaptin's Hat: 25 → 35"
+      },
+      {
+        "factionId": "orks",
+        "kind": "points",
+        "text": "Enhancement Targetin' Gizmos: 25 → 35"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Centurion Devastator Squad: 4–6 models 365 → 350"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Centurion Devastator Squad: 4–6 models 365 → 350"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Centurion Devastator Squad: 4–6 models 365 → 350"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Logan Grimnar: 1 models 150 → 170"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Thunderwolf Cavalry: 4–6 models 230 → 240"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Venerable Dreadnought: 1 models 130 → 140"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Venerable Dreadnought: 1 models 165 → 140"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Wolf Guard Terminators: 6–10 models 365 → 385"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Wulfen with Storm Shields: 5 models 125 → 130, 6–10 models 250 → 275"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Enhancement Wolf-Touched: 15 → 25"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "points",
+        "text": "Cadre Fireblade: 1 models 50 → 40"
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "points",
+        "text": "Ethereal: 1 models 50 → 40"
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "points",
+        "text": "Manta: 1 models 2100 → 100"
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "points",
+        "text": "Riptide Battlesuit: 1 models 190 → 180"
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "points",
+        "text": "Stormsurge: 1 models 375 → 360"
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "points",
+        "text": "Strike Team: 10 models 70 → 65"
+      },
+      {
+        "factionId": "tau-empire",
+        "kind": "points",
+        "text": "The Twin Lance: 2 models 240 → 250"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Ahriman: 1 models 105 → 95"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Chaos Vindicator: 1 models 185 → 175"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Daemon Prince of Tzeentch: 1 models 170 → 185"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Daemon Prince of Tzeentch with wings: 1 models 170 → 160"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Exalted Sorcerer on Disc of Tzeentch: 1 models 95 → 85"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Helbrute: 1 models 110 → 100"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Heldrake: 1 models 175 → 160"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Infernal Master: 1 models 105 → 100"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Kairos Fateweaver: 1 models 305 → 285"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Knight Tyrant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Lord of Change: 1 models 320 → 310"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Magnus the Red: 1 models 455 → 440"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Pink Horrors: 10 models 115 → 105"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Reaver Titan: 1 models 2200 → 200"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Rubric Marines: 5 models 115 → 105, 6–10 models 210 → 190"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Scarab Occult Terminators: 5 models 200 → 190"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Sorcerer: 1 models 100 → 95"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Warbringer Nemesis Titan: 1 models 2600 → 600"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Warhound Titan: 1 models 1100 → 100"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Warlord Titan: 1 models 3500 → 500"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Enhancement Lord of Forbidden Lore: 20 → 15"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Enhancement Stave Abominus: 20 → 15"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Enhancement Curse of Life: 20 → 30"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "points",
+        "text": "Broodlord: 1 models 80 → 85"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Broodlord: datasheet changed"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "points",
+        "text": "Exocrine: 1 models 135 → 145"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Exocrine: datasheet changed"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "points",
+        "text": "Genestealers: 5 models 75 → 80, 6–10 models 140 → 150"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "points",
+        "text": "Harpy: 1 models 185 → 175"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Hive Tyrant: datasheet changed"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "points",
+        "text": "Old One Eye: 1 models 130 → 140"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Old One Eye: datasheet changed"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "points",
+        "text": "Venomthropes: 3 models 55 → 85, 4–6 models 110 → 140"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Winged Hive Tyrant: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Centurion Devastator Squad: 4–6 models 365 → 350"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Kaius Konorius: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Marneus Calgar: 1 models 180 → 200"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Roboute Guilliman: 1 models 415 → 430"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Wardens of Ultramar: 6 models 115 → 135"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Aggressor Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Aggressor Squad: datasheet changed"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Ancient in Terminator Armour: 1 models 75 → 95"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Assault Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 160"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Assault Intercessors with Jump Packs: 5 models 95 → 90, 6–10 models 190 → 180"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Bladeguard Veteran Squad: 3 models 90 → 95, 4–6 models 180 → 190"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Callidus Assassin: 1 models 100 → 90"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Centurion Devastator Squad: 4–6 models 365 → 350"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Chaplain on Bike: 1 models 75 → 85"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Chaplain on Bike: datasheet changed"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Company Heroes: 4 models 125 → 135"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Culexus Assassin: 1 models 85 → 75"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Eradicator Squad with Melta Rifles: 3 models 100 → 110"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Eversor Assassin: 1 models 110 → 100"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Exaction Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Imperial Navy Breachers: 10 models 90 → 80"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Impulsor: 1 models 70 → 90"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Incursor Squad: 5 models 90 → 95"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Indomitor Kill Team: datasheet changed"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Intercessor Squad: 5 models 85 → 80, 6–10 models 170 → 150"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Invictor Tactical Warsuit: 1 models 135 → 145"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Knight Castellan: 1 models 425 → 435"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Knight Valiant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Land Raider Crusader: 1 models 230 → 220"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Land Raider Redeemer: 1 models 245 → 260"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Land Speeder: 1 models 105 → 115"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Librarian in Phobos Armour: 1 models 75 → 85"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Outrider Squad: 3 models 80 → 90, 4–6 models 160 → 180"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Outrider Squad: datasheet changed"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Redemptor Dreadnought: 1 models 170 → 180"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Repulsor: 1 models 190 → 200"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Repulsor Executioner: 1 models 260 → 270"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Rhino: 1 models 70 → 75"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Sisters of Battle Immolator: 1 models 105 → 115"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Sisters of Battle Squad: 10 models 110 → 100"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Storm Speeder Thunderstrike: 1 models 140 → 155"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Terminator Assault Squad: 6–10 models 340 → 360"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Terminator Squad: 6–10 models 380 → 400"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Vanguard Veteran Squad with Jump Packs: 5 models 110 → 100, 6–10 models 220 → 210"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Vigilant Squad: 11 models 85 → 75"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Vindicare Assassin: 1 models 125 → 115"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Enhancement Imperium's Sword: 20 → 30"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Angron: 1 models 330 → 350"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Bloodthirster: 1 models 320 → 310"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Chaos Rhino: 1 models 75 → 80"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Daemon Prince of Khorne: 1 models 200 → 180"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Exalted Eightbound: 3 models 130 → 135, 4–6 models 260 → 270"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Forgefiend: 1 models 140 → 150"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Heldrake: 1 models 175 → 155"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Khorne Berzerkers: 10 models 170 → 180, 11–20 models 330 → 340"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Knight Tyrant: 1 models 390 → 400"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Lord on Juggernaut: 1 models 95 → 105"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Reaver Titan: 1 models 2200 → 200"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Warbringer Nemesis Titan: 1 models 2600 → 600"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Warhound Titan: 1 models 1100 → 100"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "points",
+        "text": "Warlord Titan: 1 models 3500 → 500"
+      }
+    ]
+  },
+  {
     "dataVersion": "e5a5ae6-c2db231c",
     "previousDataVersion": "e5a5ae6-7d744b2d",
     "date": "2026-12-02T22:28:25.043Z",
@@ -13625,33 +18382,6 @@
         "factionId": "world-eaters",
         "kind": "points",
         "text": "Jakhals: 10: 65, 11: 120, 19–20: 120 → 10: 65, 20: 120"
-      }
-    ]
-  },
-  {
-    "dataVersion": "4d2f57e-b85618db",
-    "previousDataVersion": "4d2f57e-13707204",
-    "date": "2026-10-30T06:40:34.169Z",
-    "entries": [
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Hell's Last: datasheet changed"
-      },
-      {
-        "factionId": "leagues-of-votann",
-        "kind": "changed",
-        "text": "Brôkhyr Iron-master: datasheet changed"
-      },
-      {
-        "factionId": "necrons",
-        "kind": "changed",
-        "text": "Canoptek Tomb Crawlers: datasheet changed"
-      },
-      {
-        "factionId": "tau-empire",
-        "kind": "changed",
-        "text": "Kroot Farstalkers: datasheet changed"
       }
     ]
   }

@@ -1105,7 +1105,8 @@
         "Imperium",
         "Knight Asterius",
         "Acastus",
-        "Frame"
+        "Frame",
+        "Character"
       ],
       "factionKeywords": [
         "Imperial Knights"
@@ -1351,7 +1352,8 @@
         "Imperium",
         "Acastus",
         "Knight Porphyrion",
-        "Frame"
+        "Frame",
+        "Character"
       ],
       "factionKeywords": [
         "Imperial Knights"
@@ -3244,7 +3246,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 100
+          "points": 90
         }
       ],
       "models": [
@@ -3735,14 +3737,13 @@
               "name": "Acheron flame cannon",
               "kind": "ranged",
               "range": "18\"",
-              "A": "2D6",
+              "A": "D6+6",
               "skill": "N/A",
-              "S": "8",
-              "AP": "-1",
+              "S": "10",
+              "AP": "-2",
               "D": "2",
               "keywords": [
-                "Torrent",
-                "Ignores Cover"
+                "Torrent"
               ]
             }
           ],
@@ -3759,7 +3760,7 @@
               "name": "Reaper chainfist - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "14",
               "AP": "-4",
@@ -3770,7 +3771,7 @@
               "name": "Reaper chainfist - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "12",
+              "A": "15",
               "skill": "3+",
               "S": "9",
               "AP": "-3",
@@ -4173,6 +4174,7 @@
               "AP": "-2",
               "D": "2",
               "keywords": [
+                "Ignores Cover",
                 "Twin-linked"
               ]
             }
@@ -4189,7 +4191,7 @@
               "name": "Tempest warblade - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "14",
               "AP": "-4",
@@ -4200,7 +4202,7 @@
               "name": "Tempest warblade - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "12",
+              "A": "15",
               "skill": "3+",
               "S": "9",
               "AP": "-3",
@@ -4805,7 +4807,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -9253,7 +9255,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -9427,7 +9429,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -10907,7 +10909,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 90
+          "points": 80
         }
       ],
       "models": [
@@ -15741,7 +15743,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 425
+          "points": 435
         }
       ],
       "models": [
@@ -15779,10 +15781,10 @@
             {
               "name": "Plasma decimator - standard",
               "kind": "ranged",
-              "range": "48\"",
+              "range": "36\"",
               "A": "D6+3",
               "skill": "3+",
-              "S": "8",
+              "S": "9",
               "AP": "-3",
               "D": "2",
               "keywords": [
@@ -15792,10 +15794,10 @@
             {
               "name": "Plasma decimator - supercharge",
               "kind": "ranged",
-              "range": "48\"",
+              "range": "36\"",
               "A": "D6+3",
               "skill": "3+",
-              "S": "9",
+              "S": "10",
               "AP": "-4",
               "D": "3",
               "keywords": [
@@ -16624,7 +16626,7 @@
               "range": "36\"",
               "A": "D6+3",
               "skill": "3+",
-              "S": "8",
+              "S": "9",
               "AP": "-2",
               "D": "2",
               "keywords": [
@@ -16637,7 +16639,7 @@
               "range": "36\"",
               "A": "D6+3",
               "skill": "3+",
-              "S": "9",
+              "S": "10",
               "AP": "-3",
               "D": "3",
               "keywords": [
@@ -17359,7 +17361,7 @@
               "name": "Reaper chainsword - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "14",
               "AP": "-4",
@@ -17370,7 +17372,7 @@
               "name": "Reaper chainsword - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "12",
+              "A": "15",
               "skill": "3+",
               "S": "9",
               "AP": "-3",
@@ -17390,7 +17392,7 @@
               "name": "Thunderstrike gauntlet - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "20",
               "AP": "-3",
@@ -17401,7 +17403,7 @@
               "name": "Thunderstrike gauntlet - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "8",
+              "A": "10",
               "skill": "3+",
               "S": "10",
               "AP": "-2",
@@ -18200,7 +18202,7 @@
               "name": "Reaper chainsword - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "14",
               "AP": "-4",
@@ -18211,7 +18213,7 @@
               "name": "Reaper chainsword - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "12",
+              "A": "15",
               "skill": "3+",
               "S": "9",
               "AP": "-3",
@@ -18231,7 +18233,7 @@
               "name": "Thunderstrike gauntlet - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "20",
               "AP": "-3",
@@ -18242,7 +18244,7 @@
               "name": "Thunderstrike gauntlet - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "8",
+              "A": "10",
               "skill": "3+",
               "S": "10",
               "AP": "-2",
@@ -18676,7 +18678,7 @@
               "name": "Reaper chainsword - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "14",
               "AP": "-4",
@@ -18687,7 +18689,7 @@
               "name": "Reaper chainsword - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "12",
+              "A": "15",
               "skill": "3+",
               "S": "9",
               "AP": "-3",
@@ -18707,7 +18709,7 @@
               "name": "Thunderstrike gauntlet - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "20",
               "AP": "-3",
@@ -18718,7 +18720,7 @@
               "name": "Thunderstrike gauntlet - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "8",
+              "A": "10",
               "skill": "3+",
               "S": "10",
               "AP": "-2",
@@ -18961,7 +18963,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "models": [
@@ -19000,13 +19002,12 @@
               "name": "Conflagration cannon",
               "kind": "ranged",
               "range": "18\"",
-              "A": "3D6",
+              "A": "D6+6",
               "skill": "N/A",
-              "S": "8",
-              "AP": "-1",
+              "S": "10",
+              "AP": "-2",
               "D": "2",
               "keywords": [
-                "Ignores Cover",
                 "Torrent"
               ]
             }
@@ -19460,7 +19461,7 @@
               "name": "Reaper chainsword - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "14",
               "AP": "-4",
@@ -19471,7 +19472,7 @@
               "name": "Reaper chainsword - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "12",
+              "A": "15",
               "skill": "3+",
               "S": "9",
               "AP": "-3",
@@ -19491,7 +19492,7 @@
               "name": "Thunderstrike gauntlet - strike",
               "kind": "melee",
               "range": "Melee",
-              "A": "4",
+              "A": "5",
               "skill": "3+",
               "S": "20",
               "AP": "-3",
@@ -19502,7 +19503,7 @@
               "name": "Thunderstrike gauntlet - sweep",
               "kind": "melee",
               "range": "Melee",
-              "A": "8",
+              "A": "10",
               "skill": "3+",
               "S": "10",
               "AP": "-2",
@@ -23713,7 +23714,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "models": [
@@ -23972,7 +23973,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -24684,7 +24685,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 35
+          "points": 30
         }
       ],
       "models": [
@@ -25284,7 +25285,7 @@
         {
           "minModels": 10,
           "maxModels": 15,
-          "points": 85
+          "points": 80
         }
       ],
       "models": [
@@ -27399,7 +27400,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -27784,7 +27785,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 125
+          "points": 115
         }
       ],
       "models": [

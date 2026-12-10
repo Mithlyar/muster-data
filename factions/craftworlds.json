@@ -2320,7 +2320,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 135
+          "points": 125
         }
       ],
       "models": [
@@ -5902,7 +5902,7 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 75
+          "points": 70
         },
         {
           "minModels": 6,
@@ -6931,7 +6931,7 @@
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 140
+          "points": 125
         }
       ],
       "models": [
@@ -8522,7 +8522,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 160
+          "points": 145
         }
       ],
       "models": [
@@ -9230,7 +9230,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 65
+          "points": 60
         }
       ],
       "models": [
@@ -9926,7 +9926,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 120
+          "points": 110
         }
       ],
       "models": [
@@ -11316,7 +11316,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 150
+          "points": 140
         }
       ],
       "models": [
@@ -11512,6 +11512,12 @@
             }
           ],
           "onlyModel": true
+        }
+      ],
+      "extraCopyCost": [
+        {
+          "fromCopy": 3,
+          "points": 10
         }
       ]
     },
@@ -12924,7 +12930,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 155
+          "points": 140
         }
       ],
       "models": [
@@ -15021,7 +15027,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 100
+          "points": 90
         }
       ],
       "models": [
@@ -15134,7 +15140,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 165
+          "points": 155
         }
       ],
       "models": [
@@ -15489,7 +15495,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 2100
+          "points": 100
         }
       ],
       "models": [
@@ -16461,7 +16467,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 1100
+          "points": 100
         }
       ],
       "models": [
@@ -18031,7 +18037,7 @@
         {
           "minModels": 3,
           "maxModels": 3,
-          "points": 90
+          "points": 85
         },
         {
           "minModels": 4,
@@ -19359,12 +19365,12 @@
         {
           "minModels": 2,
           "maxModels": 2,
-          "points": 90
+          "points": 80
         },
         {
           "minModels": 3,
           "maxModels": 4,
-          "points": 180
+          "points": 160
         }
       ],
       "models": [
@@ -19611,7 +19617,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 105
+          "points": 95
         }
       ],
       "models": [
@@ -20639,12 +20645,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 75
+          "points": 70
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 145
+          "points": 130
         }
       ],
       "models": [
@@ -20991,7 +20997,7 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 95
+          "points": 90
         },
         {
           "minModels": 6,
@@ -21621,22 +21627,22 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 85
+          "points": 75
         },
         {
           "minModels": 6,
           "maxModels": 6,
-          "points": 100
+          "points": 90
         },
         {
           "minModels": 7,
           "maxModels": 11,
-          "points": 190
+          "points": 175
         },
         {
           "minModels": 12,
           "maxModels": 12,
-          "points": 205
+          "points": 180
         }
       ],
       "models": [
@@ -23017,7 +23023,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 115
+          "points": 105
         }
       ],
       "models": [
@@ -24716,12 +24722,12 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 105
+          "points": 100
         },
         {
           "minModels": 6,
           "maxModels": 10,
-          "points": 200
+          "points": 190
         }
       ],
       "models": [
@@ -26390,11 +26396,11 @@
               "name": "Heavy Wraithcannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D3",
+              "A": "2",
               "skill": "3+",
               "S": "20",
               "AP": "-4",
-              "D": "2D6",
+              "D": "D6+4",
               "keywords": [
                 "Devastating Wounds"
               ]
@@ -26413,13 +26419,13 @@
               "name": "Suncannon",
               "kind": "ranged",
               "range": "48\"",
-              "A": "D6+4",
+              "A": "8",
               "skill": "3+",
               "S": "10",
               "AP": "-3",
               "D": "3",
               "keywords": [
-                "Blast"
+                "Blast 2"
               ]
             }
           ]
@@ -27949,7 +27955,7 @@
               "A": "6",
               "skill": "3+",
               "S": "4",
-              "AP": "-1",
+              "AP": "-2",
               "D": "1",
               "keywords": [
                 "Twin-Linked"
@@ -27959,9 +27965,9 @@
               "name": "Demiklaives - Single Blade",
               "kind": "melee",
               "range": "Melee",
-              "A": "3",
+              "A": "4",
               "skill": "3+",
-              "S": "4",
+              "S": "5",
               "AP": "-2",
               "D": "2",
               "keywords": []

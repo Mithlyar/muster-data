@@ -10944,12 +10944,12 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 70
+          "points": 65
         },
         {
           "minModels": 20,
           "maxModels": 20,
-          "points": 145
+          "points": 130
         }
       ],
       "models": [
@@ -11432,7 +11432,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 100
+          "points": 90
         }
       ],
       "models": [
@@ -13426,12 +13426,12 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 70
+          "points": 65
         },
         {
           "minModels": 20,
           "maxModels": 20,
-          "points": 135
+          "points": 120
         }
       ],
       "models": [
@@ -15851,7 +15851,8 @@
         "Squadron",
         "Commissar Graves",
         "Character",
-        "Frame"
+        "Frame",
+        "Commissar"
       ],
       "factionKeywords": [
         "Astra Militarum"
@@ -16035,7 +16036,8 @@
         "Character",
         "Infantry",
         "Leader",
-        "Officer"
+        "Officer",
+        "Commissar"
       ],
       "factionKeywords": [
         "Astra Militarum"
@@ -16173,7 +16175,8 @@
         "Epic Hero",
         "Officer",
         "Commissar Yarrick",
-        "Leader"
+        "Leader",
+        "Commissar"
       ],
       "factionKeywords": [
         "Astra Militarum"
@@ -16185,7 +16188,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 110
+          "points": 130
         }
       ],
       "models": [
@@ -16914,7 +16917,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -18374,12 +18377,12 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 70
+          "points": 65
         },
         {
           "minModels": 20,
           "maxModels": 20,
-          "points": 135
+          "points": 130
         }
       ],
       "models": [
@@ -24489,7 +24492,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -24663,7 +24666,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -29632,7 +29635,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 115
+          "points": 105
         }
       ],
       "models": [
@@ -29991,7 +29994,7 @@
         {
           "minModels": 2,
           "maxModels": 2,
-          "points": 140
+          "points": 130
         }
       ],
       "models": [
@@ -30645,7 +30648,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 90
+          "points": 80
         }
       ],
       "models": [
@@ -36177,7 +36180,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 425
+          "points": 435
         }
       ],
       "models": [
@@ -39373,7 +39376,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 390
+          "points": 400
         }
       ],
       "models": [
@@ -42128,7 +42131,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 195
+          "points": 180
         }
       ],
       "models": [
@@ -50732,7 +50735,7 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 85
+          "points": 90
         }
       ],
       "models": [
@@ -51267,7 +51270,7 @@
       "extraCopyCost": [
         {
           "fromCopy": 3,
-          "points": 10
+          "points": 20
         }
       ],
       "extras": [
@@ -56604,7 +56607,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 260
+          "points": 245
         }
       ],
       "models": [
@@ -57026,7 +57029,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 290
+          "points": 275
         }
       ],
       "models": [
@@ -61304,7 +61307,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 105
+          "points": 115
         }
       ],
       "models": [
@@ -61563,7 +61566,7 @@
         {
           "minModels": 10,
           "maxModels": 10,
-          "points": 110
+          "points": 100
         }
       ],
       "models": [
@@ -66435,7 +66438,7 @@
         {
           "minModels": 5,
           "maxModels": 5,
-          "points": 75
+          "points": 70
         },
         {
           "minModels": 6,
@@ -67442,7 +67445,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 85
+          "points": 70
         }
       ],
       "models": [
@@ -68994,7 +68997,7 @@
         {
           "minModels": 11,
           "maxModels": 11,
-          "points": 85
+          "points": 75
         }
       ],
       "models": [
@@ -69379,7 +69382,7 @@
         {
           "minModels": 1,
           "maxModels": 1,
-          "points": 125
+          "points": 115
         }
       ],
       "models": [
