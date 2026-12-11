@@ -42448,7 +42448,7 @@
               "range": "Melee",
               "A": "3",
               "skill": "3+",
-              "S": "4",
+              "S": "5",
               "AP": "0",
               "D": "1",
               "keywords": []
@@ -65088,12 +65088,6 @@
   "officialChanges": [
     {
       "title": "Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/chaos-space-marines/updates"
-    },
-    {
-      "title": "Close Combat Weapon",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/chaos-space-marines/updates"

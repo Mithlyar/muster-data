@@ -10680,8 +10680,7 @@
             "4155-dfd5-7b6b-f175"
           ],
           "keywords": [
-            "Ancient",
-            "Character"
+            "Ancient"
           ]
         },
         {
@@ -10879,14 +10878,6 @@
               "against": true
             }
           ]
-        }
-      ],
-      "officialChanges": [
-        {
-          "title": "Corrections: Company Heroes, Keywords Section",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/space-marines/updates"
         }
       ]
     },
@@ -32552,7 +32543,7 @@
       "sizes": [
         {
           "minModels": 10,
-          "maxModels": 16,
+          "maxModels": 10,
           "points": 280
         }
       ],
@@ -32577,8 +32568,8 @@
         },
         {
           "name": "Heavy Intercessor w/ assault bolter",
-          "min": 4,
-          "max": 4,
+          "min": 1,
+          "max": 5,
           "stats": {
             "M": "10\"",
             "T": "6",
@@ -32591,6 +32582,9 @@
           "loadout": [
             "8d1c-e6d8-5d46-6a3a",
             "0bb3-01f1-8be5-f285"
+          ],
+          "keywords": [
+            "Gravis"
           ]
         },
         {
@@ -32609,12 +32603,15 @@
           "loadout": [
             "af8e-9b8b-a106-2f1b",
             "0bb3-01f1-8be5-f285"
+          ],
+          "keywords": [
+            "Gravis"
           ]
         },
         {
           "name": "Intercessor w/ heavy bolt pistol and Jump Pack",
-          "min": 5,
-          "max": 5,
+          "min": 2,
+          "max": 4,
           "stats": {
             "M": "12\"",
             "T": "5",
@@ -32627,6 +32624,9 @@
           "loadout": [
             "efcd-180-d07-b4d6",
             "3b8f-1cb7-3c6e-4455"
+          ],
+          "keywords": [
+            "Tacticus"
           ]
         },
         {
@@ -32645,6 +32645,9 @@
           "loadout": [
             "efcd-180-d07-b4d6",
             "25c2-104f-fa0c-809e"
+          ],
+          "keywords": [
+            "Tacticus"
           ]
         }
       ],
@@ -33006,6 +33009,36 @@
             }
           ],
           "condition": "In a turn this unit was set up on the battlefield This unit's melee attacks have [LANCE]."
+        }
+      ],
+      "caps": [
+        {
+          "name": "Unit Composition: Kill Team Intercessor with Jump Pack",
+          "modelNames": [
+            "Intercessor w/ heavy bolt pistol and Jump Pack",
+            "Intercessor w/ plasma pistol and Jump Pack"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 4
+            }
+          ]
+        },
+        {
+          "name": "Unit Composition: Heavy Intercessor with Jump Pack",
+          "modelNames": [
+            "Heavy Intercessor w/ assault bolter",
+            "Heavy Intercessor w/ plasma exterminators"
+          ],
+          "max": [
+            {
+              "minModels": 10,
+              "maxModels": 10,
+              "max": 5
+            }
+          ]
         }
       ]
     },
@@ -38005,26 +38038,6 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
-    }
-  ],
-  "officialChanges": [
-    {
-      "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/deathwatch/updates"
-    },
-    {
-      "title": "Keywords",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/deathwatch/updates"
-    },
-    {
-      "title": "Unit Composition",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/deathwatch/updates"
     }
   ],
   "coreStratagems": [

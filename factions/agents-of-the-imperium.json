@@ -30329,7 +30329,8 @@
         "Watch Master",
         "Ordo Xenos",
         "Leader",
-        "Explosives"
+        "Explosives",
+        "Captain"
       ],
       "factionKeywords": [
         "Agents of the Imperium"
@@ -30716,12 +30717,6 @@
     },
     {
       "title": "IMPERIAL AGENTS Army Rules",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/imperial-agents/updates"
-    },
-    {
-      "title": "Keywords",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/imperial-agents/updates"

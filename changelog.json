@@ -1,5 +1,589 @@
 [
   {
+    "dataVersion": "e5a5ae6-a5d524ea",
+    "previousDataVersion": "e5a5ae6-d6dd535a",
+    "date": "2026-12-11T16:28:34.452Z",
+    "entries": [
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "adeptus-mechanicus",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "agents-of-the-imperium",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "changed",
+        "text": "Nemesis Claw: Close combat weapon: S 4 → 5",
+        "unitId": "f666-1f5d-0c20-06c1"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8; −Deathwing",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "grey-knights",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Company Heroes: datasheet changed",
+        "unitId": "2f2e-d99b-b235-163a"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Deathwatch Terminator Squad: Plasma cannon (Plasma cannon - standard): S 9 → 7; Plasma cannon (Plasma cannon - supercharge): S 10 → 8",
+        "unitId": "390e-706b-a059-378b"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Deathwatch Veterans: Combi-weapon (Combi-weapon (Damnatus)): +[Melta 2]; Combi-weapon (Combi-weapon (Purgatus)): −[Melta 2]",
+        "unitId": "66ab-476a-134e-ec7b"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Talonstrike Kill Team: 10–16: 280 → 10: 280",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Talonstrike Kill Team: wargear options changed; unit composition changed",
+        "unitId": "c679-f252-32b1-ebcc"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Watch Master: +Captain",
+        "unitId": "cfa5-df26-a886-9975"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "changed",
+        "text": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section rewritten by Games Workshop (v1.7)",
+        "official": {
+          "title": "Deathwatch Support Detachment, Mission Tactics Detachment Rule, Deathwatch Allies Section",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/deathwatch/updates"
+        }
+      }
+    ]
+  },
+  {
     "dataVersion": "e5a5ae6-d6dd535a",
     "previousDataVersion": "e5a5ae6-84bda231",
     "date": "2026-12-11T15:56:41.053Z",
@@ -23216,257 +23800,5 @@
     "previousDataVersion": "4d2f57e-01f6f2a0",
     "date": "2026-10-31T13:51:51.554Z",
     "entries": []
-  },
-  {
-    "dataVersion": "4d2f57e-01f6f2a0",
-    "previousDataVersion": "4d2f57e-82246184",
-    "date": "2026-10-31T00:05:09.594Z",
-    "entries": [
-      {
-        "factionId": "adeptus-custodes",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-custodes",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-mechanicus",
-        "kind": "changed",
-        "text": "Servitor Battleclade: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-mechanicus",
-        "kind": "changed",
-        "text": "Detachment Skitarii Hunter Cohort: stratagems changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Cadian Command Squad: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Catachan Command Squad: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Gaunt’s Ghosts: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Hell's Last: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Krieg Command Squad: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Militarum Tempestus Command Squad: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Chaplain Grimaldus: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Traitor Enforcer: datasheet changed"
-      },
-      {
-        "factionId": "craftworlds",
-        "kind": "changed",
-        "text": "Corsair Voidscarred: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "grey-knights",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Wolf Guard Headtakers: datasheet changed"
-      },
-      {
-        "factionId": "thousand-sons",
-        "kind": "changed",
-        "text": "Rubric Marines: datasheet changed"
-      },
-      {
-        "factionId": "thousand-sons",
-        "kind": "changed",
-        "text": "Scarab Occult Terminators: datasheet changed"
-      },
-      {
-        "factionId": "tyranids",
-        "kind": "changed",
-        "text": "Hyperadapted Raveners: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Canis Rex: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Company Heroes: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Kill Team Cassius: datasheet changed"
-      }
-    ]
   }
 ]
