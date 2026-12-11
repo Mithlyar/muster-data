@@ -22320,7 +22320,7 @@
               "weaponIds": [
                 "631b-bd1f-e76a-e166"
               ],
-              "points": 0
+              "points": 5
             }
           ]
         },
@@ -22346,7 +22346,7 @@
               "weaponIds": [
                 "631b-bd1f-e76a-e166"
               ],
-              "points": 0
+              "points": 5
             }
           ]
         }
@@ -25063,7 +25063,7 @@
         },
         {
           "name": "Hunting Hounds",
-          "text": "While this unit is within 6\" of a friendly ^^**Space Wolves Character**^^ model (excluding ^^**Wulfen**^^), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
+          "text": "While this unit is within 6\" of a friendly ^^**Adeptus Astartes Character**^^ model (excluding ^^**Wulfen**^^), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
         }
       ],
       "rules": [
@@ -29845,7 +29845,7 @@
               "weaponIds": [
                 "fbf-df4e-2337-4a47"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "b190-a25c-f543-fbee",
@@ -29853,7 +29853,7 @@
               "weaponIds": [
                 "85a1-c939-4855-aa58"
               ],
-              "points": 0
+              "points": 5
             }
           ]
         },
@@ -35631,11 +35631,11 @@
       "abilities": [
         {
           "name": "Iron Priest",
-          "text": "While this model is within 3\" of a friendly ^^**Space Wolves Vehicle**^^ unit, this model has **Lone Operative**."
+          "text": "While this model is within 3\" of a friendly ^^**Adeptus Astartes Vehicle**^^ unit, this model has **Lone Operative**."
         },
         {
           "name": "Gift of the Iron Wolf",
-          "text": "In your Movement phase, at the start or end of this unit's move, select up to one friendly Space Wolves Vehicle model within 3\" of this model:\n- That ^^**Vehicle**^^ model **heals** D3 wounds.\n- That ^^**Vehicle**^^ model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.\n\nYou cannot select the same ^^**Vehicle**^^ model for this ability more than once per phase."
+          "text": "In your Movement phase, at the start or end of this unit's move, select up to one friendly Adeptus Astartes Vehicle model within 3\" of this model:\n- That ^^**Vehicle**^^ model **heals** D3 wounds.\n- That ^^**Vehicle**^^ model’s attacks can ignore modifiers to **hit rolls** and **wound rolls** until the start of your next Movement phase.\n\nYou cannot select the same ^^**Vehicle**^^ model for this ability more than once per phase."
         },
         {
           "name": "Leader",
@@ -35643,7 +35643,7 @@
         },
         {
           "name": "Judgement of the Omnissiah",
-          "text": "This model's attacks that target an enemy unit engaged with a friendly ^^**Space Wolves Vehicle**^^ can re-roll wound rolls."
+          "text": "This model's attacks that target an enemy unit engaged with a friendly ^^**Adeptus Astartes Vehicle**^^ can re-roll wound rolls."
         }
       ],
       "rules": [
@@ -35676,7 +35676,7 @@
             }
           ],
           "onlyModel": true,
-          "condition": "While this model is within 3\" of a friendly Space Wolves Vehicle unit, this model has Lone Operative."
+          "condition": "While this model is within 3\" of a friendly Adeptus Astartes Vehicle unit, this model has Lone Operative."
         },
         {
           "rule": "Judgement of the Omnissiah",
@@ -35685,7 +35685,7 @@
             {
               "roll": "wound",
               "mod": "reroll",
-              "condition": "This model's attacks that target an enemy unit engaged with a friendly Space Wolves Vehicle can re-roll wound rolls."
+              "condition": "This model's attacks that target an enemy unit engaged with a friendly Adeptus Astartes Vehicle can re-roll wound rolls."
             }
           ],
           "onlyModel": true
@@ -63898,7 +63898,7 @@
               "id": "4691-7ec1-cfff-819e",
               "name": "Storm Shield",
               "weaponIds": [],
-              "points": 5,
+              "points": 10,
               "effects": {
                 "stats": [
                   {
@@ -63933,7 +63933,7 @@
               "weaponIds": [
                 "902b-d9c3-cd69-e057"
               ],
-              "points": 5,
+              "points": 10,
               "effects": {
                 "stats": [
                   {
@@ -64320,7 +64320,7 @@
               "weaponIds": [
                 "5a2-c6a5-9b4b-605f"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "7227-b99b-6f6e-d8ee",
@@ -64381,7 +64381,7 @@
               "weaponIds": [
                 "5a2-c6a5-9b4b-605f"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "24dc-f621-033b-474a",
@@ -65192,7 +65192,7 @@
               "id": "de28-9f74-b8ae-3a76",
               "name": "Storm shield",
               "weaponIds": [],
-              "points": 5,
+              "points": 10,
               "effects": {
                 "stats": [
                   {
@@ -73004,7 +73004,7 @@
         },
         {
           "name": "Hunting Hounds",
-          "text": "While this unit is within 6\" of a friendly ^^**Space Wolves Character**^^ model (excluding ^^**Wulfen**^^), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
+          "text": "While this unit is within 6\" of a friendly ^^**Adeptus Astartes Character**^^ model (excluding ^^**Wulfen**^^), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
         },
         {
           "name": "Let Loose the Wolves",
@@ -75888,7 +75888,7 @@
               "weaponIds": [
                 "2b6b-56b9-13a8-3320"
               ],
-              "points": 5,
+              "points": 10,
               "effects": {
                 "stats": [
                   {
@@ -76836,7 +76836,7 @@
               "range": "Melee",
               "A": "4",
               "skill": "3+",
-              "S": "4",
+              "S": "5",
               "AP": "-1",
               "D": "1",
               "keywords": []
@@ -77010,7 +77010,7 @@
         },
         {
           "name": "Hunting Hounds",
-          "text": "While this unit is within 6\" of a friendly ^^**Space Wolves Character**^^ model (excluding ^^**Wulfen**^^), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
+          "text": "While this unit is within 6\" of a friendly ^^**Adeptus Astartes Character**^^ model (excluding ^^**Wulfen**^^), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
         },
         {
           "name": "Haywire Mine",
@@ -77102,15 +77102,7 @@
             }
           ],
           "model": "Hunting Wolf",
-          "condition": "While this unit is within 6\" of a friendly Space Wolves Character model (excluding Wulfen), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
-        }
-      ],
-      "officialChanges": [
-        {
-          "title": "Wolf Scouts, Weapon Updates",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/space-wolves/updates"
+          "condition": "While this unit is within 6\" of a friendly Adeptus Astartes Character model (excluding Wulfen), if this unit is not battle-shocked, Hunting Wolf models have +1 OC."
         }
       ]
     },
@@ -78020,18 +78012,6 @@
     }
   ],
   "officialChanges": [
-    {
-      "title": "Datasheet Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/space-wolves/updates"
-    },
-    {
-      "title": "Restriction Added",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/space-wolves/updates"
-    },
     {
       "title": "Restriction Added",
       "version": "v1.7",

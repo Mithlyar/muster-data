@@ -416,6 +416,41 @@
           "phase": "Fight phase",
           "kind": "Strategic Ploy"
         }
+      ],
+      "unitEffects": [
+        {
+          "rule": "First Prince of Chaos",
+          "who": [
+            [
+              "Shadow Legion",
+              "Tzeentch"
+            ]
+          ],
+          "abilities": [
+            {
+              "name": "Stealth"
+            }
+          ],
+          "condition": "Only sometimes: First Prince of Chaos (changed by Games Workshop in v1.7; its wording is on the official rules site)."
+        },
+        {
+          "rule": "First Prince of Chaos",
+          "who": [
+            [
+              "Shadow Legion",
+              "Tzeentch"
+            ]
+          ],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": -1,
+              "against": true,
+              "kind": "melee"
+            }
+          ],
+          "condition": "Only sometimes: First Prince of Chaos (changed by Games Workshop in v1.7; its wording is on the official rules site)."
+        }
       ]
     },
     {
@@ -9905,16 +9940,6 @@
           ],
           "onlyModel": true,
           "condition": "While this model is within 3\" of one or more friendly Legiones Daemonica Infantry units, this model has the Lone Operative ability."
-        },
-        {
-          "rule": "Prince of Darkness (Aura)",
-          "stats": [],
-          "abilities": [
-            {
-              "name": "Stealth",
-              "text": "Models in this unit have the Stealth ability."
-            }
-          ]
         }
       ],
       "officialChanges": [
@@ -26947,7 +26972,8 @@
         "Tzeentch",
         "Screamers",
         "Tzeentch non-Battleline",
-        "Shadow Legion"
+        "Shadow Legion",
+        "Frame"
       ],
       "factionKeywords": [
         "Legiones Daemonica"

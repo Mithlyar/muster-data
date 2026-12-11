@@ -6966,7 +6966,8 @@
         "unitIds": [
           "a6cc-9a65-dbf1-71b0",
           "6135-d842-8e61-889d",
-          "4808-a80b-309a-7933"
+          "4808-a80b-309a-7933",
+          "ae9a-10e3-8091-20"
         ]
       },
       "selfEffects": [
@@ -21126,7 +21127,7 @@
               "weaponIds": [
                 "5a2-c6a5-9b4b-605f"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "9b62-9df7-0972-12f6",
@@ -21195,7 +21196,7 @@
               "weaponIds": [
                 "5a2-c6a5-9b4b-605f"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "4005-701e-21a1-f2df",
@@ -22985,7 +22986,7 @@
               "weaponIds": [
                 "631b-bd1f-e76a-e166"
               ],
-              "points": 0
+              "points": 5
             }
           ]
         },
@@ -23011,7 +23012,7 @@
               "weaponIds": [
                 "631b-bd1f-e76a-e166"
               ],
-              "points": 0
+              "points": 5
             }
           ]
         }
@@ -30029,7 +30030,7 @@
               "weaponIds": [
                 "fbf-df4e-2337-4a47"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "b190-a25c-f543-fbee",
@@ -30037,7 +30038,7 @@
               "weaponIds": [
                 "85a1-c939-4855-aa58"
               ],
-              "points": 0
+              "points": 5
             }
           ]
         },
@@ -47424,28 +47425,16 @@
         {
           "type": "Primarch of the First Legion",
           "name": "Martial Exemplar [Aura]",
-          "text": "While a friendly ^^**Dark Angels**^^ unit is within 6\" of this unit, that unit's melee attacks can:\n\n\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."
+          "text": "While a friendly ^^**Adeptus Astartes**^^ unit is within 6\" of this unit, that unit's melee attacks can:\n\n\n- Re-roll hit rolls of 1.\n- Re-roll wound rolls of 1."
         },
         {
           "type": "Primarch of the First Legion",
           "name": "No Hiding From the Watchers",
-          "text": "While a friendly ^^**Dark Angels**^^ unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds."
+          "text": "While a friendly ^^**Adeptus Astartes**^^ unit is within 6\" of this unit, that unit has Feel No Pain 5+ against psychic attacks and mortal wounds."
         }
       ],
       "mustBeWarlord": true,
       "selfEffects": [
-        {
-          "rule": "The Emperor's Shield",
-          "stats": [],
-          "rolls": [
-            {
-              "roll": "wound",
-              "mod": -1,
-              "against": true,
-              "condition": "Attacks that target this unit with a S greater than this unit's T have -1 to wound rolls."
-            }
-          ]
-        },
         {
           "rule": "Martial Exemplar [Aura]",
           "stats": [],
@@ -47493,6 +47482,33 @@
             }
           ],
           "condition": "While this unit is within 3\" of a friendly Adeptus Astartes Infantry unit, this unit has Lone Operative."
+        },
+        {
+          "rule": "The Emperor's Shield",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "wound",
+              "mod": -1,
+              "against": true,
+              "condition": "Only sometimes: The Emperor's Shield (changed by Games Workshop in v1.7; its wording is on the official rules site)."
+            }
+          ],
+          "condition": "Only sometimes: The Emperor's Shield (changed by Games Workshop in v1.7; its wording is on the official rules site)."
+        },
+        {
+          "rule": "The Emperor's Shield",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 3,
+              "fromText": true
+            }
+          ],
+          "onlyModel": true,
+          "condition": "Only sometimes: The Emperor's Shield (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "officialChanges": [
@@ -63034,7 +63050,7 @@
               "id": "4691-7ec1-cfff-819e",
               "name": "Storm Shield",
               "weaponIds": [],
-              "points": 5,
+              "points": 10,
               "effects": {
                 "stats": [
                   {
@@ -63069,7 +63085,7 @@
               "weaponIds": [
                 "902b-d9c3-cd69-e057"
               ],
-              "points": 5,
+              "points": 10,
               "effects": {
                 "stats": [
                   {
@@ -63457,7 +63473,7 @@
               "weaponIds": [
                 "5a2-c6a5-9b4b-605f"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "7227-b99b-6f6e-d8ee",
@@ -63518,7 +63534,7 @@
               "weaponIds": [
                 "5a2-c6a5-9b4b-605f"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "24dc-f621-033b-474a",
@@ -69879,24 +69895,6 @@
     }
   ],
   "officialChanges": [
-    {
-      "title": "Belial Leader Options",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/dark-angels/updates"
-    },
-    {
-      "title": "Dark Angels Bodyguard and Primarch of the First Legion Abilities",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/dark-angels/updates"
-    },
-    {
-      "title": "Primarch of the First Legion Ability",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/dark-angels/updates"
-    },
     {
       "title": "The Deathwing, 1st bullet",
       "version": "v1.7",

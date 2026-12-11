@@ -244,8 +244,7 @@
       "dp": 3,
       "tags": [
         "Reconnaissance",
-        "3DP Detachment",
-        "Priority Assets"
+        "3DP Detachment"
       ],
       "rules": [
         {
@@ -674,8 +673,7 @@
       "dp": 3,
       "tags": [
         "Purge the Foe",
-        "3DP Detachment",
-        "Take and Hold"
+        "3DP Detachment"
       ],
       "rules": [
         {
@@ -977,8 +975,8 @@
       "name": "Nightmare Hunt",
       "dp": 2,
       "tags": [
-        "Nightmare",
-        "Disruption"
+        "Reconnaissance",
+        "Nightmare"
       ],
       "rules": [
         {
@@ -1080,9 +1078,8 @@
       "name": "Huron's Marauders",
       "dp": 3,
       "tags": [
-        "3DP Detachment",
         "Purge the Foe",
-        "Disruption"
+        "3DP Detachment"
       ],
       "rules": [
         {
@@ -1263,7 +1260,7 @@
       "name": "Warpstrike Champions",
       "dp": 2,
       "tags": [
-        "Disruption"
+        "Purge the Foe"
       ],
       "rules": [
         {
@@ -6601,8 +6598,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "4+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -9873,8 +9870,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "4+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -10407,8 +10404,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "4+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -10894,8 +10891,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "4+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -11371,8 +11368,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "4+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -11850,8 +11847,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "4+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -22786,7 +22783,7 @@
               "weaponIds": [
                 "2fb7-ce9a-84c8-d398"
               ],
-              "points": 15
+              "points": 10
             },
             {
               "id": "32fb-57a9-da74-ec85",
@@ -22854,7 +22851,7 @@
               "weaponIds": [
                 "2fb7-ce9a-84c8-d398"
               ],
-              "points": 15
+              "points": 10
             },
             {
               "id": "414a-4588-16c8-46c9",
@@ -23428,8 +23425,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "4+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -24000,8 +23997,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "3+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-Infantry 4+",
@@ -37379,8 +37376,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "3+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 3+",
@@ -40754,7 +40751,7 @@
               "range": "12\"",
               "A": "1",
               "skill": "3+",
-              "S": "4",
+              "S": "5",
               "AP": "-1",
               "D": "1",
               "keywords": [
@@ -53800,8 +53797,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "2+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -54266,8 +54263,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "2+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -54708,8 +54705,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "4+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -55117,8 +55114,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "2+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-INFANTRY 4+",
@@ -55909,8 +55906,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "3+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-Infantry 4+",
@@ -57192,8 +57189,8 @@
               "range": "24\"",
               "A": "1",
               "skill": "3+",
-              "S": "4",
-              "AP": "0",
+              "S": "5",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Anti-Infantry 4+",
@@ -64987,12 +64984,6 @@
     },
     {
       "title": "Close Combat Weapon",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/chaos-space-marines/updates"
-    },
-    {
-      "title": "Combi-weapon",
       "version": "v1.7",
       "date": "2026-12-09",
       "page": "/en/chaos-space-marines/updates"

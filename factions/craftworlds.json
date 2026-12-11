@@ -129,10 +129,10 @@
       ],
       "stratagems": [
         {
-          "name": "Layered Wards",
+          "name": "Soulsight",
           "cp": 1,
-          "turn": "Either player's turn",
-          "phase": "Any phase"
+          "turn": "Your turn",
+          "phase": "Shooting phase"
         },
         {
           "name": "Vectored Engines",
@@ -141,10 +141,10 @@
           "phase": "Movement phase"
         },
         {
-          "name": "Soulsight",
+          "name": "Layered Wards",
           "cp": 1,
-          "turn": "Your turn",
-          "phase": "Shooting phase"
+          "turn": "Either player's turn",
+          "phase": "Any phase"
         }
       ]
     },
@@ -356,14 +356,14 @@
       ],
       "stratagems": [
         {
-          "name": "Vaul’s Vengeance",
+          "name": "Shield Nodes",
           "cp": 1,
           "turn": "Either player's turn",
           "phase": "Shooting or Fight phase",
           "kind": "Battle Tactic"
         },
         {
-          "name": "Shield Nodes",
+          "name": "Vaul’s Vengeance",
           "cp": 1,
           "turn": "Either player's turn",
           "phase": "Shooting or Fight phase",
@@ -384,17 +384,17 @@
           "kind": "Battle Tactic"
         },
         {
-          "name": "Cost of Victory",
-          "cp": 1,
-          "turn": "Opponent's turn",
-          "phase": "Fight phase",
-          "kind": "Strategic Ploy"
-        },
-        {
           "name": "Time to Strike",
           "cp": 1,
           "turn": "Your turn",
           "phase": "Movement phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "Cost of Victory",
+          "cp": 1,
+          "turn": "Opponent's turn",
+          "phase": "Fight phase",
           "kind": "Strategic Ploy"
         }
       ]
@@ -440,17 +440,10 @@
       ],
       "stratagems": [
         {
-          "name": "Staged Death",
-          "cp": 1,
-          "turn": "Either player's turn",
-          "phase": "Any phase",
-          "kind": "Strategic Ploy"
-        },
-        {
-          "name": "Exit the Stage",
+          "name": "Tricksters’ Retort",
           "cp": 1,
           "turn": "Opponent's turn",
-          "phase": "Fight phase",
+          "phase": "Movement phase",
           "kind": "Strategic Ploy"
         },
         {
@@ -461,10 +454,10 @@
           "kind": "Strategic Ploy"
         },
         {
-          "name": "Tricksters’ Retort",
+          "name": "Staged Death",
           "cp": 1,
-          "turn": "Opponent's turn",
-          "phase": "Movement phase",
+          "turn": "Either player's turn",
+          "phase": "Any phase",
           "kind": "Strategic Ploy"
         },
         {
@@ -472,6 +465,13 @@
           "cp": 1,
           "turn": "Your turn",
           "phase": "Movement phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "Exit the Stage",
+          "cp": 1,
+          "turn": "Opponent's turn",
+          "phase": "Fight phase",
           "kind": "Strategic Ploy"
         },
         {
@@ -502,21 +502,6 @@
       ],
       "unitEffects": [
         {
-          "rule": "Strength From Death",
-          "who": [
-            [
-              "Ynnari"
-            ]
-          ],
-          "abilities": [
-            {
-              "name": "Fights First",
-              "text": "Until the end of the phase, that unit has the Fights First ability."
-            }
-          ],
-          "condition": "when Lethal Reprisal is chosen"
-        },
-        {
           "rule": "Servants of the Whispering God",
           "who": [
             [
@@ -529,13 +514,6 @@
         }
       ],
       "stratagems": [
-        {
-          "name": "Emissaries of Ynnead",
-          "cp": 1,
-          "turn": "Either player's turn",
-          "phase": "Fight phase",
-          "kind": "Battle Tactic"
-        },
         {
           "name": "Macabre Resilience",
           "cp": 1,
@@ -551,8 +529,15 @@
           "kind": "Battle Tactic"
         },
         {
+          "name": "Emissaries of Ynnead",
+          "cp": 1,
+          "turn": "Either player's turn",
+          "phase": "Fight phase",
+          "kind": "Battle Tactic"
+        },
+        {
           "name": "Parting the Veil",
-          "cp": 2,
+          "cp": 1,
           "turn": "Either player's turn",
           "phase": "Fight phase",
           "kind": "Strategic Ploy"
@@ -688,7 +673,7 @@
       ],
       "stratagems": [
         {
-          "name": "Preternatural Precision",
+          "name": "Doom Inescapable",
           "cp": 1,
           "turn": "Your turn",
           "phase": "Shooting phase",
@@ -702,11 +687,18 @@
           "kind": "Battle Tactic"
         },
         {
-          "name": "Doom Inescapable",
+          "name": "Preternatural Precision",
           "cp": 1,
           "turn": "Your turn",
           "phase": "Shooting phase",
           "kind": "Battle Tactic"
+        },
+        {
+          "name": "Skyborne Sanctuary",
+          "cp": 1,
+          "turn": "Either player's turn",
+          "phase": "Fight phase",
+          "kind": "Strategic Ploy"
         },
         {
           "name": "To Their Final Breath",
@@ -720,13 +712,6 @@
           "cp": 1,
           "turn": "Opponent's turn",
           "phase": "Movement phase",
-          "kind": "Strategic Ploy"
-        },
-        {
-          "name": "Skyborne Sanctuary",
-          "cp": 1,
-          "turn": "Either player's turn",
-          "phase": "Fight phase",
           "kind": "Strategic Ploy"
         }
       ]
@@ -975,9 +960,9 @@
           "kind": "Battle Tactic"
         },
         {
-          "name": "Vengeful Sorrow",
+          "name": "Outcast Ambush",
           "cp": 1,
-          "turn": "Opponent's turn",
+          "turn": "Your turn",
           "phase": "Shooting phase",
           "kind": "Strategic Ploy"
         },
@@ -989,13 +974,6 @@
           "kind": "Strategic Ploy"
         },
         {
-          "name": "Cloak and Shadow",
-          "cp": 1,
-          "turn": "Opponent's turn",
-          "phase": "Shooting phase",
-          "kind": "Strategic Ploy"
-        },
-        {
           "name": "Into the Breach",
           "cp": 1,
           "turn": "Your turn",
@@ -1003,9 +981,16 @@
           "kind": "Strategic Ploy"
         },
         {
-          "name": "Outcast Ambush",
+          "name": "Vengeful Sorrow",
           "cp": 1,
-          "turn": "Your turn",
+          "turn": "Opponent's turn",
+          "phase": "Shooting phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "Cloak and Shadow",
+          "cp": 1,
+          "turn": "Opponent's turn",
           "phase": "Shooting phase",
           "kind": "Strategic Ploy"
         }
@@ -1026,12 +1011,6 @@
       ],
       "stratagems": [
         {
-          "name": "Exit the Stage",
-          "cp": 1,
-          "turn": "Opponent's turn",
-          "phase": "Fight phase"
-        },
-        {
           "name": "Deceptive Feint",
           "cp": 1,
           "turn": "Opponent's turn",
@@ -1041,6 +1020,12 @@
           "name": "Heroes’ Fall",
           "cp": 1,
           "turn": "Either player's turn",
+          "phase": "Fight phase"
+        },
+        {
+          "name": "Exit the Stage",
+          "cp": 1,
+          "turn": "Opponent's turn",
           "phase": "Fight phase"
         }
       ]
@@ -1060,7 +1045,7 @@
       ],
       "stratagems": [
         {
-          "name": "Nomads of the Hidden Way",
+          "name": "Eldritch Suppression",
           "cp": 1,
           "turn": "Your turn",
           "phase": "Shooting phase"
@@ -1072,7 +1057,7 @@
           "phase": "Shooting phase"
         },
         {
-          "name": "Eldritch Suppression",
+          "name": "Nomads of the Hidden Way",
           "cp": 1,
           "turn": "Your turn",
           "phase": "Shooting phase"
@@ -23514,7 +23499,15 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "officialChanges": [
+        {
+          "title": "Vyper, Harassment Fire Ability",
+          "version": "v1.7",
+          "date": "2026-12-09",
+          "page": "/en/aeldari/updates"
+        }
+      ]
     },
     {
       "id": "bcec-dc54-9242-4e13",
@@ -26788,26 +26781,18 @@
           "name": "Titanic Ghostglaive",
           "profiles": [
             {
-              "name": "Titanic Ghostglaive - Strike",
+              "name": "",
               "kind": "melee",
               "range": "Melee",
-              "A": "5",
+              "A": "8",
               "skill": "3+",
-              "S": "16",
+              "S": "14",
               "AP": "-3",
-              "D": "6",
-              "keywords": []
-            },
-            {
-              "name": "Titanic Ghostglaive - Sweep",
-              "kind": "melee",
-              "range": "Melee",
-              "A": "15",
-              "skill": "3+",
-              "S": "8",
-              "AP": "-2",
-              "D": "2",
-              "keywords": []
+              "D": "5",
+              "keywords": [
+                "Cleave 2",
+                "Devastating Wounds"
+              ]
             }
           ]
         },
@@ -26819,11 +26804,11 @@
               "name": "Heavy Wraithcannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D3",
+              "A": "2",
               "skill": "3+",
               "S": "20",
               "AP": "-4",
-              "D": "2D6",
+              "D": "D6+4",
               "keywords": [
                 "Devastating Wounds"
               ]
@@ -27025,14 +27010,6 @@
           ],
           "onlyModel": true,
           "condition": "While this model has 1-6 wounds remaining, subtract 5 from this model's Objective Control characteristic and each time this model makes an attack, subtract 1 from the Hit roll."
-        }
-      ],
-      "officialChanges": [
-        {
-          "title": "Wraithknight with Ghostglaive, Weapon Updates",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/aeldari/updates"
         }
       ]
     },
@@ -28146,14 +28123,6 @@
         {
           "fromCopy": 3,
           "points": 10
-        }
-      ],
-      "officialChanges": [
-        {
-          "title": "Ynnari Incubi, Weapon Updates",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/aeldari/updates"
         }
       ]
     },
@@ -30333,9 +30302,20 @@
           "stats": [],
           "rolls": [
             {
+              "roll": "hit",
+              "mod": "reroll1",
+              "condition": "Only sometimes: Herald of Ynnead (changed by Games Workshop in v1.7; its wording is on the official rules site)."
+            }
+          ]
+        },
+        {
+          "rule": "Herald of Ynnead",
+          "stats": [],
+          "rolls": [
+            {
               "roll": "wound",
               "mod": "reroll1",
-              "condition": "Until the end of the phase, each time a model in this unit makes an attack that targets the selected unit, you can re-roll a Wound roll of 1."
+              "condition": "Only sometimes: Herald of Ynnead (changed by Games Workshop in v1.7; its wording is on the official rules site)."
             }
           ]
         }

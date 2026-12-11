@@ -2798,7 +2798,7 @@
               "kind": "melee",
               "range": "Melee",
               "A": "6",
-              "skill": "4+",
+              "skill": "3+",
               "S": "9",
               "AP": "-2",
               "D": "3",
@@ -2865,14 +2865,12 @@
               "name": "Heavy venom cannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D3",
+              "A": "2",
               "skill": "4+",
-              "S": "9",
-              "AP": "-2",
-              "D": "3",
-              "keywords": [
-                "Blast"
-              ]
+              "S": "12",
+              "AP": "-3",
+              "D": "D3+3",
+              "keywords": []
             }
           ],
           "tags": [
@@ -2887,13 +2885,13 @@
               "name": "Stranglethorn cannon",
               "kind": "ranged",
               "range": "36\"",
-              "A": "D6+1",
+              "A": "4",
               "skill": "4+",
-              "S": "7",
-              "AP": "-1",
+              "S": "8",
+              "AP": "-2",
               "D": "2",
               "keywords": [
-                "Blast"
+                "Blast 2"
               ]
             }
           ]
@@ -2907,7 +2905,7 @@
               "kind": "melee",
               "range": "Melee",
               "A": "2",
-              "skill": "4+",
+              "skill": "3+",
               "S": "9",
               "AP": "-2",
               "D": "3",
@@ -3011,7 +3009,7 @@
               "weaponIds": [
                 "d568-3cc-7adf-fa4e"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "db68-3a0d-122e-9337",
@@ -5983,7 +5981,7 @@
               "weaponIds": [
                 "1504-4096-b992-65c3"
               ],
-              "points": 0
+              "points": 10
             },
             {
               "id": "ebc6-5d4f-5ec5-b222",
@@ -6033,7 +6031,7 @@
               "weaponIds": [
                 "1504-4096-b992-65c3"
               ],
-              "points": 0
+              "points": 10
             }
           ]
         }
@@ -17681,18 +17679,6 @@
         "strike-force": 3,
         "onslaught": 3
       },
-      "selfEffects": [
-        {
-          "rule": "Foul Spores (Aura)",
-          "stats": [],
-          "abilities": [
-            {
-              "name": "Stealth",
-              "text": "This unit have Stealth."
-            }
-          ]
-        }
-      ],
       "officialChanges": [
         {
           "title": "Venomthropes, Foul Spores Datasheet Ability",
@@ -19101,12 +19087,6 @@
     }
   ],
   "officialChanges": [
-    {
-      "title": "Carnifex, Weapon Updates",
-      "version": "v1.7",
-      "date": "2026-12-09",
-      "page": "/en/tyranids/updates"
-    },
     {
       "title": "Crusher Stampede Detachment, Enraged Reserves Enhancement",
       "version": "v1.7",

@@ -20,8 +20,7 @@
       "dp": 3,
       "tags": [
         "Take and Hold",
-        "3DP Detachment",
-        "Reconnaissance"
+        "3DP Detachment"
       ],
       "rules": [
         {
@@ -41,10 +40,26 @@
             {
               "roll": "wound",
               "mod": "reroll1",
-              "condition": "Each time a Thousand Sons model from your army makes a Psychic Attack, re-roll a Wound roll of 1."
+              "condition": "Only sometimes: Flow of Magic (changed by Games Workshop in v1.7; its wording is on the official rules site)."
             }
           ],
-          "condition": "Each time a Thousand Sons model from your army makes a Psychic Attack, re-roll a Wound roll of 1."
+          "condition": "Only sometimes: Flow of Magic (changed by Games Workshop in v1.7; its wording is on the official rules site)."
+        },
+        {
+          "rule": "Flow of Magic",
+          "who": [
+            [
+              "Thousand Sons"
+            ]
+          ],
+          "rolls": [
+            {
+              "roll": "wound",
+              "mod": 1,
+              "condition": "Only sometimes: Flow of Magic (changed by Games Workshop in v1.7; its wording is on the official rules site)."
+            }
+          ],
+          "condition": "Only sometimes: Flow of Magic (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "stratagems": [
@@ -98,8 +113,8 @@
       "dp": 3,
       "tags": [
         "Priority Assets",
-        "3DP Detachment",
-        "Disruption"
+        "Purge the Foe",
+        "3DP Detachment"
       ],
       "rules": [
         {
@@ -438,8 +453,7 @@
       "dp": 3,
       "tags": [
         "Take and Hold",
-        "3DP Detachment",
-        "Priority Assets"
+        "3DP Detachment"
       ],
       "rules": [
         {
@@ -601,7 +615,7 @@
       "name": "Ritual of Regeneration",
       "dp": 1,
       "tags": [
-        "Take and Hold"
+        "Priority Assets"
       ],
       "rules": [
         {
@@ -806,6 +820,15 @@
       "points": 30,
       "detachmentId": "9aba-cb08-cd38-9e01",
       "text": "(Once per battle, per army) In your Command phase, if this unit is unengaged, you can use this ability. If you do: \n- Place this unit in strategic reserves. \n- This unit has Deep Strike until the start of your next Shooting phase. \n- This unit must make an ingress move in your next Movement phase (including in your first turn).",
+      "effects": {
+        "sometimesAbilities": [
+          {
+            "name": "Deep Strike",
+            "text": "- This unit has Deep Strike until the start of your next Shooting phase.",
+            "condition": "- This unit has Deep Strike until the start of your next Shooting phase."
+          }
+        ]
+      },
       "keywords": [
         "Thousand Sons"
       ]
@@ -8891,7 +8914,7 @@
               "weaponIds": [
                 "a63d-1bb5-1779-21e2"
               ],
-              "points": 15
+              "points": 10
             },
             {
               "id": "b9fb-f8bb-f436-dd8f",
@@ -8959,7 +8982,7 @@
               "weaponIds": [
                 "a63d-1bb5-1779-21e2"
               ],
-              "points": 15
+              "points": 10
             },
             {
               "id": "5096-9f9b-0bf8-ce5f",

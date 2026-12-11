@@ -145,7 +145,7 @@
               "fromText": true
             }
           ],
-          "condition": "If a friendly MILITARUM TEMPESTUS OFFICER model is your WARLORD, friendly TEMPESTUS SCIONS units have +1 OC."
+          "condition": "Only sometimes: Fire Zone Purge (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         },
         {
           "rule": "Fire Zone Purge",
@@ -160,10 +160,28 @@
               "roll": "hit",
               "mod": 1,
               "kind": "ranged",
-              "condition": "If a friendly MILITARUM TEMPESTUS OFFICER model is your WARLORD, friendly TEMPESTUS SCIONS units have When a friendly MILITARUM TEMPESTUS unit is selected to shoot, if that unit was set up this turn, that unit's ranged attacks have +1 to hit rolls."
+              "condition": "Only sometimes: Fire Zone Purge (changed by Games Workshop in v1.7; its wording is on the official rules site)."
             }
           ],
-          "condition": "If a friendly MILITARUM TEMPESTUS OFFICER model is your WARLORD, friendly TEMPESTUS SCIONS units have When a friendly MILITARUM TEMPESTUS unit is selected to shoot, if that unit was set up this turn, that unit's ranged attacks have +1 to hit rolls."
+          "condition": "Only sometimes: Fire Zone Purge (changed by Games Workshop in v1.7; its wording is on the official rules site)."
+        },
+        {
+          "rule": "Fire Zone Purge",
+          "who": [
+            [
+              "Astra Militarum"
+            ]
+          ],
+          "stats": [
+            {
+              "on": "ranged",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Ignores Cover",
+              "fromText": true
+            }
+          ],
+          "condition": "Only sometimes: Fire Zone Purge (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "stratagems": [
@@ -431,10 +449,10 @@
           ],
           "abilities": [
             {
-              "name": "Stealth",
-              "text": "Friendly ASTRA MILITARUM units (excluding TITANIC units) have Stealth."
+              "name": "Stealth"
             }
-          ]
+          ],
+          "condition": "Only sometimes: Masters of Camouflage (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "stratagems": [
@@ -487,10 +505,10 @@
       "name": "Grizzled Company",
       "dp": 3,
       "tags": [
+        "Take and Hold",
+        "Purge the Foe",
         "Abhuman",
-        "Priority Assets",
-        "3DP Detachment",
-        "Purge the Foe"
+        "3DP Detachment"
       ],
       "rules": [
         {
@@ -712,18 +730,19 @@
           "rule": "Absolutist Principles",
           "who": [
             [
-              "Bullgryn Squad"
-            ],
-            [
-              "Ogryn Squad"
-            ],
-            [
-              "Ratlings"
+              "Astra Militarum"
             ]
           ],
-          "keywords": [
-            "Abhuman"
-          ]
+          "stats": [
+            {
+              "on": "ranged",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Ignores Cover",
+              "fromText": true
+            }
+          ],
+          "condition": "Only sometimes: Absolutist Principles (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "stratagems": [
@@ -783,6 +802,26 @@
           "cp": 1,
           "turn": "Opponent's turn",
           "phase": "Shooting phase"
+        }
+      ],
+      "unitEffects": [
+        {
+          "rule": "Designated Targets",
+          "who": [
+            [
+              "Astra Militarum"
+            ]
+          ],
+          "stats": [
+            {
+              "on": "ranged",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Ignores Cover",
+              "fromText": true
+            }
+          ],
+          "condition": "Only sometimes: Designated Targets (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ]
     }
@@ -16040,12 +16079,6 @@
           "page": "/en/astra-militarum/updates"
         },
         {
-          "title": "Commissar Graves, Abilities Section",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/astra-militarum/updates"
-        },
-        {
           "title": "Commissar Graves, Mechanised Spearhead Ability",
           "version": "v1.7",
           "date": "2026-12-09",
@@ -16414,11 +16447,9 @@
           "rolls": [
             {
               "roll": "battleShock",
-              "mod": "reroll",
-              "condition": "Only when Inspiring Hero (Aura) is chosen (Hero of Hades Hive)."
+              "mod": "reroll"
             }
-          ],
-          "condition": "Only when Inspiring Hero (Aura) is chosen (Hero of Hades Hive)."
+          ]
         }
       ],
       "officialChanges": [
@@ -27806,6 +27837,17 @@
         }
       ],
       "selfEffects": [
+        {
+          "rule": "Covert Stealth Team",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Deep Strike",
+              "text": "If you do This unit has Deep Strike until the start of your next Shooting phase."
+            }
+          ],
+          "condition": "If you do This unit has Deep Strike until the start of your next Shooting phase."
+        },
         {
           "rule": "Tanith Camo-cloaks",
           "stats": [],
@@ -71120,101 +71162,7 @@
     {
       "id": "53c9-34f6-2443-a95e",
       "name": "Voice Of Command",
-      "text": "If your Army Faction is **^^Astra Militarum^^**, **^^Officer^^** models with this ability can issue Orders. Each **^^Officer^^**'s datasheet will specify how many Orders it can issue and which units are eligible to receive those Orders. Each time an **^^Officer^^** model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that **^^Officer^^** model to issue it to. **^^Officer^^** models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a **^^Transport^^** or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units, and if a unit being affected by an Order becomes Battle-shocked, that Order ceases to affect that unit.\n\n\nOnly **^^Astra Militarum^^** models gain the benefit of an Order issued to their unit.\n\n**MOVE! MOVE! MOVE!**\nAdd 3\" to the Move characteristic of models in this unit.\n\n**FIX BAYONETS!**\nImprove the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n\n**TAKE AIM!**\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n\n**FIRST RANK, FIRE! SECOND RANK, FIRE!**\nImprove the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n\n**TAKE COVER!**\nImprove the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).\n\n**DUTY AND HONOUR!**\nImprove the Leadership and Objective Control characteristics of models in this unit by 1.",
-      "effects": [
-        {
-          "rule": "Voice Of Command",
-          "stats": [
-            {
-              "on": "unit",
-              "stat": "M",
-              "op": "add",
-              "value": 3,
-              "fromText": true
-            }
-          ],
-          "condition": "when MOVE! MOVE! MOVE! is chosen"
-        },
-        {
-          "rule": "Voice Of Command",
-          "stats": [
-            {
-              "on": "melee",
-              "stat": "skill",
-              "op": "add",
-              "value": -1,
-              "fromText": true
-            }
-          ],
-          "condition": "when FIX BAYONETS! is chosen"
-        },
-        {
-          "rule": "Voice Of Command",
-          "stats": [
-            {
-              "on": "ranged",
-              "stat": "skill",
-              "op": "add",
-              "value": -1,
-              "fromText": true
-            }
-          ],
-          "condition": "when TAKE AIM! is chosen"
-        },
-        {
-          "rule": "Voice Of Command",
-          "stats": [
-            {
-              "on": "ranged",
-              "stat": "A",
-              "op": "add",
-              "value": 1,
-              "fromText": true
-            },
-            {
-              "on": "melee",
-              "stat": "A",
-              "op": "add",
-              "value": 1,
-              "fromText": true
-            }
-          ],
-          "condition": "when FIRST RANK, FIRE! SECOND RANK, FIRE! is chosen"
-        },
-        {
-          "rule": "Voice Of Command",
-          "stats": [
-            {
-              "on": "unit",
-              "stat": "Sv",
-              "op": "add",
-              "value": -1,
-              "fromText": true
-            }
-          ],
-          "condition": "when TAKE COVER! is chosen"
-        },
-        {
-          "rule": "Voice Of Command",
-          "stats": [
-            {
-              "on": "unit",
-              "stat": "Ld",
-              "op": "add",
-              "value": -1,
-              "fromText": true
-            },
-            {
-              "on": "unit",
-              "stat": "OC",
-              "op": "add",
-              "value": 1,
-              "fromText": true
-            }
-          ],
-          "condition": "when DUTY AND HONOUR! is chosen"
-        }
-      ]
+      "text": "If your Army Faction is **^^Astra Militarum^^**, **^^Officer^^** models with this ability can issue Orders. Each **^^Officer^^**'s datasheet will specify how many Orders it can issue and which units are eligible to receive those Orders. Each time an **^^Officer^^** model issues an Order, select one of the Orders below, then select one eligible friendly unit within 6\" of that **^^Officer^^** model to issue it to. **^^Officer^^** models can issue Orders in your Command phase and at the end of a phase in which they disembarked from a **^^Transport^^** or were set up on the battlefield.\n\nUntil the start of your next Command phase, the unit you selected is affected by that Order. Unless otherwise stated, a unit can only be affected by one Order at a time (any Order subsequently issued to that unit replaces the current one). Orders cannot be issued to Battle-shocked units, and if a unit being affected by an Order becomes Battle-shocked, that Order ceases to affect that unit.\n\n\nOnly **^^Astra Militarum^^** models gain the benefit of an Order issued to their unit.\n\n**MOVE! MOVE! MOVE!**\nAdd 3\" to the Move characteristic of models in this unit.\n\n**FIX BAYONETS!**\nImprove the Weapon Skill characteristic of melee weapons equipped by models in this unit by 1.\n\n**TAKE AIM!**\nImprove the Ballistic Skill characteristic of ranged weapons equipped by models in this unit by 1.\n\n**FIRST RANK, FIRE! SECOND RANK, FIRE!**\nImprove the Attacks characteristic of Rapid Fire weapons equipped by models in this unit by 1.\n\n**TAKE COVER!**\nImprove the Save characteristic of models in this unit by 1 (this cannot improve a model’s Save to better than 3+).\n\n**DUTY AND HONOUR!**\nImprove the Leadership and Objective Control characteristics of models in this unit by 1."
     }
   ],
   "officialChanges": [

@@ -141,21 +141,14 @@
           ],
           "stats": [
             {
-              "on": "unit",
-              "stat": "M",
-              "op": "add",
-              "value": -2,
+              "on": "ranged",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Ignores Cover",
               "fromText": true
             }
           ],
-          "rolls": [
-            {
-              "roll": "charge",
-              "mod": -2,
-              "condition": "when Guerrilla Adepts is chosen"
-            }
-          ],
-          "condition": "when Guerrilla Adepts is chosen"
+          "condition": "Only sometimes: Assailed From Every Angle (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "stratagems": [
@@ -279,17 +272,17 @@
           "rule": "Optimal Application",
           "who": [
             [
-              "Memnyr Strategist"
+              "Leagues of Votann"
             ]
           ],
           "rolls": [
             {
               "roll": "hit",
               "mod": "reroll1",
-              "condition": "when chosen: If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1."
+              "condition": "Only sometimes: Optimal Application (changed by Games Workshop in v1.7; its wording is on the official rules site)."
             }
           ],
-          "condition": "when chosen: If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1."
+          "condition": "Only sometimes: Optimal Application (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "stratagems": [

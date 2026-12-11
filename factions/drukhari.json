@@ -173,9 +173,8 @@
       "name": "Reaper's Wager",
       "dp": 3,
       "tags": [
-        "Purge the Foe",
-        "3DP Detachment",
-        "Priority Assets"
+        "Priority Assets",
+        "3DP Detachment"
       ],
       "rules": [
         {
@@ -426,13 +425,6 @@
       ],
       "stratagems": [
         {
-          "name": "Taken Alive",
-          "cp": 1,
-          "turn": "Either player's turn",
-          "phase": "Fight phase",
-          "kind": "Battle Tactic"
-        },
-        {
           "name": "Making a Point",
           "cp": 1,
           "turn": "Your turn",
@@ -440,11 +432,11 @@
           "kind": "Battle Tactic"
         },
         {
-          "name": "Tailored Toxins",
+          "name": "Taken Alive",
           "cp": 1,
           "turn": "Either player's turn",
-          "phase": "Shooting or Fight phase",
-          "kind": "Epic Deed"
+          "phase": "Fight phase",
+          "kind": "Battle Tactic"
         },
         {
           "name": "Enemies Without Number",
@@ -454,17 +446,24 @@
           "kind": "Epic Deed"
         },
         {
-          "name": "Double-cross",
+          "name": "Tailored Toxins",
           "cp": 1,
           "turn": "Either player's turn",
-          "phase": "Fight phase",
-          "kind": "Strategic Ploy"
+          "phase": "Shooting or Fight phase",
+          "kind": "Epic Deed"
         },
         {
           "name": "Deadly Deceivers",
           "cp": 1,
           "turn": "Opponent's turn",
           "phase": "Shooting phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "Double-cross",
+          "cp": 1,
+          "turn": "Either player's turn",
+          "phase": "Fight phase",
           "kind": "Strategic Ploy"
         }
       ]
@@ -678,16 +677,16 @@
       ],
       "stratagems": [
         {
-          "name": "Acrobatic Display",
-          "cp": 1,
-          "turn": "Opponent's turn",
-          "phase": "Shooting phase"
-        },
-        {
           "name": "Planned Strikes",
           "cp": 1,
           "turn": "Either player's turn",
           "phase": "Fight phase"
+        },
+        {
+          "name": "Archdisruptor Darts",
+          "cp": 1,
+          "turn": "Your turn",
+          "phase": "Charge phase"
         },
         {
           "name": "Sculpting the Stage",
@@ -777,14 +776,15 @@
               "Talos"
             ]
           ],
-          "rolls": [
+          "stats": [
             {
-              "roll": "wound",
-              "mod": -1,
-              "condition": "Attacks that target friendly CRONOS/TALOS units with a S greater than that unit's T have -1 to wound rolls."
+              "on": "unit",
+              "stat": "T",
+              "op": "add",
+              "value": 2,
+              "fromText": true
             }
-          ],
-          "condition": "Attacks that target friendly CRONOS/TALOS units with a S greater than that unit's T have -1 to wound rolls."
+          ]
         }
       ],
       "stratagems": [
@@ -795,10 +795,10 @@
           "phase": "Movement phase"
         },
         {
-          "name": "Salting the Wound",
+          "name": "Sacrificial Sloughskin",
           "cp": 1,
           "turn": "Either player's turn",
-          "phase": "Fight phase"
+          "phase": "Shooting or Fight phase"
         },
         {
           "name": "Dividends of Agony",

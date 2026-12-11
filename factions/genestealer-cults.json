@@ -82,7 +82,7 @@
       "stratagems": [
         {
           "name": "Primed and Readied",
-          "cp": 2,
+          "cp": 1,
           "turn": "Either player's turn",
           "phase": "Shooting or Fight phase",
           "kind": "Battle Tactic"
@@ -102,9 +102,9 @@
           "kind": "Strategic Ploy"
         },
         {
-          "name": "Lying in Wait",
+          "name": "Tunnel Crawlers",
           "cp": 1,
-          "turn": "Opponent's turn",
+          "turn": "Your turn",
           "phase": "Movement phase",
           "kind": "Strategic Ploy"
         },
@@ -116,9 +116,9 @@
           "kind": "Strategic Ploy"
         },
         {
-          "name": "Tunnel Crawlers",
+          "name": "Lying in Wait",
           "cp": 1,
-          "turn": "Your turn",
+          "turn": "Opponent's turn",
           "phase": "Movement phase",
           "kind": "Strategic Ploy"
         }
@@ -282,13 +282,13 @@
           "stats": [
             {
               "on": "melee",
-              "stat": "A",
-              "op": "add",
-              "value": 1,
+              "stat": "keywords",
+              "op": "append",
+              "value": "Sustained Hits 1",
               "fromText": true
             }
           ],
-          "condition": "In addition, each time such a unit is selected to fight, if it made a Charge move this turn, until the end of the phase, add 1 to the Attacks characteristic of melee weapons equipped by the models in that unit."
+          "condition": "Only sometimes: Hypermorphic Fury (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "stratagems": [
@@ -376,10 +376,10 @@
       ],
       "stratagems": [
         {
-          "name": "Deft Manoeuvring",
+          "name": "Devoted Crew",
           "cp": 1,
-          "turn": "Opponent's turn",
-          "phase": "Shooting phase",
+          "turn": "Either player's turn",
+          "phase": "Shooting or Fight phase",
           "kind": "Battle Tactic"
         },
         {
@@ -390,10 +390,10 @@
           "kind": "Battle Tactic"
         },
         {
-          "name": "Devoted Crew",
+          "name": "Deft Manoeuvring",
           "cp": 1,
-          "turn": "Either player's turn",
-          "phase": "Shooting or Fight phase",
+          "turn": "Opponent's turn",
+          "phase": "Shooting phase",
           "kind": "Battle Tactic"
         },
         {
@@ -404,17 +404,17 @@
           "kind": "Strategic Ploy"
         },
         {
-          "name": "Along Shadowed Trails",
-          "cp": 1,
-          "turn": "Either player's turn",
-          "phase": "Any phase",
-          "kind": "Strategic Ploy"
-        },
-        {
           "name": "Encircling the Prey",
           "cp": 1,
           "turn": "Opponent's turn",
           "phase": "Fight phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "Along Shadowed Trails",
+          "cp": 1,
+          "turn": "Either player's turn",
+          "phase": "Any phase",
           "kind": "Strategic Ploy"
         }
       ]
@@ -2014,7 +2014,7 @@
               "fromText": true
             }
           ],
-          "condition": "Until the end of the turn, each time this unit makes an attack that targets the selected unit, improve the Armour Penetration characteristic of that attack by 1."
+          "condition": "Only sometimes: Crossfire (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "officialChanges": [
@@ -5886,7 +5886,7 @@
           "text": "Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, this model has a 4+ invulnerable save."
         },
         {
-          "name": "Leader",
+          "name": "Support",
           "text": "This model can be attached to the following units:\n- **^^Acolyte Hybrids^^**\n- **^^Hybrid Metamorphs^^**\n- **^^Neophyte Hybrids^^**"
         }
       ],
@@ -5896,22 +5896,14 @@
           "name": "Deep Strike"
         },
         {
-          "id": "b4dd-3e1f-41cb-218f",
-          "name": "Leader"
+          "id": "3342-2180-9c5d-925f",
+          "name": "Support"
         }
       ],
       "maxInArmy": {
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      },
-      "leader": {
-        "unitIds": [
-          "04cc-6196-1755-ad58",
-          "a197-f6c3-5d4a-5326",
-          "8a84-a8fd-977e-9118",
-          "b5d2-8681-6bba-f05b"
-        ]
       },
       "leading": {
         "stats": [
@@ -5940,14 +5932,14 @@
           "condition": "If it does, until the end of the phase, this model has a 4+ invulnerable save."
         }
       ],
-      "officialChanges": [
-        {
-          "title": "Benefictus, Core Abilities",
-          "version": "v1.7",
-          "date": "2026-12-09",
-          "page": "/en/genestealer-cults/updates"
-        }
-      ]
+      "support": {
+        "unitIds": [
+          "04cc-6196-1755-ad58",
+          "a197-f6c3-5d4a-5326",
+          "8a84-a8fd-977e-9118",
+          "b5d2-8681-6bba-f05b"
+        ]
+      }
     },
     {
       "id": "725f-8a41-dc78-52f5",
@@ -6075,7 +6067,7 @@
           "text": "Once per battle, when this model’s unit is selected to fight, this model can use this ability. If it does, until the end of the phase, improve the Attacks and Damage characteristics of its injector goad by 3."
         },
         {
-          "name": "Leader",
+          "name": "Support",
           "text": "This model can be attached to the following units:\n- ABERRANTS\n\n- ACOLYTE HYBRIDS WITH AUTOPISTOLS\n- ACOLYTE HYBRIDS WITH HANDFLAMERS\n- HYBRID METAMORPHS\n- NEOPHYTE HYBRIDS\n\nYou can attach this model to an ACOLYTE HYBRIDS or NEOPHYTE HYBRID unit, even if a PRIMUS, MAGUS, or ACOLYTE ICONWARD model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
         },
         {
@@ -11053,7 +11045,7 @@
           "text": "Enemy units that are set up on the battlefield as Reinforcements cannot be set up within 12\" of this model."
         },
         {
-          "name": "Leader",
+          "name": "Support",
           "text": "This model can be attached to the following units:\n- ACOLYTE HYBRIDS\n- HYBRID METAMORPHS\n- NEOPHYTE HYBRIDS\nYou can attach this model to an ACOLYTE HYBRIDS or NEOPHYTE HYBRID unit, even if a PRIMUS, MAGUS, or ACOLYTE ICONWARD model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
         }
       ],
@@ -25145,7 +25137,7 @@
           "text": "While this model is leading a unit, other Character models attached to that unit have the Feel No Pain 4+ ability"
         },
         {
-          "name": "Leader",
+          "name": "Support",
           "text": "This model can be attached to the following units:\n- **^^Acolyte Hybrids^^**\n- **^^Hybrid Metamorphs^^**\n- **^^Neophyte Hybrids^^**\nYou can attach this model to an **^^Acolyte Hybrids^^** or **^^Neophyte Hybrids^^** unit, even if a **^^Primus^^**, **^^Magus^^**, or **^^Acolyte Iconward^^** model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
         }
       ],
@@ -26731,7 +26723,7 @@
           "text": "At the start of each player’s Command phase, if this model is on the battlefield, you can select one of your Cult Ambush markers that is on the battlefield and has not been moved this turn and move it up to 6\"."
         },
         {
-          "name": "Leader",
+          "name": "Support",
           "text": "This model can be attached to the following units:\n- ACOLYTE HYBRIDS\n- HYBRID METAMORPHS\n- NEOPHYTE HYBRIDS\nYou can attach this model to an ACOLYTE HYBRIDS or NEOPHYTE HYBRID unit, even if a PRIMUS, MAGUS, or ACOLYTE ICONWARD model has already been attached to it. If you do, and that Bodyguard unit is destroyed, the Leader units attached to it become separate units, with their original Starting Strengths."
         }
       ],

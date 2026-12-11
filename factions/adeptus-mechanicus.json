@@ -43,16 +43,16 @@
           "kind": "Battle Tactic"
         },
         {
-          "name": "Pre-calibrated Purge Solution",
-          "cp": 1,
-          "turn": "Your turn",
+          "name": "Bulwark Imperative",
+          "cp": 2,
+          "turn": "Opponent's turn",
           "phase": "Shooting phase",
           "kind": "Battle Tactic"
         },
         {
-          "name": "Bulwark Imperative",
-          "cp": 2,
-          "turn": "Opponent's turn",
+          "name": "Pre-calibrated Purge Solution",
+          "cp": 1,
+          "turn": "Your turn",
           "phase": "Shooting phase",
           "kind": "Battle Tactic"
         },
@@ -102,15 +102,16 @@
               "Mounted"
             ],
             [
+              "Skitarii",
               "Ironstrider Ballistarii"
             ]
           ],
           "abilities": [
             {
-              "name": "Stealth",
-              "text": "Friendly SKITARII INFANTRY, SKITARII MOUNTED and IRONSTRIDER BALLISTARII units have Stealth."
+              "name": "Stealth"
             }
-          ]
+          ],
+          "condition": "Only sometimes: Skitarii Hunter Cohort (changed by Games Workshop in v1.7; its wording is on the official rules site)."
         }
       ],
       "stratagems": [
@@ -122,9 +123,9 @@
           "kind": "Strategic Ploy"
         },
         {
-          "name": "Shroud Protocols",
+          "name": "Isolate and Destroy",
           "cp": 1,
-          "turn": "Opponent's turn",
+          "turn": "Your turn",
           "phase": "Shooting phase",
           "kind": "Strategic Ploy"
         },
@@ -143,9 +144,9 @@
           "kind": "Strategic Ploy"
         },
         {
-          "name": "Isolate and Destroy",
+          "name": "Shroud Protocols",
           "cp": 1,
-          "turn": "Your turn",
+          "turn": "Opponent's turn",
           "phase": "Shooting phase",
           "kind": "Strategic Ploy"
         },
@@ -722,12 +723,6 @@
       ],
       "stratagems": [
         {
-          "name": "Scriptural Prognosis",
-          "cp": 1,
-          "turn": "Either player's turn",
-          "phase": "Shooting or Fight phase"
-        },
-        {
           "name": "Overloaded Safeguards",
           "cp": 1,
           "turn": "Your turn",
@@ -738,6 +733,12 @@
           "cp": 1,
           "turn": "Your turn",
           "phase": "Shooting phase"
+        },
+        {
+          "name": "Scriptural Prognosis",
+          "cp": 1,
+          "turn": "Either player's turn",
+          "phase": "Shooting or Fight phase"
         }
       ]
     },
@@ -18994,7 +18995,7 @@
               "weaponIds": [
                 "f09-36ce-d80d-1464"
               ],
-              "points": 10
+              "points": 5
             }
           ]
         }

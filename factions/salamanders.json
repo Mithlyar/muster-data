@@ -19149,7 +19149,7 @@
               "weaponIds": [
                 "631b-bd1f-e76a-e166"
               ],
-              "points": 0
+              "points": 5
             }
           ]
         },
@@ -19175,7 +19175,7 @@
               "weaponIds": [
                 "631b-bd1f-e76a-e166"
               ],
-              "points": 0
+              "points": 5
             }
           ]
         }
@@ -25967,7 +25967,7 @@
               "weaponIds": [
                 "fbf-df4e-2337-4a47"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "b190-a25c-f543-fbee",
@@ -25975,7 +25975,7 @@
               "weaponIds": [
                 "85a1-c939-4855-aa58"
               ],
-              "points": 0
+              "points": 5
             }
           ]
         },
@@ -52215,7 +52215,7 @@
               "id": "4691-7ec1-cfff-819e",
               "name": "Storm Shield",
               "weaponIds": [],
-              "points": 5,
+              "points": 10,
               "effects": {
                 "stats": [
                   {
@@ -52250,7 +52250,7 @@
               "weaponIds": [
                 "902b-d9c3-cd69-e057"
               ],
-              "points": 5,
+              "points": 10,
               "effects": {
                 "stats": [
                   {
@@ -52637,7 +52637,7 @@
               "weaponIds": [
                 "5a2-c6a5-9b4b-605f"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "7227-b99b-6f6e-d8ee",
@@ -52698,7 +52698,7 @@
               "weaponIds": [
                 "5a2-c6a5-9b4b-605f"
               ],
-              "points": 0
+              "points": 5
             },
             {
               "id": "24dc-f621-033b-474a",
