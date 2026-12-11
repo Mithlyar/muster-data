@@ -1,5 +1,77 @@
 [
   {
+    "dataVersion": "e5a5ae6-d6dd535a",
+    "previousDataVersion": "e5a5ae6-84bda231",
+    "date": "2026-12-11T15:56:41.053Z",
+    "entries": [
+      {
+        "factionId": "adepta-sororitas",
+        "kind": "changed",
+        "text": "Enhancement Catechism of Divine Penitence: its bearer can also lead Repentia Squad"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Enhancement Abhuman Detail: its bearer can also lead Ogryn Squad, Bullgryn Squad"
+      },
+      {
+        "factionId": "astra-militarum",
+        "kind": "changed",
+        "text": "Enhancement Exemplar of Duty: its bearer can also lead Ogryn Squad, Bullgryn Squad"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "changed",
+        "text": "Enhancement Sorrowscent Vulture: its bearer can also lead Warp Talons"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "changed",
+        "text": "Enhancement Pact of Cursed Pinions: its bearer can also lead Warp Talons"
+      },
+      {
+        "factionId": "emperors-children",
+        "kind": "changed",
+        "text": "Enhancement Exalted Patron: its bearer can also lead Flawless Blades"
+      },
+      {
+        "factionId": "necrons",
+        "kind": "changed",
+        "text": "Enhancement Murdermind: its bearer can also join as a Support unit Lokhust Heavy Destroyers, Ophydian Destroyers, Skorpekh Destroyers, Lokhust Destroyers"
+      },
+      {
+        "factionId": "orks",
+        "kind": "changed",
+        "text": "Enhancement Kill Kommanda: its bearer can also lead Kommandos"
+      },
+      {
+        "factionId": "orks",
+        "kind": "changed",
+        "text": "Enhancement Kaptin's Hat: its bearer can also lead Flash Gitz"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "changed",
+        "text": "Enhancement Wolf-Touched: its bearer can also lead Wulfen, Wulfen with Storm Shields"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "changed",
+        "text": "Enhancement Bray Lord: its bearer can also lead Tzaangors"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "changed",
+        "text": "Enhancement Butcher Lord: its bearer can also lead Jakhals, Goremongers"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "changed",
+        "text": "Enhancement Disciple of Khorne: its bearer can also lead Bloodcrushers, Flesh Hounds"
+      }
+    ]
+  },
+  {
     "dataVersion": "e5a5ae6-84bda231",
     "previousDataVersion": "e5a5ae6-f09afa6d",
     "date": "2026-12-11T14:57:53.463Z",
@@ -23394,458 +23466,6 @@
         "factionId": "white-scars",
         "kind": "changed",
         "text": "Kill Team Cassius: datasheet changed"
-      }
-    ]
-  },
-  {
-    "dataVersion": "4d2f57e-82246184",
-    "previousDataVersion": "4d2f57e-d871a6e5",
-    "date": "2026-10-30T18:08:08.584Z",
-    "entries": [
-      {
-        "factionId": "adeptus-custodes",
-        "kind": "changed",
-        "text": "Allarus Custodians: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-custodes",
-        "kind": "changed",
-        "text": "Custodian Guard Sodality: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-custodes",
-        "kind": "changed",
-        "text": "Custodian Wardens: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-custodes",
-        "kind": "changed",
-        "text": "Sentinel Guard Sodality: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Augmented Bone 'Ead [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Front-line Commander [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Sentinel Commander [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "chaos-daemons",
-        "kind": "changed",
-        "text": "Bloodcrushers: datasheet changed"
-      },
-      {
-        "factionId": "chaos-daemons",
-        "kind": "changed",
-        "text": "Bloodletters: datasheet changed"
-      },
-      {
-        "factionId": "chaos-daemons",
-        "kind": "changed",
-        "text": "Daemonettes: datasheet changed"
-      },
-      {
-        "factionId": "chaos-daemons",
-        "kind": "changed",
-        "text": "Pink Horrors: datasheet changed"
-      },
-      {
-        "factionId": "chaos-daemons",
-        "kind": "changed",
-        "text": "Plague Drones: datasheet changed"
-      },
-      {
-        "factionId": "chaos-daemons",
-        "kind": "changed",
-        "text": "Plaguebearers: datasheet changed"
-      },
-      {
-        "factionId": "chaos-daemons",
-        "kind": "changed",
-        "text": "Pox Riders: datasheet changed"
-      },
-      {
-        "factionId": "chaos-daemons",
-        "kind": "changed",
-        "text": "Seekers: datasheet changed"
-      },
-      {
-        "factionId": "chaos-knights",
-        "kind": "changed",
-        "text": "Bloodcrushers: datasheet changed"
-      },
-      {
-        "factionId": "chaos-knights",
-        "kind": "changed",
-        "text": "Bloodletters: datasheet changed"
-      },
-      {
-        "factionId": "chaos-knights",
-        "kind": "changed",
-        "text": "Daemonettes: datasheet changed"
-      },
-      {
-        "factionId": "chaos-knights",
-        "kind": "changed",
-        "text": "Pink Horrors: datasheet changed"
-      },
-      {
-        "factionId": "chaos-knights",
-        "kind": "changed",
-        "text": "Plague Drones: datasheet changed"
-      },
-      {
-        "factionId": "chaos-knights",
-        "kind": "changed",
-        "text": "Plaguebearers: datasheet changed"
-      },
-      {
-        "factionId": "chaos-knights",
-        "kind": "changed",
-        "text": "Pox Riders: datasheet changed"
-      },
-      {
-        "factionId": "chaos-knights",
-        "kind": "changed",
-        "text": "Seekers: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Bloodcrushers: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Bloodletters: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Daemonettes: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Pink Horrors: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Plague Drones: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Plaguebearers: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Pox Riders: datasheet changed"
-      },
-      {
-        "factionId": "chaos-space-marines",
-        "kind": "changed",
-        "text": "Seekers: datasheet changed"
-      },
-      {
-        "factionId": "craftworlds",
-        "kind": "changed",
-        "text": "Wraithblades: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "death-guard",
-        "kind": "changed",
-        "text": "Plague Lord [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "death-guard",
-        "kind": "changed",
-        "text": "Plague Sorcerer [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "death-guard",
-        "kind": "changed",
-        "text": "Tri-lobe Vectors [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "genestealer-cults",
-        "kind": "changed",
-        "text": "Cult Guerrilla [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "genestealer-cults",
-        "kind": "changed",
-        "text": "Cult Insurrectionist [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "genestealer-cults",
-        "kind": "changed",
-        "text": "Voice of the Patriarch [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "grey-knights",
-        "kind": "changed",
-        "text": "Champion of Titan [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "grey-knights",
-        "kind": "changed",
-        "text": "Dreadknight Champion [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "grey-knights",
-        "kind": "changed",
-        "text": "Venerable Daemon Slayer [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "leagues-of-votann",
-        "kind": "changed",
-        "text": "Einhyr Hearthguard: datasheet changed"
-      },
-      {
-        "factionId": "orks",
-        "kind": "changed",
-        "text": "Hordeboss [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "orks",
-        "kind": "changed",
-        "text": "Upstart Gretchin [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "orks",
-        "kind": "changed",
-        "text": "Warphead [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "orks",
-        "kind": "changed",
-        "text": "Wazbom Blastajet: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Venerable Dreadnought: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Wulfen Dreadnought: datasheet changed"
-      },
-      {
-        "factionId": "tau-empire",
-        "kind": "changed",
-        "text": "Battlesuit Veteran [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "tau-empire",
-        "kind": "changed",
-        "text": "Kinband Champion [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "tau-empire",
-        "kind": "changed",
-        "text": "Shas'nel [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "tyranids",
-        "kind": "changed",
-        "text": "Macro Organism [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "tyranids",
-        "kind": "changed",
-        "text": "Node Organism [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "tyranids",
-        "kind": "changed",
-        "text": "Prime Organism [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Champion of the Chapter [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Librarius Adept [Crucible]: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Venerable Battle-Brother [Crucible]: datasheet changed"
       }
     ]
   }

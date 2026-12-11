@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "e5a5ae6-84bda231",
-  "date": "2026-12-11T14:57:53.463Z",
+  "dataVersion": "e5a5ae6-d6dd535a",
+  "date": "2026-12-11T15:56:41.053Z",
   "source": {
     "repo": "BSData/wh40k-11e",
     "commit": "e5a5ae69b9104f703d4e52833e514e8461d65676"
@@ -11,9 +11,9 @@
       "id": "adepta-sororitas",
       "name": "Adepta Sororitas",
       "file": "factions/adepta-sororitas.json",
-      "sha256": "3ae23b735bfe2661a6b0e191bd0165874310825f869a39d4ec2979a993550772",
+      "sha256": "4d556c1a5a401dc1cd958e462853baf54f20743bdc4a86f890bf9cf1f1b6b34a",
       "units": 112,
-      "sourceSha256": "2a6e65000d9a20a7689ec58627aebd5d83b8a0fb7b14013547e93ac5b957d724"
+      "sourceSha256": "e65a26f969334a97600b257e35f1ac1a72e8b47cb035f36b76393db0c67323d1"
     },
     {
       "id": "adeptus-custodes",
@@ -51,9 +51,9 @@
       "id": "astra-militarum",
       "name": "Astra Militarum",
       "file": "factions/astra-militarum.json",
-      "sha256": "6589f29efc2b685640da87e1e4d39c8099b4ac7941d7241e324a744ed76df7df",
+      "sha256": "dbc2a4feabb7a73bf4b527f612e9441d94681c3cd4ecd71a550ea854ef28144c",
       "units": 209,
-      "sourceSha256": "537388bf637bd991527906c7e8f5f2330c2ee3271e8d36e396e2caef8ea2cc31"
+      "sourceSha256": "6af76e059ce313a93a022d5acd455ce60dcd4d9c2df1c0466761acc9479f0071"
     },
     {
       "id": "black-templars",
@@ -91,9 +91,9 @@
       "id": "chaos-space-marines",
       "name": "Chaos Space Marines",
       "file": "factions/chaos-space-marines.json",
-      "sha256": "fb594763e33e81ab07e7a92b9a1d00158cd346d1c0ef53d7ff64f8bfc68e5dad",
+      "sha256": "bb469e41257abee8c92f55d4325f55ba0d562b4a48f9468d03e1125f887ef576",
       "units": 194,
-      "sourceSha256": "2973dd8800e01e148cd74510492bcc849bab4b28da082153d8f4b819ea13b78a"
+      "sourceSha256": "22e5f162437f9c797b31b429c3869c2c81e8b2f287e9d63d3a70bf1f011214ab"
     },
     {
       "id": "dark-angels",
@@ -131,9 +131,9 @@
       "id": "emperors-children",
       "name": "Emperor's Children",
       "file": "factions/emperors-children.json",
-      "sha256": "8c293e0fefc0c1ec6b6a94a3190092aa4847a6ecf2872eafb2dfda23ffa68654",
+      "sha256": "32d21dcfbc6aa1d799f524214cd10fde03e0ca17cfceb1ace1bb6111f7170711",
       "units": 69,
-      "sourceSha256": "4a6a16595fe3d60e12fb6d0703ec46683a5b680b7a0afca9a85b918eba34c5e4"
+      "sourceSha256": "14a2d3d45cf399f0862f5c817d625f385086ab01bbb46ad5206e895b8bf44cfe"
     },
     {
       "id": "genestealer-cults",
@@ -187,17 +187,17 @@
       "id": "necrons",
       "name": "Necrons",
       "file": "factions/necrons.json",
-      "sha256": "6291dbeb67e62e4cea7fdb07f64189b8a2a5e20d22e02fdc30a1b2115345aafe",
+      "sha256": "ff332a3f1cbc37f4233c8aa5c8c41c0c6b8c5c08314fb828a67d2c636606325c",
       "units": 90,
-      "sourceSha256": "f64b24ba40a0a88aa6be9bba83844ff300b81bf5f8791608972ec08262ea6255"
+      "sourceSha256": "2156e246bc874229d125d4eac9d9ba04cd161f784e5278c0b0e2651f3c80bbf1"
     },
     {
       "id": "orks",
       "name": "Orks",
       "file": "factions/orks.json",
-      "sha256": "3fed5fb7bffcdd69e4079b4d30904732778038b2e696a7d92455f6ade614f4c0",
+      "sha256": "9013b1f1372afcf41441004f15d621dd1d0b94d32f3c9ec4da384e4ec4711a9d",
       "units": 96,
-      "sourceSha256": "241f0b113f0c5e3fe7a4c1d0a09d00b6baa98e426d074b6d57ea946bed116055"
+      "sourceSha256": "03af6b1fd5e95d4d1e7398459ac4025035829b7502e10dfb724c30114093b138"
     },
     {
       "id": "raven-guard",
@@ -227,9 +227,9 @@
       "id": "space-wolves",
       "name": "Space Wolves",
       "file": "factions/space-wolves.json",
-      "sha256": "1549ed405a0a80096f9faa217db422fbf95c2e052f8f3f0261dbf13dd1b0cf7a",
+      "sha256": "e3514464aada49ebb4318cbd40110369b844bab9825a7fc22b085db01f2ec65c",
       "units": 220,
-      "sourceSha256": "7582eca822124eacaf2a72fc1f7ddde761be5a982af2dc6ba2d70cd2a5ad4505"
+      "sourceSha256": "9d58b0e2c989cb58e22ea89b60fab32413a41a6dbb4ed7fbfe22dd0e3f782d35"
     },
     {
       "id": "tau-empire",
@@ -243,9 +243,9 @@
       "id": "thousand-sons",
       "name": "Thousand Sons",
       "file": "factions/thousand-sons.json",
-      "sha256": "ed401e173f630706b8853a3f9c095a68573e18d955d521a1f81dd098878eb1d5",
+      "sha256": "22a0594898e42e881837b2a960780ce65a73fa1f1100a69de288db826828e058",
       "units": 95,
-      "sourceSha256": "9f4be30a896620b65593d1ca50e1626773e6111cd8fa9832ca230c52e87a9991"
+      "sourceSha256": "2766695f6890bfa86178c016b54ba898e62c122d5ef562c87b4e929cde15a314"
     },
     {
       "id": "tyranids",
@@ -275,9 +275,9 @@
       "id": "world-eaters",
       "name": "World Eaters",
       "file": "factions/world-eaters.json",
-      "sha256": "775379fb9cfb0a4a2b5b061f2ccacde035ff06d26f6a981316b1cb739df7884b",
+      "sha256": "ba1762ac004f420459a8bc67cd4383c47e91fa49af7a91de5da4138b96460818",
       "units": 94,
-      "sourceSha256": "9a00c2c8e354709f1dbeba1d664b25ae83821181b978d4d6bb4bf264c96e34d7"
+      "sourceSha256": "48e7e48de7e41200a36739ef348b0394bdf465bd59a22d452ddce03631c5331e"
     }
   ],
   "missions": {

@@ -1541,7 +1541,16 @@
       },
       "keywords": [
         "Cryptek"
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "d9ea-2965-24-d3a3",
+          "c6db-9736-4d53-3ef6",
+          "66e-26f2-7c38-e4d8",
+          "6f72-b8f7-fd8d-5c2c"
+        ],
+        "support": true
+      }
     },
     {
       "id": "019d-d56d-fb52-6b33",

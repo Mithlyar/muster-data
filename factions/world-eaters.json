@@ -800,7 +800,13 @@
       },
       "keywords": [
         "Infantry"
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "6f81-4538-a414-251e",
+          "b399-9b66-e550-8050"
+        ]
+      }
     },
     {
       "id": "5990-5b77-0916-c439",
@@ -843,7 +849,13 @@
       },
       "keywords": [
         "Lord on Juggernaut"
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "e65f-c7c7-1d18-1a60",
+          "b657-1743-6e3a-0838"
+        ]
+      }
     },
     {
       "id": "eddd-9b27-00c2-b0ce",

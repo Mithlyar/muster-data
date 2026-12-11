@@ -2180,6 +2180,11 @@
             "text": "Models in this unit have the Scouts 6\" ability."
           }
         ]
+      },
+      "joins": {
+        "unitIds": [
+          "9f33-ff4a-d948-4636"
+        ]
       }
     },
     {
@@ -2433,7 +2438,12 @@
       },
       "keywords": [
         "Jump Pack"
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "9f33-ff4a-d948-4636"
+        ]
+      }
     },
     {
       "id": "e975-7830-a625-1c6a",

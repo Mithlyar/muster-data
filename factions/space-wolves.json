@@ -1493,7 +1493,13 @@
         [
           "Adeptus Astartes"
         ]
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "d937-bd7d-618d-4e2d",
+          "4c72-3f0c-7f94-af96"
+        ]
+      }
     },
     {
       "id": "aa1c-bdc4-bd9c-62e4",

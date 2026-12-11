@@ -1174,7 +1174,12 @@
       },
       "keywords": [
         "Lord Exultant"
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "183e-f3bb-3ce6-7b55"
+        ]
+      }
     },
     {
       "id": "81b8-40c9-607b-379a",

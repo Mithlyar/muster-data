@@ -1040,7 +1040,12 @@
         [
           "Ministorum Priest"
         ]
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "7d63-7b55-a632-6a10"
+        ]
+      }
     },
     {
       "id": "e77d-7180-7b77-4c42",

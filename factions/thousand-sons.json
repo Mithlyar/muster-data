@@ -1083,7 +1083,12 @@
         [
           "Infernal Master"
         ]
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "f5b9-50c8-5c60-d8ea"
+        ]
+      }
     },
     {
       "id": "c84c-683a-79be-1620",

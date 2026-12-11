@@ -1060,7 +1060,12 @@
           "Warboss",
           "Infantry"
         ]
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "303-267f-e45c-6aa9"
+        ]
+      }
     },
     {
       "id": "10f9-eb42-632e-3a6f",
@@ -1151,7 +1156,12 @@
           "Warboss",
           "Infantry"
         ]
-      ]
+      ],
+      "joins": {
+        "unitIds": [
+          "1de9-b138-28a1-9c4b"
+        ]
+      }
     },
     {
       "id": "e6ce-9af9-9883-c269",
