@@ -1411,7 +1411,7 @@
     {
       "id": "b681-8092-2465-7ba0",
       "name": "Furious Assault (Upgrade)",
-      "points": 10,
+      "points": 15,
       "detachmentId": "549e-86b2-b786-c802",
       "text": "Adeptus Astartes Infantry unit only. This unit's melee attacks have [Sustained Hits 1: non-Monster/Vehicle]",
       "effects": {

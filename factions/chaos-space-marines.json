@@ -241,10 +241,10 @@
     {
       "id": "b906-aa42-9cd9-c6f2",
       "name": "Renegade Raiders",
-      "dp": 3,
+      "dp": 2,
       "tags": [
         "Reconnaissance",
-        "3DP Detachment"
+        "2DP Detachment"
       ],
       "rules": [
         {
@@ -670,10 +670,10 @@
     {
       "id": "1c30-e099-1aca-8708",
       "name": "Creations of Bile",
-      "dp": 3,
+      "dp": 2,
       "tags": [
         "Purge the Foe",
-        "3DP Detachment"
+        "2DP Detachment"
       ],
       "rules": [
         {
@@ -1076,10 +1076,10 @@
     {
       "id": "44d2-04f0-309d-575e",
       "name": "Huron's Marauders",
-      "dp": 3,
+      "dp": 2,
       "tags": [
         "Purge the Foe",
-        "3DP Detachment"
+        "2DP Detachment"
       ],
       "rules": [
         {

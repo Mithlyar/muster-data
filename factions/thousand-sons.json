@@ -17,10 +17,10 @@
     {
       "id": "7b92-cca6-0617-1b6d",
       "name": "Hexwarp Thrallband",
-      "dp": 3,
+      "dp": 2,
       "tags": [
         "Take and Hold",
-        "3DP Detachment"
+        "2DP Detachment"
       ],
       "rules": [
         {
@@ -450,10 +450,10 @@
     {
       "id": "7510-5cb8-60fe-61a0",
       "name": "Rubricae Phalanx",
-      "dp": 3,
+      "dp": 2,
       "tags": [
         "Take and Hold",
-        "3DP Detachment"
+        "2DP Detachment"
       ],
       "rules": [
         {
@@ -984,7 +984,7 @@
     {
       "id": "5ccc-1a90-1727-663f",
       "name": "Diabolic Servant",
-      "points": 20,
+      "points": 15,
       "detachmentId": "6acc-9928-2b67-73c3",
       "text": "While the bearer is within 6\" of one or more friendly ^^**Scintillating Legion^^** units, each time the bearer Channels the Warp, add 1 to the Psychic test result.",
       "effects": {

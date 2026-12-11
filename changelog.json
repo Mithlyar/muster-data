@@ -1,5 +1,134 @@
 [
   {
+    "dataVersion": "e5a5ae6-f09afa6d",
+    "previousDataVersion": "e5a5ae6-ee45df9a",
+    "date": "2026-12-11T14:28:19.875Z",
+    "entries": [
+      {
+        "factionId": "adeptus-custodes",
+        "kind": "points",
+        "text": "Enhancement Augury Uplink: 30 → 40"
+      },
+      {
+        "factionId": "black-templars",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "blood-angels",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Detachment Renegade Raiders: 3 → 2 DP"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Detachment Creations of Bile: 3 → 2 DP"
+      },
+      {
+        "factionId": "chaos-space-marines",
+        "kind": "points",
+        "text": "Detachment Huron's Marauders: 3 → 2 DP"
+      },
+      {
+        "factionId": "dark-angels",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Myphitic Blight-hauler: 1 model 95 → 105",
+        "unitId": "35b2-7490-1a7b-cd99"
+      },
+      {
+        "factionId": "death-guard",
+        "kind": "points",
+        "text": "Myphitic Blight-hauler: no extra for more copies → +10 from copy 3",
+        "unitId": "35b2-7490-1a7b-cd99"
+      },
+      {
+        "factionId": "deathwatch",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "drukhari",
+        "kind": "points",
+        "text": "Detachment Reaper's Wager: 3 → 2 DP"
+      },
+      {
+        "factionId": "imperial-fists",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "imperial-knights",
+        "kind": "points",
+        "text": "Detachment Questoris Companions: 3 → 2 DP"
+      },
+      {
+        "factionId": "iron-hands",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "raven-guard",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "salamanders",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "space-marines",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "space-wolves",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Detachment Hexwarp Thrallband: 3 → 2 DP"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Detachment Rubricae Phalanx: 3 → 2 DP"
+      },
+      {
+        "factionId": "thousand-sons",
+        "kind": "points",
+        "text": "Enhancement Diabolic Servant: 20 → 15"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "points",
+        "text": "Detachment Unending Swarm: 2 → 1 DP"
+      },
+      {
+        "factionId": "ultramarines",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      },
+      {
+        "factionId": "white-scars",
+        "kind": "points",
+        "text": "Enhancement Furious Assault (Upgrade): 10 → 15"
+      }
+    ]
+  },
+  {
     "dataVersion": "e5a5ae6-ee45df9a",
     "previousDataVersion": "e5a5ae6-f83c8f10",
     "date": "2026-12-11T10:04:57.272Z",
@@ -24044,173 +24173,6 @@
         "factionId": "white-scars",
         "kind": "changed",
         "text": "Terminator Assault Squad: datasheet changed"
-      }
-    ]
-  },
-  {
-    "dataVersion": "4d2f57e-8a7ad72d",
-    "previousDataVersion": "4d2f57e-72dcd455",
-    "date": "2026-10-30T18:05:16.533Z",
-    "entries": [
-      {
-        "factionId": "adeptus-mechanicus",
-        "kind": "changed",
-        "text": "Skitarii Rangers: datasheet changed"
-      },
-      {
-        "factionId": "adeptus-mechanicus",
-        "kind": "changed",
-        "text": "Skitarii Vanguard: datasheet changed"
-      },
-      {
-        "factionId": "astra-militarum",
-        "kind": "changed",
-        "text": "Ratlings: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "black-templars",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "blood-angels",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "dark-angels",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "deathwatch",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "grey-knights",
-        "kind": "changed",
-        "text": "Brotherhood Terminator Squad: datasheet changed"
-      },
-      {
-        "factionId": "grey-knights",
-        "kind": "changed",
-        "text": "Paladin Squad: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "imperial-fists",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "imperial-knights",
-        "kind": "changed",
-        "text": "Skitarii Rangers: datasheet changed"
-      },
-      {
-        "factionId": "imperial-knights",
-        "kind": "changed",
-        "text": "Skitarii Vanguard: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "iron-hands",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "raven-guard",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "salamanders",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "space-marines",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "space-wolves",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "tau-empire",
-        "kind": "changed",
-        "text": "Vespid Stingwings: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "ultramarines",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Assault Intercessors with Jump Packs: datasheet changed"
-      },
-      {
-        "factionId": "white-scars",
-        "kind": "changed",
-        "text": "Fortis Kill Team: datasheet changed"
       }
     ]
   }
