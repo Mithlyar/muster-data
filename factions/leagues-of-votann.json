@@ -153,6 +153,13 @@
       ],
       "stratagems": [
         {
+          "name": "Ranger Tactics",
+          "cp": 1,
+          "turn": "Your turn",
+          "phase": "Shooting phase",
+          "kind": "Battle Tactic"
+        },
+        {
           "name": "Frontier Momentum",
           "cp": 1,
           "turn": "Your turn",
@@ -167,24 +174,17 @@
           "kind": "Battle Tactic"
         },
         {
-          "name": "Ranger Tactics",
+          "name": "Claimstaker Reflex",
           "cp": 1,
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "kind": "Battle Tactic"
+          "turn": "Opponent's turn",
+          "phase": "Movement phase",
+          "kind": "Strategic Ploy"
         },
         {
           "name": "Dispersed Formation",
           "cp": 1,
           "turn": "Opponent's turn",
           "phase": "Shooting phase",
-          "kind": "Strategic Ploy"
-        },
-        {
-          "name": "Claimstaker Reflex",
-          "cp": 1,
-          "turn": "Opponent's turn",
-          "phase": "Movement phase",
           "kind": "Strategic Ploy"
         },
         {
@@ -295,7 +295,7 @@
         },
         {
           "name": "Unwavering Accuracy",
-          "cp": 2,
+          "cp": 1,
           "turn": "Your turn",
           "phase": "Shooting phase",
           "kind": "Battle Tactic"
@@ -308,17 +308,17 @@
           "kind": "Strategic Ploy"
         },
         {
-          "name": "First Concern",
-          "cp": 1,
-          "turn": "Your turn",
-          "phase": "Shooting phase",
-          "kind": "Strategic Ploy"
-        },
-        {
           "name": "Preventative Purge",
           "cp": 1,
           "turn": "Opponent's turn",
           "phase": "Movement phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "First Concern",
+          "cp": 1,
+          "turn": "Your turn",
+          "phase": "Shooting phase",
           "kind": "Strategic Ploy"
         },
         {

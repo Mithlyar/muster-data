@@ -300,10 +300,10 @@
           "kind": "Battle Tactic"
         },
         {
-          "name": "Massive Impact",
-          "cp": 1,
-          "turn": "Your turn",
-          "phase": "Charge phase",
+          "name": "Subdermal Cysts",
+          "cp": 2,
+          "turn": "Opponent's turn",
+          "phase": "Shooting or Fight phase",
           "kind": "Epic Deed"
         },
         {
@@ -317,7 +317,7 @@
           "name": "Untrammelled Ferocity",
           "cp": 1,
           "turn": "Your turn",
-          "phase": "Movement phase",
+          "phase": "Movement or Charge phase",
           "kind": "Strategic Ploy"
         }
       ]

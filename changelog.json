@@ -1,5 +1,47 @@
 [
   {
+    "dataVersion": "e5a5ae6-bc28e94d",
+    "previousDataVersion": "e5a5ae6-a5d524ea",
+    "date": "2026-12-11T21:47:54.128Z",
+    "entries": [
+      {
+        "factionId": "emperors-children",
+        "kind": "changed",
+        "text": "Detachment Slaanesh's Chosen: stratagems changed"
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "changed",
+        "text": "Detachment Persecution Prospect: stratagems changed"
+      },
+      {
+        "factionId": "leagues-of-votann",
+        "kind": "changed",
+        "text": "Detachment Hearthfyre Arsenal: stratagems changed"
+      },
+      {
+        "factionId": "tyranids",
+        "kind": "changed",
+        "text": "Detachment Crusher Stampede: stratagems changed"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "changed",
+        "text": "Detachment Cult of Blood: stratagems changed"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "changed",
+        "text": "Detachment Khorne Daemonkin: stratagems changed"
+      },
+      {
+        "factionId": "world-eaters",
+        "kind": "changed",
+        "text": "Detachment Goretrack Onslaught: stratagems changed"
+      }
+    ]
+  },
+  {
     "dataVersion": "e5a5ae6-a5d524ea",
     "previousDataVersion": "e5a5ae6-d6dd535a",
     "date": "2026-12-11T16:28:34.452Z",
@@ -23793,12 +23835,6 @@
     "dataVersion": "4d2f57e-ae8310f2",
     "previousDataVersion": "4d2f57e-657fa1b9",
     "date": "2026-10-31T14:16:54.880Z",
-    "entries": []
-  },
-  {
-    "dataVersion": "4d2f57e-657fa1b9",
-    "previousDataVersion": "4d2f57e-01f6f2a0",
-    "date": "2026-10-31T13:51:51.554Z",
     "entries": []
   }
 ]

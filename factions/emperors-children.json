@@ -29,13 +29,6 @@
       ],
       "stratagems": [
         {
-          "name": "Refusal to Be Outdone",
-          "cp": 1,
-          "turn": "Your turn",
-          "phase": "Charge phase",
-          "kind": "Battle Tactic"
-        },
-        {
           "name": "Heightened Jealousy",
           "cp": 1,
           "turn": "Either player's turn",
@@ -50,6 +43,13 @@
           "kind": "Battle Tactic"
         },
         {
+          "name": "Refusal to Be Outdone",
+          "cp": 1,
+          "turn": "Your turn",
+          "phase": "Charge phase",
+          "kind": "Battle Tactic"
+        },
+        {
           "name": "Diabolic Majesty",
           "cp": 1,
           "turn": "Either player's turn",
@@ -57,17 +57,17 @@
           "kind": "Epic Deed"
         },
         {
-          "name": "Vengeful Surge",
-          "cp": 1,
-          "turn": "Opponent's turn",
-          "phase": "Shooting phase",
-          "kind": "Strategic Ploy"
-        },
-        {
           "name": "Beautiful Death",
           "cp": 1,
           "turn": "Either player's turn",
           "phase": "Fight phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "Vengeful Surge",
+          "cp": 1,
+          "turn": "Opponent's turn",
+          "phase": "Shooting phase",
           "kind": "Strategic Ploy"
         }
       ]

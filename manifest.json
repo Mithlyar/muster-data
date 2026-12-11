@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "e5a5ae6-a5d524ea",
-  "date": "2026-12-11T16:28:34.452Z",
+  "dataVersion": "e5a5ae6-bc28e94d",
+  "date": "2026-12-11T21:47:54.128Z",
   "source": {
     "repo": "BSData/wh40k-11e",
     "commit": "e5a5ae69b9104f703d4e52833e514e8461d65676"
@@ -131,9 +131,9 @@
       "id": "emperors-children",
       "name": "Emperor's Children",
       "file": "factions/emperors-children.json",
-      "sha256": "32d21dcfbc6aa1d799f524214cd10fde03e0ca17cfceb1ace1bb6111f7170711",
+      "sha256": "08a37eca91a211f8cbf30c221ba5575679e5751f941b97cb157af0fa8ebc5f2d",
       "units": 69,
-      "sourceSha256": "14a2d3d45cf399f0862f5c817d625f385086ab01bbb46ad5206e895b8bf44cfe"
+      "sourceSha256": "70c332e73fcdcfcc173390c534369f7d6ad699521f117daa0d0e10f2044e6357"
     },
     {
       "id": "genestealer-cults",
@@ -179,9 +179,9 @@
       "id": "leagues-of-votann",
       "name": "Leagues of Votann",
       "file": "factions/leagues-of-votann.json",
-      "sha256": "072098f59463c605c9d44fca45f2ac8ce8536c31241a7c16dfdeea7f68ea1fb0",
+      "sha256": "bada630152598c15ab1fa0b2845982645a0612e7a39dcde066274c86d2b80c80",
       "units": 48,
-      "sourceSha256": "6304bd5649c365f5412e89b7ed869997573b849473e1ffb580bf14d414cae10b"
+      "sourceSha256": "cca04bde473ee44d666423a73cb4061e37816e871cc92d6e8781c59bc69c5477"
     },
     {
       "id": "necrons",
@@ -251,9 +251,9 @@
       "id": "tyranids",
       "name": "Tyranids",
       "file": "factions/tyranids.json",
-      "sha256": "a748388ea255e2e1804aa6de9d0789371098174101a1100670537ed14cdab1d8",
+      "sha256": "e363d9da0b51e3b82b19c8aab59292e624df825e96f884ec6b8d261e9eea8565",
       "units": 87,
-      "sourceSha256": "5e487ba99b3981cc6740639b944534a1e1bb066e06837be8ddffc4366c80a38d"
+      "sourceSha256": "5d5ba78804168f1d3d321151099689f2e5b02e714cbf01ebc394d18451068028"
     },
     {
       "id": "ultramarines",
@@ -275,9 +275,9 @@
       "id": "world-eaters",
       "name": "World Eaters",
       "file": "factions/world-eaters.json",
-      "sha256": "ba1762ac004f420459a8bc67cd4383c47e91fa49af7a91de5da4138b96460818",
+      "sha256": "b102c727883d9b45979988062fec5e13159535648687952207b077e8e445abf5",
       "units": 94,
-      "sourceSha256": "48e7e48de7e41200a36739ef348b0394bdf465bd59a22d452ddce03631c5331e"
+      "sourceSha256": "3ac7fd0024bf816e2ec32aada13f78dc2e60220eca5482de5489d0a7d144f269"
     }
   ],
   "missions": {

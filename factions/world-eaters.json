@@ -301,17 +301,17 @@
           "kind": "Epic Deed"
         },
         {
-          "name": "Drawn to the Slaughter",
-          "cp": 2,
-          "turn": "Either player's turn",
-          "phase": "Any phase",
-          "kind": "Strategic Ploy"
-        },
-        {
           "name": "In the Shadow of Brass Idols",
           "cp": 1,
           "turn": "Either player's turn",
           "phase": "Shooting or Fight phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "Drawn to the Slaughter",
+          "cp": 2,
+          "turn": "Either player's turn",
+          "phase": "Any phase",
           "kind": "Strategic Ploy"
         },
         {
@@ -394,17 +394,17 @@
       ],
       "stratagems": [
         {
-          "name": "Blessing of Burning Blood",
-          "cp": 1,
-          "turn": "Either player's turn",
-          "phase": "Shooting or Fight phase",
-          "kind": "Battle Tactic"
-        },
-        {
           "name": "Daemonic Fury",
           "cp": 1,
           "turn": "Either player's turn",
           "phase": "Fight phase",
+          "kind": "Battle Tactic"
+        },
+        {
+          "name": "Blessing of Burning Blood",
+          "cp": 1,
+          "turn": "Either player's turn",
+          "phase": "Shooting or Fight phase",
           "kind": "Battle Tactic"
         },
         {
@@ -413,13 +413,6 @@
           "turn": "Either player's turn",
           "phase": "Fight phase",
           "kind": "Epic Deed"
-        },
-        {
-          "name": "Murder-call",
-          "cp": 1,
-          "turn": "Opponent's turn",
-          "phase": "Fight phase",
-          "kind": "Strategic Ploy"
         },
         {
           "name": "Daemontide",
@@ -433,6 +426,13 @@
           "cp": 1,
           "turn": "Either player's turn",
           "phase": "Any phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "Murder-call",
+          "cp": 1,
+          "turn": "Opponent's turn",
+          "phase": "Fight phase",
           "kind": "Strategic Ploy"
         }
       ]
@@ -537,13 +537,6 @@
       ],
       "stratagems": [
         {
-          "name": "Smash Through",
-          "cp": 1,
-          "turn": "Your turn",
-          "phase": "Movement phase",
-          "kind": "Strategic Ploy"
-        },
-        {
           "name": "Full-throttle Assault",
           "cp": 1,
           "turn": "Your turn",
@@ -555,6 +548,13 @@
           "cp": 1,
           "turn": "Opponent's turn",
           "phase": "Shooting phase",
+          "kind": "Strategic Ploy"
+        },
+        {
+          "name": "Smash Through",
+          "cp": 1,
+          "turn": "Your turn",
+          "phase": "Movement phase",
           "kind": "Strategic Ploy"
         },
         {
