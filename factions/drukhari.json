@@ -6417,6 +6417,19 @@
             }
           ],
           "condition": "when chosen: Each time a model in this unit makes an attack that targets that enemy unit, that attack has the [LETHAL HITS] and [PRECISION] abilities."
+        },
+        {
+          "rule": "Faolchú",
+          "stats": [
+            {
+              "on": "ranged",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Ignores Cover",
+              "fromText": true
+            }
+          ],
+          "contains": "Voidscarred with Faolchú"
         }
       ]
     },

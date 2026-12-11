@@ -5077,6 +5077,16 @@
           ],
           "onlyModel": true,
           "condition": "In addition, each time this model makes an attack that targets a unit within range of an objective marker, improve the Armour Penetration characteristic of that attack by 1."
+        },
+        {
+          "rule": "Gloom Prism (Aura)",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 4+ (against Psychic Attacks)",
+              "text": "Models in this unit have the Feel No Pain 4+ ability against Psychic Attacks."
+            }
+          ]
         }
       ]
     },
@@ -5244,6 +5254,18 @@
           "name": "Cosmic Distortion",
           "detachmentIds": [
             "1707-57c5-676e-90d9"
+          ]
+        }
+      ],
+      "selfEffects": [
+        {
+          "rule": "Gloom Prism (Aura)",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 4+ (against Psychic Attacks)",
+              "text": "Models in this unit have the Feel No Pain 4+ ability against Psychic Attacks."
+            }
           ]
         }
       ]
@@ -13338,6 +13360,16 @@
           ],
           "onlyModel": true,
           "condition": "While this model is within 3\" of one or more other friendly Destroyer Cult units, this model has the Lone Operative ability."
+        },
+        {
+          "rule": "Nullstone Field Generator (Aura)",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 5+ (against mortal wounds and Psychic Attacks)",
+              "text": "Models in this unit have the Feel No Pain 5+ ability against mortal wounds and Psychic Attacks."
+            }
+          ]
         }
       ]
     },

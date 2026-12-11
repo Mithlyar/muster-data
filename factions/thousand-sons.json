@@ -1222,7 +1222,7 @@
         "sometimesAbilities": [
           {
             "name": "Lone Operative",
-            "text": "This model has the Lone Operative ability.",
+            "text": "While this model is within 3\" of one or more friendly Thousand Sons Vehicle units, this model has the Lone Operative ability.",
             "condition": "While the bearer is within 3\" of one or more friendly Thousand Sons Vehicle units, the bearer has the Lone Operative ability."
           }
         ]
@@ -8362,7 +8362,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Thousand Sons Infantry units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,

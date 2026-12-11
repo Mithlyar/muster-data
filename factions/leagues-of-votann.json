@@ -833,7 +833,15 @@
       "name": "Fârstryder Node",
       "points": 20,
       "detachmentId": "768a-d0b6-e9a1-c221",
-      "text": "Models in the bearer's unit have the Deep Strike abilty."
+      "text": "Models in the bearer's unit have the Deep Strike abilty.",
+      "effects": {
+        "abilities": [
+          {
+            "name": "Deep Strike",
+            "text": "Models in this unit have the Deep Strike abilty."
+          }
+        ]
+      }
     },
     {
       "id": "a1f6-2251-28e7-5735",
@@ -894,7 +902,7 @@
         "sometimesAbilities": [
           {
             "name": "Lone Operative",
-            "text": "This model has the Lone Operative ability",
+            "text": "While this model is within 3\" of one or more friendly Leagues of Votann Artillery units, this model has the Lone Operative ability, and each time one of those Artillery units makes a ranged attack that targets an enemy unit visible to this model, add 1 to the Hit roll.",
             "condition": "While the bearer is within 3\" of one or more friendly Leagues of Votann Artillery units, the bearer has the Lone Operative ability, and each time one of those Artillery units makes a ranged attack that targets an enemy unit visible to the bearer, add 1 to the Hit roll."
           }
         ]
@@ -2295,6 +2303,17 @@
               "kind": "ranged"
             }
           ]
+        },
+        {
+          "rule": "Brôkhyr Guild Support",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Lone Operative",
+              "text": "While this unit is within 3\" of one or more friendly Leagues of Votann Vehicle or Ironkin Steeljacks units, if this unit is not an attached unit, it has the Lone Operative ability."
+            }
+          ],
+          "condition": "While this unit is within 3\" of one or more friendly Leagues of Votann Vehicle or Ironkin Steeljacks units, if this unit is not an attached unit, it has the Lone Operative ability."
         }
       ]
     },
@@ -6038,6 +6057,18 @@
               "kind": "ranged"
             }
           ]
+        },
+        {
+          "rule": "Weavefield crest",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 5,
+              "fromText": true
+            }
+          ]
         }
       ]
     },
@@ -7495,6 +7526,28 @@
           "fromCopy": 3,
           "points": 10
         }
+      ],
+      "selfEffects": [
+        {
+          "rule": "Preymark crest",
+          "stats": [
+            {
+              "on": "ranged",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Precision",
+              "fromText": true
+            },
+            {
+              "on": "melee",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Precision",
+              "fromText": true
+            }
+          ],
+          "condition": "Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [Precision] ability."
+        }
       ]
     },
     {
@@ -7699,6 +7752,28 @@
         {
           "fromCopy": 3,
           "points": 10
+        }
+      ],
+      "selfEffects": [
+        {
+          "rule": "Preymark crest",
+          "stats": [
+            {
+              "on": "ranged",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Precision",
+              "fromText": true
+            },
+            {
+              "on": "melee",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Precision",
+              "fromText": true
+            }
+          ],
+          "condition": "Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [Precision] ability."
         }
       ]
     },

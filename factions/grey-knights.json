@@ -4905,7 +4905,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Grey Knights Vehicle units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -11559,6 +11559,34 @@
               "condition": "If the target of that attack does not have the IMPERIUM or CHAOS keywords, you can re-roll the Hit roll instead."
             }
           ]
+        },
+        {
+          "rule": "Storm Shield",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 4,
+              "fromText": true
+            }
+          ],
+          "model": "Veteran w/ Storm shield and boltgun",
+          "onlyModel": true
+        },
+        {
+          "rule": "Storm Shield",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 4,
+              "fromText": true
+            }
+          ],
+          "model": "Veteran w/ Storm shield and power weapon",
+          "onlyModel": true
         }
       ]
     },
@@ -19803,6 +19831,19 @@
             }
           ],
           "condition": "Once per battle, when this unit is selected to shoot, until the end of the phase, ranged weapons equipped by this unit gain the [Ignores Cover] ability."
+        },
+        {
+          "rule": "Endurant shield",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 4,
+              "fromText": true
+            }
+          ],
+          "condition": "Only the model with Endurant shield."
         }
       ]
     },
@@ -20507,6 +20548,36 @@
               "condition": "Each time a model in this unit makes an attack, add 1 to the Hit roll if this unit is below its Starting Strength, and add 1 to the Wound roll as well if this unit is Below Half-strength."
             }
           ]
+        },
+        {
+          "rule": "Jump pack",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "M",
+              "op": "set",
+              "value": "10\"",
+              "fromText": true
+            }
+          ],
+          "model": "Kill Team Heavy Intercessor w/ jump pack & assault bolters",
+          "onlyModel": true,
+          "condition": "this model has a Move characteristic of 10\" and can move over models and terrain features as if they were not there."
+        },
+        {
+          "rule": "Jump pack",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "M",
+              "op": "set",
+              "value": "10\"",
+              "fromText": true
+            }
+          ],
+          "model": "Kill Team Heavy Intercessor w/ jump pack & plasma exterminators",
+          "onlyModel": true,
+          "condition": "this model has a Move characteristic of 10\" and can move over models and terrain features as if they were not there."
         }
       ]
     },
@@ -20984,6 +21055,17 @@
           "15c0-9294-7eb8-f3a7",
           "4469-7239-717e-9abd",
           "6db9-cede-3810-f1f0"
+        ]
+      },
+      "leading": {
+        "stats": [
+          {
+            "on": "unit",
+            "stat": "InvSv",
+            "op": "atMost",
+            "value": 6,
+            "fromText": true
+          }
         ]
       }
     },
@@ -24491,6 +24573,29 @@
             {
               "roll": "battleShock",
               "mod": "reroll"
+            }
+          ]
+        },
+        {
+          "rule": "Jump Pack",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "M",
+              "op": "set",
+              "value": "12\"",
+              "fromText": true
+            }
+          ],
+          "condition": "This unit has a Move characteristic of 12\" and can move over models and terrain as if they were not there."
+        },
+        {
+          "rule": "Psychic Hood",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 4+ (against Psychic Attacks)",
+              "text": "Models in this unit have the Feel No Pain 4+ ability against Psychic Attacks."
             }
           ]
         }
@@ -33356,6 +33461,21 @@
               "condition": "Each time a model in this unit makes an attack that targets a unit that is not Below Half-strength, add 1 to the Hit roll."
             }
           ]
+        },
+        {
+          "rule": "Jump Pack",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "M",
+              "op": "set",
+              "value": "12\"",
+              "fromText": true
+            }
+          ],
+          "model": "Kill Team Veteran w/ Jump Pack",
+          "onlyModel": true,
+          "condition": "this model has a Move characteristic of 12\" and can move over models and terrain features as if they were not there."
         }
       ]
     },
@@ -36232,6 +36352,21 @@
               "Brotherhood Techmarine"
             ]
           ]
+        },
+        {
+          "rule": "Retinue",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Deep Strike",
+              "text": "While a Brotherhood Techmarine model is leading this unit, models in this unit have the Deep Strike and Teleport Assault abilities"
+            }
+          ],
+          "ledBy": [
+            [
+              "Brotherhood Techmarine"
+            ]
+          ]
         }
       ]
     },
@@ -37852,7 +37987,24 @@
             ]
           }
         ]
-      }
+      },
+      "selfEffects": [
+        {
+          "rule": "Jump pack",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "M",
+              "op": "set",
+              "value": "12\"",
+              "fromText": true
+            }
+          ],
+          "model": "Kill Team Infiltrator w/ jump pack",
+          "onlyModel": true,
+          "condition": "this model has a Move characteristic of 12\" and can move over models and terrain features as if they were not there."
+        }
+      ]
     },
     {
       "id": "da76-e18f-523e-d45a",

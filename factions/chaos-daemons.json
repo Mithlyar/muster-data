@@ -9935,7 +9935,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Legiones Daemonica Infantry units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -13437,6 +13437,17 @@
               "text": "Shadow Legion Heretic Astartes models in this unit have the Deep Strike ability."
             }
           ]
+        },
+        {
+          "rule": "Chaos icon",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "battleShock",
+              "mod": "reroll",
+              "condition": "Each time this unit takes a Leadership test for the Dark Pacts ability, you can re-roll that test."
+            }
+          ]
         }
       ]
     },
@@ -15095,7 +15106,20 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "selfEffects": [
+        {
+          "rule": "Collar of Khorne",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 3+ (against Psychic Attacks)",
+              "text": "This unit has the Feel No Pain 3+ ability against Psychic Attacks."
+            }
+          ],
+          "condition": "Only the model with Collar of Khorne."
+        }
+      ]
     },
     {
       "id": "eba5-8a7a-fc5b-d7ec",
@@ -18552,7 +18576,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Daemon Infantry units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -30040,6 +30064,29 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
+      },
+      "leader": {
+        "unitIds": [
+          "d1eb-b092-d944-e729"
+        ]
+      },
+      "leading": {
+        "stats": [
+          {
+            "on": "melee",
+            "stat": "keywords",
+            "op": "append",
+            "value": "Sustained Hits 1",
+            "fromText": true
+          },
+          {
+            "on": "unit",
+            "stat": "OC",
+            "op": "add",
+            "value": 1,
+            "fromText": true
+          }
+        ]
       },
       "selfEffects": [
         {

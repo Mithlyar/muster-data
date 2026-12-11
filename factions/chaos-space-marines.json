@@ -2651,6 +2651,45 @@
           "4e85-615b-5d49-dfa4"
         ]
       },
+      "selfEffects": [
+        {
+          "rule": "Paragon of Hatred (Aura)",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": "reroll",
+              "condition": "Only when Paragon of Hatred (Aura) is chosen (Warmaster)."
+            }
+          ],
+          "condition": "Only when Paragon of Hatred (Aura) is chosen (Warmaster)."
+        },
+        {
+          "rule": "Mark of Chaos Ascendant (Aura)",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 4,
+              "fromText": true
+            }
+          ],
+          "condition": "Only when Mark of Chaos Ascendant (Aura) is chosen (Warmaster)."
+        },
+        {
+          "rule": "Lord of the Traitor Legions (Aura)",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "battleShock",
+              "mod": "reroll",
+              "condition": "Only when Lord of the Traitor Legions (Aura) is chosen (Warmaster)."
+            }
+          ],
+          "condition": "Only when Lord of the Traitor Legions (Aura) is chosen (Warmaster)."
+        }
+      ],
       "officialChanges": [
         {
           "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
@@ -18631,7 +18670,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Legiones Daemonica Infantry units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -22055,6 +22094,17 @@
             }
           ],
           "condition": "If it does, until the end of the turn, this unit can declare a charge in a turn in which it Advanced and each time a model in this unit makes an attack, add 1 to the Hit roll and add 1 to the Wound roll."
+        },
+        {
+          "rule": "Chaos icon",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "battleShock",
+              "mod": "reroll",
+              "condition": "Each time this unit takes a Leadership test for the Dark Pacts ability, you can re-roll that test."
+            }
+          ]
         }
       ]
     },
@@ -26782,7 +26832,20 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "selfEffects": [
+        {
+          "rule": "Collar of Khorne",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 3+ (against Psychic Attacks)",
+              "text": "This unit has the Feel No Pain 3+ ability against Psychic Attacks."
+            }
+          ],
+          "condition": "Only the model with Collar of Khorne."
+        }
+      ]
     },
     {
       "id": "eba5-8a7a-fc5b-d7ec",
@@ -31363,7 +31426,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has Lone Operative."
+              "text": "While this model is within 3\" of a friendly Heretic Astartes Infantry unit, this model has Lone Operative."
             }
           ],
           "onlyModel": true,
@@ -31936,6 +31999,20 @@
           "2078-97ce-8793-3382"
         ]
       },
+      "selfEffects": [
+        {
+          "rule": "Lord of Badab (Aura)",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "OC",
+              "op": "add",
+              "value": 1,
+              "fromText": true
+            }
+          ]
+        }
+      ],
       "officialChanges": [
         {
           "title": "Abaddon the Despoiler, Chaos Lord, Chaos Lord in Terminator Armour, Chaos Lord with Jump Pack, Haarken Worldclaimer, Heretic Astartes Daemon Prince, Heretic Astartes Daemon Prince with Wings, Huron Blackheart, Kravek Morne, Lord Discordant on Helstalker, Red Corsairs Reave-Captain, Vashtorr the Arkifane – Faction Abilities",
@@ -33158,7 +33235,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Daemon Infantry units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -57767,7 +57844,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Heretic Astartes Infantry units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -58129,6 +58206,29 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
+      },
+      "leader": {
+        "unitIds": [
+          "d1eb-b092-d944-e729"
+        ]
+      },
+      "leading": {
+        "stats": [
+          {
+            "on": "melee",
+            "stat": "keywords",
+            "op": "append",
+            "value": "Sustained Hits 1",
+            "fromText": true
+          },
+          {
+            "on": "unit",
+            "stat": "OC",
+            "op": "add",
+            "value": 1,
+            "fromText": true
+          }
+        ]
       },
       "selfEffects": [
         {
@@ -61094,7 +61194,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Daemon Vehicle units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -64477,7 +64577,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Heretic Astartes Vehicle units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,

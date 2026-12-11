@@ -868,7 +868,7 @@
         "sometimesAbilities": [
           {
             "name": "Lone Operative",
-            "text": "This model has the Lone Operative ability",
+            "text": "While this model is within 3\" of one or more friendly Death Guard Vehicle units, this model has the Lone Operative ability, and each time one of those Vehicle units makes a ranged attack that targets an enemy unit visible to this model, re-roll a Wound roll of 1.",
             "condition": "While the bearer is within 3\" of one or more friendly Death Guard Vehicle units, the bearer has the Lone Operative ability, and each time one of those Vehicle units makes a ranged attack that targets an enemy unit visible to the bearer, re-roll a Wound roll of 1."
           }
         ]
@@ -6836,7 +6836,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Death Guard Infantry units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -15525,7 +15525,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Daemon Infantry units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,

@@ -12609,6 +12609,62 @@
             }
           ],
           "condition": "when chosen: This unit's attacks can If the target of those attacks does not have IMPERIUM/CHAOS, re-roll hit rolls."
+        },
+        {
+          "rule": "Storm shield",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 4,
+              "fromText": true
+            }
+          ],
+          "model": "Veteran w/ Storm shield and boltgun",
+          "onlyModel": true
+        },
+        {
+          "rule": "Storm shield",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 4,
+              "fromText": true
+            }
+          ],
+          "model": "Veteran w/ Storm shield and power weapon",
+          "onlyModel": true
+        },
+        {
+          "rule": "Storm shield",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 4,
+              "fromText": true
+            }
+          ],
+          "model": "Sgt w/ Storm shield and xenophase blade",
+          "onlyModel": true
+        },
+        {
+          "rule": "Storm shield",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 4,
+              "fromText": true
+            }
+          ],
+          "model": "Sgt w/ Storm shield and combi-weapon",
+          "onlyModel": true
         }
       ]
     },
@@ -33351,7 +33407,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has Lone Operative."
+              "text": "While this model is within 3\" of a friendly ADEPTUS ASTARTES VEHICLE unit, this model has Lone Operative."
             }
           ],
           "onlyModel": true,

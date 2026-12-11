@@ -20709,6 +20709,17 @@
       },
       "selfEffects": [
         {
+          "rule": "Alchemyk Counteragents",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 6+ (against mortal wounds)",
+              "text": "While this unit contains Veteran Guardsman w/ Alchemyk counteragents, this unit has the Feel No Pain 6+ ability against mortal wounds."
+            }
+          ],
+          "contains": "Veteran Guardsman w/ Alchemyk counteragents"
+        },
+        {
           "rule": "Regimental Standard",
           "stats": [
             {

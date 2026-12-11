@@ -903,6 +903,58 @@
       "points": 15,
       "detachmentId": "1520-c344-f4fe-b414",
       "text": "**BATTLESUIT** model only. In the Declare Battle Formations step, select one of this model’s T’au Flamer weapons. That weapon’s attacks have:\n- +2 **S**\n- +1 **AP** and **D**.",
+      "effects": {
+        "stats": [
+          {
+            "on": "ranged",
+            "stat": "S",
+            "op": "add",
+            "value": 2,
+            "fromText": true,
+            "weaponName": "t'au flamer"
+          },
+          {
+            "on": "melee",
+            "stat": "S",
+            "op": "add",
+            "value": 2,
+            "fromText": true,
+            "weaponName": "t'au flamer"
+          },
+          {
+            "on": "ranged",
+            "stat": "AP",
+            "op": "add",
+            "value": -1,
+            "fromText": true,
+            "weaponName": "t'au flamer"
+          },
+          {
+            "on": "melee",
+            "stat": "AP",
+            "op": "add",
+            "value": -1,
+            "fromText": true,
+            "weaponName": "t'au flamer"
+          },
+          {
+            "on": "ranged",
+            "stat": "D",
+            "op": "add",
+            "value": 1,
+            "fromText": true,
+            "weaponName": "t'au flamer"
+          },
+          {
+            "on": "melee",
+            "stat": "D",
+            "op": "add",
+            "value": 1,
+            "fromText": true,
+            "weaponName": "t'au flamer"
+          }
+        ]
+      },
       "bearers": [
         [
           "Battlesuit"
@@ -915,6 +967,74 @@
       "points": 20,
       "detachmentId": "1520-c344-f4fe-b414",
       "text": "**BATTLESUIT** model only. In the Declare Battle Formations step, select one of this model’s Plasma Rifle weapons. That weapon’s attacks have:\n- +2 **S**\n- +1 **A**, **AP** and **D**.",
+      "effects": {
+        "stats": [
+          {
+            "on": "ranged",
+            "stat": "S",
+            "op": "add",
+            "value": 2,
+            "fromText": true,
+            "weaponName": "plasma rifle"
+          },
+          {
+            "on": "melee",
+            "stat": "S",
+            "op": "add",
+            "value": 2,
+            "fromText": true,
+            "weaponName": "plasma rifle"
+          },
+          {
+            "on": "ranged",
+            "stat": "A",
+            "op": "add",
+            "value": 1,
+            "fromText": true,
+            "weaponName": "plasma rifle"
+          },
+          {
+            "on": "melee",
+            "stat": "A",
+            "op": "add",
+            "value": 1,
+            "fromText": true,
+            "weaponName": "plasma rifle"
+          },
+          {
+            "on": "ranged",
+            "stat": "AP",
+            "op": "add",
+            "value": -1,
+            "fromText": true,
+            "weaponName": "plasma rifle"
+          },
+          {
+            "on": "melee",
+            "stat": "AP",
+            "op": "add",
+            "value": -1,
+            "fromText": true,
+            "weaponName": "plasma rifle"
+          },
+          {
+            "on": "ranged",
+            "stat": "D",
+            "op": "add",
+            "value": 1,
+            "fromText": true,
+            "weaponName": "plasma rifle"
+          },
+          {
+            "on": "melee",
+            "stat": "D",
+            "op": "add",
+            "value": 1,
+            "fromText": true,
+            "weaponName": "plasma rifle"
+          }
+        ]
+      },
       "bearers": [
         [
           "Battlesuit"
@@ -927,6 +1047,58 @@
       "points": 15,
       "detachmentId": "1520-c344-f4fe-b414",
       "text": "**BATTLESUIT** model only. In the Declare Battle Formations step, select one of this model’s Airbursting Fragmentation Projector weapons. That weapon’s attacks have:\n- +3 **S**\n- +1 **AP** and **D**.",
+      "effects": {
+        "stats": [
+          {
+            "on": "ranged",
+            "stat": "S",
+            "op": "add",
+            "value": 3,
+            "fromText": true,
+            "weaponName": "airbursting fragmentation projector"
+          },
+          {
+            "on": "melee",
+            "stat": "S",
+            "op": "add",
+            "value": 3,
+            "fromText": true,
+            "weaponName": "airbursting fragmentation projector"
+          },
+          {
+            "on": "ranged",
+            "stat": "AP",
+            "op": "add",
+            "value": -1,
+            "fromText": true,
+            "weaponName": "airbursting fragmentation projector"
+          },
+          {
+            "on": "melee",
+            "stat": "AP",
+            "op": "add",
+            "value": -1,
+            "fromText": true,
+            "weaponName": "airbursting fragmentation projector"
+          },
+          {
+            "on": "ranged",
+            "stat": "D",
+            "op": "add",
+            "value": 1,
+            "fromText": true,
+            "weaponName": "airbursting fragmentation projector"
+          },
+          {
+            "on": "melee",
+            "stat": "D",
+            "op": "add",
+            "value": 1,
+            "fromText": true,
+            "weaponName": "airbursting fragmentation projector"
+          }
+        ]
+      },
       "bearers": [
         [
           "Battlesuit"

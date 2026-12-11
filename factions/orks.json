@@ -3099,7 +3099,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This unit has Lone Operative."
+              "text": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative."
             }
           ],
           "condition": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative."
@@ -4062,7 +4062,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has Lone Operative."
+              "text": "While this model is within 3\" of a friendly ORKS INFANTRY unit (excluding BIG MEK WITH SHOKK ATTACK GUN units), this model has Lone Operative."
             }
           ],
           "onlyModel": true,
@@ -16519,7 +16519,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This unit has Lone Operative."
+              "text": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative."
             }
           ],
           "condition": "While this unit is within 3\" of a friendly BEAST SNAGGA unit (excluding MONSTER CHARACTER units), this unit has Lone Operative."

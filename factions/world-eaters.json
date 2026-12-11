@@ -9108,7 +9108,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly World Eaters Infantry units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -11621,7 +11621,20 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "selfEffects": [
+        {
+          "rule": "Collar of Khorne",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Feel No Pain 3+ (against Psychic Attacks)",
+              "text": "This unit has the Feel No Pain 3+ ability against Psychic Attacks."
+            }
+          ],
+          "condition": "Only the model with Collar of Khorne."
+        }
+      ]
     },
     {
       "id": "81e1-b212-69c1-308f",

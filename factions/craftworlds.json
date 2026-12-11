@@ -3883,11 +3883,11 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "Unless it is leading a unit, this model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Wraith Construct or Asuryani Vehicle units, unless it is leading a unit, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
-          "condition": "Unless it is leading a unit, this model has the Lone Operative ability."
+          "condition": "While this model is within 3\" of one or more friendly Wraith Construct or Asuryani Vehicle units, unless it is leading a unit, this model has the Lone Operative ability."
         }
       ]
     },
@@ -7777,6 +7777,19 @@
             }
           ],
           "condition": "when chosen: Each time a model in this unit makes an attack that targets that enemy unit, that attack has the [LETHAL HITS] and [PRECISION] abilities."
+        },
+        {
+          "rule": "Faolchú",
+          "stats": [
+            {
+              "on": "ranged",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Ignores Cover",
+              "fromText": true
+            }
+          ],
+          "contains": "Voidscarred with Faolchú"
         }
       ]
     },
@@ -19872,7 +19885,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Wraith Construct units, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
@@ -20671,6 +20684,20 @@
           ],
           "weaponIds": [
             "0e77-2630-6f58-75ce"
+          ]
+        }
+      ],
+      "selfEffects": [
+        {
+          "rule": "Serpent Shield",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 5,
+              "fromText": true
+            }
           ]
         }
       ]
@@ -26200,11 +26227,6 @@
               "fromText": true
             }
           ],
-          "condition": "While this unit is within 12\" of one or more friendly Aeldari Psyker models, models in this unit have a Leadership characteristic of 6+ and each time a model in this unit makes an attack, add 1 to the Hit roll."
-        },
-        {
-          "rule": "Psychic Guidance",
-          "stats": [],
           "rolls": [
             {
               "roll": "hit",
@@ -26374,11 +26396,6 @@
               "fromText": true
             }
           ],
-          "condition": "While this unit is within 12\" of one or more friendly Aeldari Psyker models, models in this unit have a Leadership characteristic of 6+ and each time a model in this unit makes an attack, add 1 to the Hit roll."
-        },
-        {
-          "rule": "Psychic Guidance",
-          "stats": [],
           "rolls": [
             {
               "roll": "hit",

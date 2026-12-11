@@ -6458,7 +6458,7 @@
           "abilities": [
             {
               "name": "Lone Operative",
-              "text": "This model has the Lone Operative ability."
+              "text": "While this model is within 3\" of one or more friendly Slaanesh Infantry, this model has the Lone Operative ability."
             }
           ],
           "onlyModel": true,
