@@ -8,7 +8,7 @@
     "catalogueRevision": 9
   },
   "source": {
-    "repo": "BSData/wh40k-11e",
+    "repo": "BSData/wh40k-11e + wahapedia.ru",
     "commit": "e5a5ae69b9104f703d4e52833e514e8461d65676",
     "file": "Leagues of Votann.json",
     "gameSystemRevision": 18
@@ -27,7 +27,7 @@
       "rules": [
         {
           "name": "Methodical Annihilation",
-          "text": "Each time a ^^**Leagues of Votann^^** model from your army makes an attack with a weapon that targets the closest eligible target or a target that is within Engagement Range of that model’s unit: \n- Re‑roll a Wound roll of 1. \n- If your unit is a ^^**Kâhl, Einhyr Hearthguard^^** or ^^**Ûthar the Destined^^** unit, improve the Armour Penetration characteristic of that attack by 1."
+          "text": "Each time a Leagues of Votann model from your army makes an attack with a weapon that targets the closest eligible target or a target that is within Engagement Range of that model's unit:\n\n- Re-roll a Wound roll of 1.\n- If your unit is a Kâhl, Einhyr Hearthguard or Ûthar the Destined unit, improve the Armour Penetration characteristic of that attack by 1."
         }
       ],
       "unitEffects": [
@@ -128,7 +128,7 @@
       "rules": [
         {
           "name": "Assailed From Every Angle",
-          "text": "^^**Leagues of Votann^^** units from your army have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it."
+          "text": "Friendly HERNKYN units have the following ability:\n\n**Guerrilla Adepts:** In your Shooting phase, when this unit has shot, select one enemy unit hit by those attacks. That enemy unit is **assailed**:\n\n- Friendly ^^**Leagues Of Votann**^^ units' ranged attacks that target an **assailed** enemy unit have [IGNORES COVER]."
         }
       ],
       "unitEffects": [
@@ -264,7 +264,7 @@
       "rules": [
         {
           "name": "Optimal Application",
-          "text": "At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone and has one or more ^^**Iron-Master^^** and/or ^^**Memnyr Strategist^^** models from your army within range of it (to a maximum of 2YP gained from this Detachment rule per turn).\n\nIn your Shooting phase, each time a ^^**Brôkhyr, Ironkin Steeljacks^^** or ^^**Arkanyst Evaluator^^** unit from your army is selected to shoot, you can spend 1YP. If you do, until the end of the phase, each time a model in that unit makes an attack, re-roll a Hit roll of 1."
+          "text": "- At the end of your Command phase, you gain 1YP for each objective marker you control that is not within your deployment zone.\n- Friendly BRÔKHYR/IRONKIN STEELJACKS/ARKANYST EVALUATOR units' attacks can re-roll hit rolls of 1.\n- In your Shooting phase, when a friendly LEAGUES OF VOTANN unit is selected to shoot, you can spend 1YP. If you do, that unit's attacks can re-roll **hit rolls** of 1."
         }
       ],
       "unitEffects": [
@@ -339,13 +339,13 @@
       ],
       "rules": [
         {
-          "name": "Fury from the Dêlve",
-          "text": "^^**Cthonian Beserks^^** units from your army have the Deep Strike ability."
+          "name": "Fury From The Dêlve",
+          "text": "Cthonian Beserks units from your army have the Deep Strike ability.\n\nKEYWORDS\n^^**Cthonian Beserks**^^ units from your army gain the ^^**Battleline**^^ keyword."
         }
       ],
       "unitEffects": [
         {
-          "rule": "Fury from the Dêlve",
+          "rule": "Fury From The Dêlve",
           "who": [
             [
               "Cthonian",
@@ -357,6 +357,18 @@
               "name": "Deep Strike",
               "text": "Cthonian Beserks units from your army have the Deep Strike ability."
             }
+          ]
+        },
+        {
+          "rule": "Fury From The Dêlve",
+          "who": [
+            [
+              "Cthonian",
+              "Beserks"
+            ]
+          ],
+          "keywords": [
+            "Battleline"
           ]
         }
       ],
@@ -415,7 +427,7 @@
       "rules": [
         {
           "name": "Mobile Sensor Relays",
-          "text": "^^**Leagues of Votann Transport^^** units from your army have the following ability:\n\n**Firebase Control (Aura):** While a friendly ^^**Leagues of Votann Infantry^^** unit is wholly within 6\" of this ^^**Transport^^**, ranged weapons equipped by models in that ^^**Infantry^^** unit have the [^^**sustained hits 1^^**] ability."
+          "text": "Leagues of Votann Transport units from your army have the following ability:\n\n**Firebase Control (Aura):** While a friendly Leagues of Votann Infantry unit is wholly within 6\" of this ^^**Transport**^^, ranged weapons equipped by models in that ^^**Infantry**^^ unit have the [sustained hits 1] ability."
         }
       ],
       "unitEffects": [
@@ -494,7 +506,7 @@
       "rules": [
         {
           "name": "Ruthless Reinvestment",
-          "text": "Your ^^**Leagues of Votann^^** units do not have the Hostile Acquisition or Fortify Takeover abilities except as described in this rule. At the start of the battle, your ^^**Leagues of Votann^^** units have the Hostile Acquisition ability. At the end of your Command phase, you can spend 3YP. If you do, ^^**Leagues of Votann^^** units from your army lose the Hostile Acquisition ability and gain the Fortify Takeover ability, or vice versa."
+          "text": "Your Leagues of Votann units do not have the Hostile Acquisition or Fortify Takeover abilities except as described in this rule. At the start of the battle, your ^^**Leagues Of Votann**^^ units have the Hostile Acquisition ability. At the end of your Command phase, you can spend 3YP. If you do, ^^**Leagues Of Votann**^^ units from your army lose the Hostile Acquisition ability and gain the Fortify Takeover ability, or vice versa."
         }
       ],
       "stratagems": [
@@ -552,7 +564,7 @@
       "rules": [
         {
           "name": "Sagitaur Spearhead",
-          "text": "Friendly **^^Sagitaur^^** units have **Scouts 6\"**."
+          "text": "Friendly SAGITAUR units have Scouts 6\"."
         }
       ],
       "unitEffects": [
@@ -566,7 +578,7 @@
           "abilities": [
             {
               "name": "Scouts 6\"",
-              "text": "Friendly Sagitaur units have Scouts 6\"."
+              "text": "Friendly SAGITAUR units have Scouts 6\"."
             }
           ]
         }
@@ -602,7 +614,7 @@
       "rules": [
         {
           "name": "Eye of the Hunt",
-          "text": "Friendly **HERNKYN** units’ ranged attacks that target a unit within 12\" have +1 to **hit rolls**."
+          "text": "Friendly HERNKYN units' ranged attacks that target a unit within 12\" have +1 to hit rolls."
         }
       ],
       "unitEffects": [
@@ -657,7 +669,7 @@
       "rules": [
         {
           "name": "Avatars of the Ancestors",
-          "text": "Friendly **KÂHL/EINHYR CHAMPION/EINHYR HEARTHGUARD/ÛTHAR THE DESTINED** units’ ranged attacks that target a unit within 9\" can re‑roll **wound rolls** of 1."
+          "text": "Friendly KÂHL/EINHYR CHAMPION/EINHYR HEARTHGUARD/ÛTHAR THE DESTINED units' ranged attacks that target a unit within 9\" can re-roll wound rolls of 1.\n\nThis detachment has the HEARTHGUARD tag and cannot be taken with another ^^**Hearthguard**^^ **detachment**."
         }
       ],
       "stratagems": [
@@ -688,7 +700,7 @@
       "name": "Bastion Shield",
       "points": 25,
       "detachmentId": "1077-70a1-0570-5685",
-      "text": "Each time a ranged attack targets the bearer’s unit, if the attacking model is within 12\" of the bearer’s unit, worsen the Armour Penetration characteristic of that attack by 1. If you spend 1YP, until the end of the phase, if the attacking model is within 18\" of the bearer’s unit, worsen the Armour Penetration characteristic of that attack by 1 instead.",
+      "text": "^^**Leagues Of Votann**^^ model only. Each time a ranged attack targets the bearer's unit, if the attacking model is within 12\" of the bearer's unit, worsen the Armour Penetration characteristic of that attack by 1. If you spend 1YP, until the end of the phase, if the attacking model is within 18\" of the bearer's unit, worsen the Armour Penetration characteristic of that attack by 1 instead.",
       "effects": {
         "rolls": [
           {
@@ -705,16 +717,26 @@
             "condition": "when chosen: Each time an attack targets this unit, if you spend 1YP, until the end of the phase, if the attacking model is within 18\" of this unit, worsen the Armour Penetration characteristic of that attack by 1 instead."
           }
         ]
-      }
+      },
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "0af8-8b93-2b39-2559",
       "name": "High Kâhl",
       "points": 30,
       "detachmentId": "1077-70a1-0570-5685",
-      "text": "Each time a model in the bearer’s unit is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
+      "text": "Kâhl model only. Each time a model in the bearer's unit is destroyed by a melee attack, if it has not fought this phase, roll one D6: on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play.",
       "keywords": [
         "Kâhl"
+      ],
+      "bearers": [
+        [
+          "Kâhl"
+        ]
       ]
     },
     {
@@ -722,7 +744,7 @@
       "name": "Ironskein",
       "points": 10,
       "detachmentId": "1077-70a1-0570-5685",
-      "text": "Add 2 to the bearer’s Wounds characteristic.",
+      "text": "^^**Leagues Of Votann**^^ model only. Add 2 to the bearer's Wounds characteristic.",
       "effects": {
         "stats": [
           {
@@ -732,16 +754,26 @@
             "value": 2
           }
         ]
-      }
+      },
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "2697-5d0d-5125-1bfb",
       "name": "Quake Multigenerator",
       "points": 15,
       "detachmentId": "1077-70a1-0570-5685",
-      "text": "In your Shooting phase, after the bearer has shot, select one enemy unit (excluding TITANIC units) hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
+      "text": "Kâhl model only. In your Shooting phase, after the bearer has shot, select one enemy unit (excluding ^^**Titanic**^^ units) hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
       "keywords": [
         "Kâhl"
+      ],
+      "bearers": [
+        [
+          "Kâhl"
+        ]
       ]
     },
     {
@@ -749,7 +781,7 @@
       "name": "Oathbound Speculator",
       "points": 30,
       "detachmentId": "01b8-fa17-620e-8e79",
-      "text": "Each time a model in the bearer's unit makes an attack, re-roll a Wound roll of 1. Each time the bearer's unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer's unit makes an attack, add 1 to the Wound roll.",
+      "text": "^^**Leagues Of Votann**^^ model only. Each time a model in the bearer's unit makes an attack, re-roll a Wound roll of 1. Each time the bearer's unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer's unit makes an attack, add 1 to the Wound roll.",
       "effects": {
         "rolls": [
           {
@@ -763,35 +795,71 @@
             "condition": "when chosen: If you do, until the end of the phase, each time a model in this unit makes an attack, add 1 to the Wound roll."
           }
         ]
-      }
+      },
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "5e4b-a70c-c422-6c61",
       "name": "Writ of Acquisition",
       "points": 20,
       "detachmentId": "e73f-ac86-44b1-c3f2",
-      "text": "In your Shooting phase, after the bearer's unit has shot, you gain 1YP for each assailed unit hit by one or more of those attacks (to a maximum of 3YP)."
+      "text": "^^**Leagues Of Votann**^^ model only. While your army is in Hostile Acquisition, this unit's ranged attacks have [ASSAULT].",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ],
+      "effects": {
+        "sometimes": [
+          {
+            "stats": [
+              {
+                "on": "ranged",
+                "stat": "keywords",
+                "op": "append",
+                "value": "Assault",
+                "fromText": true
+              }
+            ],
+            "condition": "While your army is in Hostile Acquisition, this unit's ranged attacks have [ASSAULT]."
+          }
+        ]
+      }
     },
     {
       "id": "b031-0da4-5d52-dd4f",
       "name": "Surgical Saboteur",
       "points": 10,
       "detachmentId": "e73f-ac86-44b1-c3f2",
-      "text": "In your Shooting phase, after this model has shot, select one ^^**Monster^^** or ^^**Vehicle^^** unit hit by one or more of those attacks; until the start of your next Shooting phase, that model is pinned."
+      "text": "^^**Leagues Of Votann**^^ model only. In your Shooting phase, after the bearer's unit has shot, select one enemy unit hit by those attacks. That enemy unit is **assailed**.",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "6194-dfd6-e9af-6585",
       "name": "Nomad Strategist",
       "points": 20,
       "detachmentId": "e73f-ac86-44b1-c3f2",
-      "text": "Once per battle, at the end of your opponent's Fight phase, if the bearer is on the battlefield, it can use this Enhancement. If it does, select one ^^**Hernkyn^^** unit from your army, and, for every 2YP you just spent, select up to one additional ^^**Hernkyn^^** unit from your army. You can remove those units from the battlefield and place them into Strategic Reserves. You cannot select a unit that is within Engagement Range of one or more enemy units (excluding assailed units)."
+      "text": "^^**Leagues Of Votann**^^ model only. Once per battle, at the end of your opponent's Fight phase, if the bearer is on the battlefield, it can use this Enhancement. If it does, you can spend up to 4YP. Select one Hernkyn unit from your army, and, for every 2YP you just spent, select up to one additional ^^**Hernkyn**^^ unit from your army. You can remove those units from the battlefield and place them into Strategic Reserves. You cannot select a unit that is within Engagement Range of one or more enemy units (excluding assailed units).",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "2908-04e0-3f3c-dfab",
       "name": "Eye For Weakness",
       "points": 25,
       "detachmentId": "e73f-ac86-44b1-c3f2",
-      "text": "Each time a model in the bearer's unit makes an attack that targets an assailed unit, add 1 to the Wound roll.",
+      "text": "^^**Leagues Of Votann**^^ model only. Each time a model in the bearer's unit makes an attack that targets an assailed unit, add 1 to the Wound roll.",
       "effects": {
         "rolls": [
           {
@@ -800,14 +868,19 @@
             "condition": "Each time a model in the bearer's unit makes an attack that targets an assailed unit, add 1 to the Wound roll."
           }
         ]
-      }
+      },
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "7c61-0dcb-0802-cb98",
       "name": "Dead Reckoning",
       "points": 10,
       "detachmentId": "01b8-fa17-620e-8e79",
-      "text": "**^^Leagues of Votann^^** model only. At the end of the turn, if the bearer is on the battlefield and you spent no YP in that turn, you gain 1YP.",
+      "text": "^^**Leagues Of Votann**^^ model only. At the end of the turn, if the bearer is on the battlefield and you spent no YP in that turn, you can gain 1YP.",
       "bearers": [
         [
           "Leagues of Votann"
@@ -819,14 +892,19 @@
       "name": "Iron Ambassador",
       "points": 5,
       "detachmentId": "01b8-fa17-620e-8e79",
-      "text": "**^^Leagues of Votann^^** model equipped with an Autoch-pattern combi-bolter only. Once per battle, when the bearer's unit is selected to shoot, the bearer can use this Enhancement. If it does, spend up to 3YP, and, until the end of the phase, add the number of YP you just spent to the Damage characteristic of the bearer's ranged weapons."
+      "text": "^^**Leagues Of Votann**^^ model equipped with an Autoch-pattern combi-bolter only. Once per battle, when the bearer's unit is selected to shoot, the bearer can use this Enhancement. If it does, spend up to 3YP and, until the end of the phase, add the number of YP you just spent to the Damage characteristic of the bearer's ranged weapons."
     },
     {
       "id": "0817-8eb3-9b75-ad7e",
       "name": "Ancestral Crest",
       "points": 15,
       "detachmentId": "01b8-fa17-620e-8e79",
-      "text": "Once per turn, when you target the bearer's unit with the Command Re-roll Stratagem, the bearer can use this Enhancement. If it does, spend 1YP and reduces the CP cost of that Stratagem by 1CP."
+      "text": "^^**Leagues Of Votann**^^ model only. Once per turn, when you target the bearer's unit with the Command Re-roll Stratagem, the bearer can use this Enhancement. If it does, spend 1YP and reduce the CP cost of that use of that Stratagem by 1CP.",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "0fee-7c71-5cba-f038",
@@ -848,24 +926,40 @@
       "name": "Graviton Vault",
       "points": 10,
       "detachmentId": "768a-d0b6-e9a1-c221",
-      "text": "In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy ^^**Monster^^** or ^^**Vehicle**^^ unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
+      "text": "^^**Leagues Of Votann**^^ model only. In any phase, when this unit has attacked, you can select one enemy unit hit by those attacks. That enemy unit is **suppressed** until the start of your next Command phase:\n\n- While a unit is **suppressed**, that unit has -1 to hit rolls.",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "b3fd-908e-84c1-ae06",
       "name": "Mantle of Elders",
       "points": 15,
       "detachmentId": "768a-d0b6-e9a1-c221",
-      "text": "Each time the bearer's unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
+      "text": "IRON-MASTER/MEMNYR STRATEGIST model only. This unit's ranged attacks have [IGNORES COVER].",
       "keywords": [
         "Memnyr Strategist"
-      ]
+      ],
+      "effects": {
+        "stats": [
+          {
+            "on": "ranged",
+            "stat": "keywords",
+            "op": "append",
+            "value": "Ignores Cover",
+            "fromText": true
+          }
+        ]
+      }
     },
     {
       "id": "2e1b-db01-0680-e689",
       "name": "Calculated Tenacity",
       "points": 15,
       "detachmentId": "768a-d0b6-e9a1-c221",
-      "text": "While the bearer is leading a unit, add 1 to the Objective Control characteristic of models in that unit.",
+      "text": "Iron-master or Memnyr Strategist model only. While the bearer is leading a unit, add 1 to the Objective Control characteristic of models in that unit.",
       "effects": {
         "stats": [
           {
@@ -882,14 +976,19 @@
       "name": "Dêlvwerke Navigator",
       "points": 25,
       "detachmentId": "faf5-7477-8cdc-679f",
-      "text": "In the Reinforcements step of your Movement phase, the bearer can use this Enhancement. If it does, select one friendly ^^**Cthonian Beserks^^** unit visible to the bearer and then spend any number of YP. Return one destroyed model (excluding ^^**Character**^^ models) to that unit, and then, for every 2YP you just spent, return up to one additional destroyed model (excluding ^^**Character**^^ models) to that unit."
+      "text": "^^**Leagues Of Votann**^^ model only. In the Reinforcements step of your Movement phase, the bearer can use this Enhancement. If it does, select one friendly CTHONIAN BESERKS unit visible to the bearer and then spend any number of **YP**. Return one destroyed model (excluding CHARACTER models) to that unit and then, for every 2**YP** you just spent, return up to one additional destroyed model (excluding ^^**Character**^^ models) to that unit.",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "fe19-a88f-cca8-bd73",
       "name": "Quake Supervisor",
       "points": 20,
       "detachmentId": "faf5-7477-8cdc-679f",
-      "text": "While the bearer is within 3\" of one or more friendly ^^**Leagues of Votann Artillery^^** units, the bearer has the Lone Operative ability, and each time one of those ^^**Artillery^^** units makes a ranged attack that targets an enemy unit visible to the bearer, add 1 to the Hit roll.",
+      "text": "^^**Leagues Of Votann**^^ model only. While the bearer is within 3\" of one or more friendly Leagues of Votann Artillery units, the bearer has the Lone Operative ability, and each time one of those ^^**Artillery**^^ units makes a ranged attack that targets an enemy unit visible to the bearer, add 1 to the Hit roll.",
       "effects": {
         "rolls": [
           {
@@ -906,30 +1005,50 @@
             "condition": "While the bearer is within 3\" of one or more friendly Leagues of Votann Artillery units, the bearer has the Lone Operative ability, and each time one of those Artillery units makes a ranged attack that targets an enemy unit visible to the bearer, add 1 to the Hit roll."
           }
         ]
-      }
+      },
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "71cf-2707-fc5f-5f50",
       "name": "Piledriver",
       "points": 15,
       "detachmentId": "faf5-7477-8cdc-679f",
-      "text": "Each time the bearer's unit is selected to fight, the bearer can use this Enhancement. If it does, spend up to 2YP and, until the end of the phase, add the number of YP you just spent to the Damage characteristic of the bearer's melee weapons."
+      "text": "^^**Leagues Of Votann**^^ model only. Each time the bearer's unit is selected to fight, the bearer can use this Enhancement. If it does, spend up to 2YP and, until the end of the phase, add the number of YP you just spent to the Damage characteristic of the bearer's melee weapons.",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "97da-2424-fa61-1bdf",
       "name": "Multiwave System Jammer",
       "points": 10,
       "detachmentId": "faf5-7477-8cdc-679f",
-      "text": "Once per battle, in your Movement phase, if the bearer is on the battlefield, it can use this Enhancement. If it does, select one friendly ^^**Cthonian^^** unit that is in Reserves. Until the end of the phase, for the purposes of setting up that unit on the battlefield, treat the current battle round number as one higher than it actually is."
+      "text": "^^**Leagues Of Votann**^^ model only. Once per battle, in your Movement phase, if the bearer is on the battlefield, it can use this Enhancement. If it does, select one friendly Cthonian unit that is in Reserves. Until the end of the phase, for the purposes of setting up that unit on the battlefield, treat the current battle round number as being one higher than it actually is.",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "8238-3c39-4e2b-c050",
       "name": "Tactical Alchemy",
       "points": 10,
       "detachmentId": "437f-0cb8-194f-a716",
-      "text": "In your Command phase, if the bearer's unit is in range of one or more objective markers you control that are not in your deployment zone, you can spend 1YP. If you do, roll one D6: on a 4+, you gain 1CP.",
+      "text": "Kâhl model only. In your Command phase, if the bearer's unit is within range of one or more objective markers you control that are not within your deployment zone, you can spend 1YP. If you do, roll one D6: on a 4+, you gain 1CP.",
       "keywords": [
         "Kâhl"
+      ],
+      "bearers": [
+        [
+          "Kâhl"
+        ]
       ]
     },
     {
@@ -937,16 +1056,26 @@
       "name": "Trivârg Cyber Implant",
       "points": 40,
       "detachmentId": "437f-0cb8-194f-a716",
-      "text": "In your Shooting phase, each time the bearer's unit is selected to shoot, if it disembarked from a ^^**Transport^^** this turn, or if you spend 2YP, until the end of the phase, ranged weapons equipped by model in that unit have the [**^^Sustained Hits 2^^**] ability."
+      "text": "^^**Leagues Of Votann**^^ model only. In your Shooting phase, each time the bearer's unit is selected to shoot, if it disembarked from a Transport this turn, or if you spend 2YP, until the end of the phase, ranged weapons equipped by models in that unit have the [sustained HITS 2] ability.",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "90c6-b425-91a8-6e52",
       "name": "Precursive Judgement",
       "points": 15,
       "detachmentId": "437f-0cb8-194f-a716",
-      "text": "While the bearer's unit is wholly within 6\" of one or more friendly ^^**Leagues of Votann Transport^^** units, you can target the bearer's unit with the Fire Overwatch Stratagem for 0CP and hits are scored on an unmodified Hit roll of 5+ while resolving that Stratagem.",
+      "text": "Kâhl model only. While the bearer's unit is wholly within 6\" of one or more friendly Leagues of Votann Transport units, you can target the bearer's unit with the Fire Overwatch Stratagem for 0CP and hits are scored on unmodified Hit rolls of 5+ while resolving that Stratagem.",
       "keywords": [
         "Kâhl"
+      ],
+      "bearers": [
+        [
+          "Kâhl"
+        ]
       ]
     },
     {
@@ -954,16 +1083,21 @@
       "name": "Signature Restoration",
       "points": 5,
       "detachmentId": "437f-0cb8-194f-a716",
-      "text": "Each time a friendly ^^**Leagues of Votann^^** model is repaired using the bearer's Forgewrought Expertise ability, that model regains one additional lost wound."
+      "text": "Iron-master model only. Each time a friendly ^^**Leagues Of Votann**^^ model is repaired using the bearer's Forgewrought Expertise ability, that model regains 1 additional lost wound."
     },
     {
       "id": "ff2a-7cd5-c926-912a",
       "name": "Mercenary Prospector",
       "points": 20,
       "detachmentId": "b36b-1a84-3f57-2063",
-      "text": "Each time an enemy unit is destroyed by the bearer’s unit, gain 2YP.",
+      "text": "Kâhl model only. Each time an enemy unit is destroyed by the bearer's unit, gain 2YP.",
       "keywords": [
         "Kâhl"
+      ],
+      "bearers": [
+        [
+          "Kâhl"
+        ]
       ]
     },
     {
@@ -971,9 +1105,14 @@
       "name": "Metaphysical Brokerage",
       "points": 20,
       "detachmentId": "b36b-1a84-3f57-2063",
-      "text": "At the end of your turn, if the bearer is on the battlefield and you gained fewer than 3YP this turn, you gain an amount of YP equal to the difference.",
+      "text": "Memnyr Strategist model only. At the end of your turn, if the bearer is on the battlefield and you gained fewer than 3YP this turn, you gain an amount of YP equal to the difference.",
       "keywords": [
         "Memnyr Strategist"
+      ],
+      "bearers": [
+        [
+          "Memnyr Strategist"
+        ]
       ]
     },
     {
@@ -981,7 +1120,7 @@
       "name": "Etacarn SB9 Targeting Implant",
       "points": 15,
       "detachmentId": "b36b-1a84-3f57-2063",
-      "text": "Each time a model in the bearer’s unit makes an attack, re‑roll a Hit roll of 1. Each time the bearer’s unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer’s unit makes an attack, that attack has the [SUSTAINED HITS 1] ability.",
+      "text": "^^**Leagues Of Votann**^^ model only. Each time a model in the bearer's unit makes an attack, re-roll a Hit roll of 1. Each time the bearer's unit is selected to shoot or fight, you can spend 3YP. If you do, until the end of the phase, each time a model in the bearer's unit makes an attack, that attack has the [SUSTAINED HITS 1] ability.",
       "effects": {
         "rolls": [
           {
@@ -1011,21 +1150,31 @@
             "condition": "when chosen: If you do, until the end of the phase, each time a model in this unit makes an attack, that attack has the [SUSTAINED HITS 1] ability."
           }
         ]
-      }
+      },
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "874b-263c-74b0-1804",
       "name": "Asset Manipulator",
       "points": 25,
       "detachmentId": "b36b-1a84-3f57-2063",
-      "text": "At the start of the Command phase, you can spend 3YP. If you do, until the end of the turn, while an enemy unit is within 3” of the bearer, subtract 1 from the Objective Control characteristic of models in that enemy unit."
+      "text": "^^**Leagues Of Votann**^^ model only. At the start of the Command phase, you can spend 3YP. If you do, until the end of the turn, while an enemy unit is within 3\" of the bearer, subtract 1 from the Objective Control characteristic of models in that enemy unit.",
+      "bearers": [
+        [
+          "Leagues of Votann"
+        ]
+      ]
     },
     {
       "id": "aece-b6eb-2068-df38",
       "name": "Ironskein",
       "points": 10,
       "detachmentId": "ccdf-fb88-9ae3-aa6c",
-      "text": "This model has +2**W**.",
+      "text": "KÂHL model only. This model has +2 **W**.",
       "effects": {
         "stats": [
           {
@@ -1038,6 +1187,11 @@
       },
       "keywords": [
         "Kâhl"
+      ],
+      "bearers": [
+        [
+          "Kâhl"
+        ]
       ]
     },
     {
@@ -1045,9 +1199,14 @@
       "name": "High Kâhl",
       "points": 30,
       "detachmentId": "ccdf-fb88-9ae3-aa6c",
-      "text": "In the Fight phase, when a model in this unit is **destroyed**, if this unit has not been **selected to fight** this phase, roll one D6: on a 4+, do not remove that model from the battlefield; after this unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
+      "text": "KÂHL model only. In the Fight phase, when a model in this unit is destroyed, if this unit has not been selected to fight this phase, roll one D6: on a 4+, do not remove that model from the battlefield; after this unit has fought, or at the end of the phase (whichever comes first), that model is removed from the battlefield.",
       "keywords": [
         "Kâhl"
+      ],
+      "bearers": [
+        [
+          "Kâhl"
+        ]
       ]
     },
     {
@@ -1055,13 +1214,18 @@
       "name": "Pan-spectral Lockons",
       "points": 10,
       "detachmentId": "273e-953c-a337-ec5d",
-      "text": "In your Shooting phase, you can select one **visible** enemy unit within 12\" of this unit. That enemy unit is **spotted**: \n- While a unit is spotted, that unit has +3\" **detection range**.",
+      "text": "PIONEERS unit only. In your Shooting phase, you can select one visible enemy unit within 12\" of this unit. That enemy unit is **spotted**:\n\n- While a unit is **spotted**, that unit has +3\" detection range.",
       "upgrade": {
         "maxCopies": 3
       },
       "bearers": [
         [
-          "Hernkyn Pioneers"
+          "Pioneers"
+        ]
+      ],
+      "characterFor": [
+        [
+          "Pioneers"
         ]
       ]
     },
@@ -1070,7 +1234,7 @@
       "name": "Saturation Rounds",
       "points": 15,
       "detachmentId": "39c2-616a-92c8-ad9d",
-      "text": "This unit’s ranged attacks have [IGNORES COVER].",
+      "text": "SAGITAUR unit only. This unit's ranged attacks have [IGNORES COVER].",
       "effects": {
         "stats": [
           {
@@ -1088,6 +1252,11 @@
         [
           "Sagitaur"
         ]
+      ],
+      "characterFor": [
+        [
+          "Sagitaur"
+        ]
       ]
     },
     {
@@ -1095,7 +1264,7 @@
       "name": "Optimised Attack Lines",
       "points": 15,
       "detachmentId": "39c2-616a-92c8-ad9d",
-      "text": "This unit has MOBILE.",
+      "text": "SAGITAUR unit only. This unit has MOBILE.",
       "effects": {
         "keywords": [
           "Mobile"
@@ -1108,6 +1277,11 @@
         [
           "Sagitaur"
         ]
+      ],
+      "characterFor": [
+        [
+          "Sagitaur"
+        ]
       ]
     },
     {
@@ -1115,15 +1289,35 @@
       "name": "Shroudwërke Talismans",
       "points": 15,
       "detachmentId": "273e-953c-a337-ec5d",
-      "text": "This unit has -3\" **detection range**.",
+      "text": "YAEGIRS unit only. This unit has -3\" detection range",
       "upgrade": {
         "maxCopies": 3
       },
       "bearers": [
         [
-          "Hernkyn Yaegirs"
+          "Yaegirs"
+        ]
+      ],
+      "characterFor": [
+        [
+          "Yaegirs"
         ]
       ]
+    },
+    {
+      "id": "waha-000010451002",
+      "name": "Fârstrydr Node",
+      "points": 20,
+      "detachmentId": "768a-d0b6-e9a1-c221",
+      "text": "Iron-master or Memnyr Strategist model only. Models in the bearer's unit have the Deep Strike ability.",
+      "effects": {
+        "abilities": [
+          {
+            "name": "Deep Strike",
+            "text": "Models in this unit have the Deep Strike ability."
+          }
+        ]
+      }
     }
   ],
   "units": [
@@ -1356,9 +1550,9 @@
       "name": "Arkanyst Evaluator",
       "role": "Character",
       "keywords": [
+        "Arkanyst Evaluator",
         "Character",
-        "Infantry",
-        "Arkanyst Evaluator"
+        "Infantry"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -1470,28 +1664,21 @@
       "abilities": [
         {
           "name": "Science Guild Support",
-          "text": "While this model is within 3\" of one or more other friendly ^^**Leagues of Votann Infantry**^^ units (excluding units with the Lone Operative ability), this model has the Lone Operative ability."
+          "text": "While this model is within 3\" of one or more other friendly Leagues of Votann Infantry units (excluding units with the Lone Operative ability), this model has the Lone Operative ability."
         },
         {
           "name": "Resource Transmutation",
-          "text": "Once per turn, in your Shooting phase, one model with this ability can choose to use it when it is selected to shoot. If it does, you must spend 1YP and, until the end of the phase, ranged weapons equipped by that model have the [^^**Sustained Hits 1**^^] ability and, after that model has shot this phase, if one or more enemy units were destroyed by those attacks, you can gain up to 2YP."
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "text": "Once per turn, in your Shooting phase, one model with this ability can use it when it is selected to shoot. If it does, you must spend 1YP and, until the end of the phase, ranged weapons equipped by that model have the [SUSTAINED HITS 1] ability and, after that model has shot this phase, if one or more enemy units were destroyed by those attacks, you can gain up to 2YP."
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
-        },
-        {
           "id": "b68a-5ded-65ac-98c",
           "name": "Deadly Demise 1"
+        },
+        {
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -1736,9 +1923,9 @@
       "name": "Berehk Stornbröw",
       "role": "Epic Hero",
       "keywords": [
-        "Epic Hero",
         "Infantry",
         "Character",
+        "Epic Hero",
         "Cthonian",
         "Berehk Stornbröw",
         "Leader"
@@ -1793,8 +1980,7 @@
               "D": "4",
               "keywords": [
                 "Anti-Monster 3+",
-                "Anti-Vehicle 3+",
-                "Sustained Hits 1"
+                "Anti-Vehicle 3+"
               ]
             },
             {
@@ -1806,9 +1992,7 @@
               "S": "7",
               "AP": "-2",
               "D": "2",
-              "keywords": [
-                "Sustained Hits 1"
-              ]
+              "keywords": []
             }
           ]
         },
@@ -1826,8 +2010,7 @@
               "AP": "-2",
               "D": "1",
               "keywords": [
-                "Extra Attacks",
-                "Sustained Hits 1"
+                "Extra Attacks"
               ]
             }
           ]
@@ -1837,29 +2020,33 @@
       "abilities": [
         {
           "name": "Break the Foe",
-          "text": "Melee weapons equipped by models in this unit have the [^^Sustained Hits 1^^] ability."
+          "text": "Melee weapons equipped by models in this model's unit have the [SUSTAINED HITS 1] ability."
         },
         {
           "name": "Relentless Avalanche",
-          "text": "You can target this model's unit with the Heroic Intervention Stratagem for 0CP, and can do so even if you have already targeted a different unit with that Stratagem this phase."
+          "text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that **stratagem** this phase. If you do:\n\n- That use is -1 CP.\n- That use does not prevent any uses of that **stratagem** on other units this phase."
         },
         {
           "name": "Leader",
-          "text": "This model can be attached to the following units: CTHONIAN BESERKS"
+          "text": "This model can be attached to the following units:\n- Cthonian Beserks"
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
+          "id": "9bf4-280f-bbe2-6fbb",
+          "name": "Feel No Pain 4+"
         },
         {
           "id": "b4dd-3e1f-41cb-218f",
           "name": "Leader"
         },
         {
-          "id": "9bf4-280f-bbe2-6fbb",
-          "name": "Feel No Pain 4+"
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
+        },
+        {
+          "id": "waha-000011285",
+          "name": "Strategic Commander"
         }
       ],
       "maxInArmy": {
@@ -2015,8 +2202,8 @@
       "name": "Brôkhyr Iron-master",
       "role": "Character",
       "keywords": [
-        "Infantry",
         "Character",
+        "Infantry",
         "Brôkhyr",
         "Leader"
       ],
@@ -2149,9 +2336,7 @@
               "S": "4",
               "AP": "0",
               "D": "1",
-              "keywords": [
-                "Pistol"
-              ]
+              "keywords": []
             }
           ]
         },
@@ -2244,31 +2429,20 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Multi-spectral visor",
+          "name": "Brôkhyr Guild Support",
+          "text": "While this unit is within 3\" of one or more friendly Leagues of Votann Vehicle or Ironkin Steeljacks units, if this unit is not an Attached unit, it has the Lone Operative ability."
+        },
+        {
+          "name": "Multispectral Visor",
           "text": "Each time a model in this unit makes a ranged attack, re-roll a Wound roll of 1."
         },
         {
-          "name": "Brôkhyr Guild Support",
-          "text": "While this unit is within 3\" of one or more friendly ^^**Leagues of Votann Vehicle**^^ or ^^**Ironkin Steeljacks**^^ units, if this unit is not an attached unit, it has the Lone Operative ability."
+          "name": "Forgewrought Expertise",
+          "text": "At the end of your Movement phase, this unit can repair one friendly Leagues of Votann Vehicle, Exoframe or Ironkin Steeljacks unit within 3\" of it. One model in that unit regains up to D3 lost wounds, or up to 3 lost wounds instead if this unit contains an Ironkin Assistant model. Each unit can only be repaired once per turn."
         },
         {
           "name": "Leader",
-          "text": "This model can be attached to the following units:BRÔKHYR THUNDERKYN, HEARTHKYN WARRIORS"
-        },
-        {
-          "name": "Unit Composition",
-          "text": "If this unit’s Brôkhyr Iron‑master model is ever destroyed, all of this unit’s remaining E‑COG models are also destroyed. While embarking within a ^^**Transport^^** and while embarked within a ^^**Transport^^**, each E‑COG model takes up the space of 0 models."
-        },
-        {
-          "name": "Forgewrought Expertise",
-          "text": "At the end of your Movement phase, this model can repair one friendly ^^**Leagues of Votann Vehicle, Exoframe^^** or ^^**Ironkin Steeljacks^^** unit within 3\" of it. One model in that unit regains up to D3 lost wounds, or up to 3 lost wounds if this unit contains an Ironkin Assistant model. Each unit can only be repaired once per turn."
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "text": "This model can be attached to the following units:\n- Brôkhyr Thunderkyn\n- Hearthkyn Warriors"
         }
       ],
       "rules": [
@@ -2294,7 +2468,18 @@
       },
       "selfEffects": [
         {
-          "rule": "Multi-spectral visor",
+          "rule": "Brôkhyr Guild Support",
+          "stats": [],
+          "abilities": [
+            {
+              "name": "Lone Operative",
+              "text": "While this unit is within 3\" of one or more friendly Leagues of Votann Vehicle or Ironkin Steeljacks units, if this unit is not an Attached unit, it has the Lone Operative ability."
+            }
+          ],
+          "condition": "While this unit is within 3\" of one or more friendly Leagues of Votann Vehicle or Ironkin Steeljacks units, if this unit is not an Attached unit, it has the Lone Operative ability."
+        },
+        {
+          "rule": "Multispectral Visor",
           "stats": [],
           "rolls": [
             {
@@ -2303,17 +2488,6 @@
               "kind": "ranged"
             }
           ]
-        },
-        {
-          "rule": "Brôkhyr Guild Support",
-          "stats": [],
-          "abilities": [
-            {
-              "name": "Lone Operative",
-              "text": "While this unit is within 3\" of one or more friendly Leagues of Votann Vehicle or Ironkin Steeljacks units, if this unit is not an attached unit, it has the Lone Operative ability."
-            }
-          ],
-          "condition": "While this unit is within 3\" of one or more friendly Leagues of Votann Vehicle or Ironkin Steeljacks units, if this unit is not an attached unit, it has the Lone Operative ability."
         }
       ]
     },
@@ -2322,10 +2496,10 @@
       "name": "Brôkhyr Thunderkyn",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
-        "Exoframe",
         "Thunderkyn",
-        "Brôkhyr"
+        "Brôkhyr",
+        "Exoframe",
+        "Infantry"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -2483,13 +2657,6 @@
         {
           "name": "Breaching Fire",
           "text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next Shooting phase, that enemy unit cannot have the Benefit of Cover."
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
         }
       ],
       "rules": [
@@ -2515,10 +2682,10 @@
       "name": "Buri Aegnirssen",
       "role": "Epic Hero",
       "keywords": [
+        "Buri Aegnirssen",
         "Epic Hero",
         "Infantry",
         "Character",
-        "Buri Aegnirssen",
         "Leader"
       ],
       "factionKeywords": [
@@ -2614,14 +2781,7 @@
         },
         {
           "name": "Unhinged Vengeance",
-          "text": "In your opponent’s Shooting phase, when an enemy unit has shot, if this model lost one or more wounds as a result of those attacks, this unit can make a **surge move** of up to D6+2\"."
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "text": "In your opponent's Shooting phase, when an enemy unit has shot, if this model lost one or more wounds as a result of those attacks, this unit can make a surge move of up to D6+2\"."
         }
       ],
       "rules": [
@@ -2636,6 +2796,10 @@
         {
           "id": "351a-a702-9080-7f08",
           "name": "Prioritised Efficiency"
+        },
+        {
+          "id": "waha-000011285",
+          "name": "Strategic Commander"
         }
       ],
       "maxInArmy": {
@@ -3173,8 +3337,8 @@
       "name": "Cthonian Beserks",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
         "Cthonian",
+        "Infantry",
         "Beserks"
       ],
       "factionKeywords": [
@@ -3424,28 +3588,21 @@
       "abilities": [
         {
           "name": "Cyberstimms",
-          "text": "Each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6, adding one to the result if units from your army have Fortify Takeover: on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "text": "Each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6, adding 1 to the result if units from your army have Fortify Takeover: on a 4+, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
         },
         {
           "name": "Subterranean Explosives",
-          "text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles^^**) that was hit by one or more of those attacks made with a mole grenade launcher. Until the start of your next Shooting phase, that enemy unit cannot be targeted with the Fire Overwatch Stratagem."
+          "text": "In your Shooting phase, after this unit has shot, select one enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles**^^) hit by one or more of those attacks made with a mole grenade launcher. Until the start of your next Shooting phase, that enemy unit cannot be targeted with the Fire Overwatch Stratagem.\n\n**Designer's Note:** We recommend placing a Mole Grenade token next to that enemy unit as a reminder."
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
-        },
-        {
           "id": "9bf4-280f-bbe2-6fbb",
           "name": "Feel No Pain 4+"
+        },
+        {
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -3487,10 +3644,10 @@
       "name": "Cthonian Earthshakers",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
-        "Artillery",
         "Cthonian",
-        "Earthshakers"
+        "Earthshakers",
+        "Artillery",
+        "Infantry"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -3660,11 +3817,12 @@
       ],
       "abilities": [
         {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "name": "Destabilising Quakes",
+          "text": "In your Shooting phase, after this unit has shot, select one enemy unit hit by one or more of those attacks made with its tremor shells. That unit must take a Battle-shock test, subtracting 1 from the result."
+        },
+        {
+          "name": "Geomantic Hunters",
+          "text": "Up to twice per battle, in your Shooting phase, when this unit is selected to shoot, it can use this ability. If it does, until the end of the phase, each time a model in this unit makes an attack with its breacher ordnance, you can re-roll the Wound roll.\n\n**Designer's Note:** Place two breacher ordnance tokens next to the unit, removing one each time this unit uses this ability."
         }
       ],
       "rules": [
@@ -3677,16 +3835,30 @@
         "incursion": 2,
         "strike-force": 3,
         "onslaught": 3
-      }
+      },
+      "selfEffects": [
+        {
+          "rule": "Geomantic Hunters",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "wound",
+              "mod": "reroll",
+              "condition": "If it does, until the end of the phase, each time a model in this unit makes an attack with its breacher ordnance, you can re-roll the Wound roll.",
+              "weaponName": "breacher ordnance"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "2cc6-e2bf-635f-1260",
       "name": "Einhyr Champion",
       "role": "Character",
       "keywords": [
-        "Infantry",
-        "Character",
         "Exoarmour",
+        "Character",
+        "Infantry",
         "Einhyr Champion",
         "Leader"
       ],
@@ -3866,10 +4038,6 @@
       ],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following unit: EINHYR HEARTHGUARD"
-        },
-        {
           "name": "Exemplar of the Einhyr",
           "text": "While this model is leading a unit, add 1 to Advance and Charge rolls made for that unit."
         },
@@ -3878,21 +4046,26 @@
           "text": "Each time this model ends a Charge move, you can select one enemy unit within Engagement Range of this model and roll one D6: on a 2-5, that enemy unit suffers D3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
         },
         {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "name": "Teleport Crest",
+          "text": "While the bearer is leading a unit, models in that unit have the Deep Strike ability."
+        },
+        {
+          "name": "Weavefield Crest",
+          "text": "The bearer has a 4+ invulnerable save."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Einhyr Hearthguard"
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
-        },
-        {
           "id": "b4dd-3e1f-41cb-218f",
           "name": "Leader"
+        },
+        {
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -3915,17 +4088,38 @@
             "roll": "charge",
             "mod": 1
           }
+        ],
+        "abilities": [
+          {
+            "name": "Deep Strike",
+            "text": "While the bearer is leading a unit, models in that unit have the Deep Strike ability."
+          }
         ]
-      }
+      },
+      "selfEffects": [
+        {
+          "rule": "Weavefield Crest",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "InvSv",
+              "op": "atMost",
+              "value": 4,
+              "fromText": true
+            }
+          ],
+          "onlyModel": true
+        }
+      ]
     },
     {
       "id": "09d3-6357-7888-00d9",
       "name": "Einhyr Hearthguard",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
         "Exoarmour",
-        "Einhyr Hearthguard"
+        "Einhyr Hearthguard",
+        "Infantry"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -4368,11 +4562,12 @@
           "text": "Each time a model in this unit makes a ranged attack that targets the closest eligible target, re-roll a Hit roll of 1."
         },
         {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "name": "Teleport Crest",
+          "text": "Models in the bearer's unit have the Deep Strike ability."
+        },
+        {
+          "name": "Weavefield Crest",
+          "text": "Models in the bearer's unit have a 5+ invulnerable save."
         }
       ],
       "rules": [
@@ -5020,37 +5215,26 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following unit: HEARTHKYN WARRIORS"
-        },
-        {
           "name": "Fortify (Psychic)",
-          "text": "While this model is leading a unit, models in that unit have the Feel No Pain 5+ ability."
+          "text": "While this unit is leading a unit, models in that unit have the Feel No Pain 5+ ability."
         },
         {
           "name": "Grimnyr's Regard",
-          "text": "Once per battle, at the start of any phase, you can select one friendly ^^**Leagues of Votann**^^ unit that is Battle-shocked and within 12\" of this unit's ^^**Grimnyr**^^ model. That unit is no longer Battle-shocked."
+          "text": "Once per battle, at the start of any phase, you can select one friendly Leagues of Votann unit that is Battle-shocked and within 12\" of this unit's ^^**Grimnyr**^^ model. That unit is no longer Battle-shocked."
         },
         {
-          "name": "Unit Composition",
-          "text": "If this unit’s Grimnyr model is ever destroyed, all of this unit’s remaining CORV models are also destroyed. While embarking within a ^^**Transport^^** and while embarked within a ^^**Transport^^**, each CORV model takes up the space of 0 models.’"
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Hearthkyn Warriors"
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
-        },
-        {
           "id": "b4dd-3e1f-41cb-218f",
           "name": "Leader"
+        },
+        {
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -5067,7 +5251,7 @@
         "abilities": [
           {
             "name": "Feel No Pain 5+",
-            "text": "While this model is leading a unit, models in that unit have the Feel No Pain 5+ ability."
+            "text": "While this unit is leading a unit, models in that unit have the Feel No Pain 5+ ability."
           }
         ]
       }
@@ -5200,10 +5384,10 @@
       "name": "Hearthkyn Warriors",
       "role": "Battleline",
       "keywords": [
-        "Infantry",
-        "Battleline",
+        "Hearthkyn Warriors",
         "Grenades",
-        "Hearthkyn Warriors"
+        "Battleline",
+        "Infantry"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -5230,7 +5414,6 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "5+",
             "base": "28.5mm"
           },
           "loadout": [
@@ -5250,7 +5433,6 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "5+",
             "base": "28.5mm"
           },
           "loadout": [
@@ -5270,7 +5452,6 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "5+",
             "base": "28.5mm"
           },
           "loadout": [
@@ -5290,7 +5471,6 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "5+",
             "base": "28.5mm"
           },
           "loadout": [
@@ -5310,7 +5490,6 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "5+",
             "base": "28.5mm"
           },
           "loadout": [
@@ -5330,7 +5509,6 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "5+",
             "base": "28.5mm"
           },
           "loadout": [
@@ -5350,7 +5528,6 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "5+",
             "base": "28.5mm"
           },
           "loadout": [
@@ -5370,7 +5547,6 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "5+",
             "base": "28.5mm"
           },
           "loadout": [
@@ -5390,7 +5566,6 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "5+",
             "base": "28.5mm"
           },
           "loadout": [
@@ -6012,33 +6187,26 @@
       ],
       "abilities": [
         {
-          "name": "Luck Has, Need Keeps, Toil Earns",
-          "text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control, until your opponent's Level of Control over that is greater than yours at the end of a phase."
+          "name": "Luck Has. Need Keeps. Toil Earns",
+          "text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent's Level of Control over that objective markers greater than yours at the end of a phase."
         },
         {
-          "name": "Pan-spectral Scanning",
+          "name": "Panspectral Scanning",
           "text": "Each time a model in this unit makes a ranged attack, re-roll a Hit roll of 1."
         },
         {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
-        },
-        {
-          "name": "Weavefield crest",
+          "name": "Weavefield Crest",
           "text": "Models in the bearer's unit have a 5+ invulnerable save."
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
+          "id": "9bf4-280f-bbe2-6fbb",
+          "name": "Feel No Pain 6+"
         },
         {
-          "id": "676c-ecb5-d24d-3540",
-          "name": "Feel No Pain 6+"
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -6048,7 +6216,7 @@
       },
       "selfEffects": [
         {
-          "rule": "Pan-spectral Scanning",
+          "rule": "Panspectral Scanning",
           "stats": [],
           "rolls": [
             {
@@ -6059,7 +6227,7 @@
           ]
         },
         {
-          "rule": "Weavefield crest",
+          "rule": "Weavefield Crest",
           "stats": [
             {
               "on": "unit",
@@ -6077,9 +6245,9 @@
       "name": "Hekaton Land Fortress",
       "role": "Vehicle",
       "keywords": [
+        "Hekaton Land Fortress",
         "Vehicle",
         "Transport",
-        "Hekaton Land Fortress",
         "Frame"
       ],
       "factionKeywords": [
@@ -6380,35 +6548,29 @@
       "abilities": [
         {
           "name": "MultiCOG Targeting",
-          "text": "Each time this model makes a ranged attack, you can ignore any or all modifiers to the following: that attack's Ballistic Skill characteristic, the Hit roll."
+          "text": "Each time this model makes a ranged attack, you can ignore any or all modifiers to the following: that attack's Ballistic Skill characteristic; the Hit roll."
+        },
+        {
+          "name": "Panspectral Scanner",
+          "text": "Each time a model in the bearer's unit makes a ranged attack, re-roll a Hit roll of 1."
+        },
+        {
+          "name": "Transport",
+          "text": "This model has a transport capacity of 14 Leagues of Votann Infantry models. Each Exoarmour, Exoframe or Ironkin Steeljacks model takes up the space of 2 models. It cannot transport Artillery models."
         },
         {
           "name": "Damaged: 1-5 wounds remaining",
           "text": "While this model has 1-5 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
-        },
-        {
-          "name": "Firebase Control (Aura)",
-          "text": "While a friendly ^^**Leagues of Votann Infantry^^** unit is wholly within 6\" of this ^^**Transport^^**, ranged weapons equipped by models in that ^^**Infantry^^** unit have the [^^**sustained hits 1^^**] ability.",
-          "detachmentIds": [
-            "437f-0cb8-194f-a716"
-          ]
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
-        },
-        {
           "id": "b68a-5ded-65ac-98c",
           "name": "Deadly Demise D6"
+        },
+        {
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -6422,14 +6584,18 @@
           "points": 20
         }
       ],
-      "extras": [
-        {
-          "type": "Transport",
-          "name": "Hekaton Land Fortress",
-          "text": "This model has a transport capacity of 14 **LEAGUES OF VOTANN INFANTRY **models. Each **EXOARMOUR, EXOFRAME** or **IRONKIN STEELJACKS** model takes up the space of 2 models. It cannot transport **ARTILLERY** models."
-        }
-      ],
       "selfEffects": [
+        {
+          "rule": "Panspectral Scanner",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": "reroll1",
+              "kind": "ranged"
+            }
+          ]
+        },
         {
           "rule": "Damaged: 1-5 wounds remaining",
           "stats": [],
@@ -6450,10 +6616,10 @@
       "role": "Mounted",
       "keywords": [
         "Mounted",
-        "Grenades",
-        "Fly",
         "Pioneers",
-        "Hernkyn"
+        "Hernkyn",
+        "Fly",
+        "Grenades"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -6712,37 +6878,18 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Outflanking Mag-Riders",
-          "text": "At the end of your opponent’s turn, if this unit is wholly within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves."
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
-        },
-        {
-          "name": "Multiwave comms array",
-          "text": "Each time you target the bearer’s unit with a Stratagem, roll one D6: on a 5+, you gain 1CP."
-        },
-        {
-          "name": "Pan-spectral scanner",
-          "text": "Each time a model in the bearer's unit makes a ranged attack, re-roll a Hit roll of 1."
-        },
-        {
-          "name": "Rollbar searchlight",
-          "text": "Each time a model in the bearer's unit makes a ranged attack, you can ignore any or all modifiers to the Hit roll."
+          "name": "Outflanking Mag-riders",
+          "text": "At the end of your opponent's turn, if this unit is wholly within 9\" of one or more battlefield edges and not within Engagement Range of one or more enemy units, you can remove it from the battlefield and place it into Strategic Reserves."
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
-        },
-        {
           "id": "ada6-bac1-ffe0-d6f7",
           "name": "Scouts 9\""
+        },
+        {
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -6771,20 +6918,6 @@
             "Hernkyn Pioneer w/ ion beamer"
           ]
         }
-      ],
-      "selfEffects": [
-        {
-          "rule": "Pan-spectral scanner",
-          "stats": [],
-          "rolls": [
-            {
-              "roll": "hit",
-              "mod": "reroll1",
-              "kind": "ranged"
-            }
-          ],
-          "contains": "Hernkyn Pioneer w/ pan-spectral scanner"
-        }
       ]
     },
     {
@@ -6792,10 +6925,10 @@
       "name": "Hernkyn Yaegirs",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
-        "Grenades",
+        "Hernkyn",
         "Yaegirs",
-        "Hernkyn"
+        "Infantry",
+        "Grenades"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -7071,24 +7204,17 @@
       "abilities": [
         {
           "name": "Pragmatic Hunters",
-          "text": "In your opponent's Movement phase, if an enemy unit ends a move within 8” of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6”.'"
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "text": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6\"."
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
-        },
-        {
           "id": "c05d-f4c3-f091-4938",
           "name": "Infiltrators"
+        },
+        {
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -7327,8 +7453,8 @@
       "name": "Ironkin Steeljacks with Heavy Volkanite Disintegrators",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
         "Ironkin Steeljacks",
+        "Infantry",
         "Ironkin Steeljacks with Heavy Volkanite Disintegrators"
       ],
       "factionKeywords": [
@@ -7499,15 +7625,8 @@
           "text": "Each time you target this unit with the Fire Overwatch Stratagem, hits are scored on unmodified Hit rolls of 5+ while resolving that Stratagem. If units from your army have Fortify Takeover, hits are scored on unmodified Hit rolls of 4+ while resolving that Stratagem instead."
         },
         {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
-        },
-        {
-          "name": "Preymark crest",
-          "text": "Each time a model in the bearer's unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [Precision] ability."
+          "name": "Preymark Crest",
+          "text": "Each time a model in the bearer's unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [PRECISION] ability."
         }
       ],
       "rules": [
@@ -7529,7 +7648,7 @@
       ],
       "selfEffects": [
         {
-          "rule": "Preymark crest",
+          "rule": "Preymark Crest",
           "stats": [
             {
               "on": "ranged",
@@ -7546,7 +7665,7 @@
               "fromText": true
             }
           ],
-          "condition": "Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [Precision] ability."
+          "condition": "Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [PRECISION] ability."
         }
       ]
     },
@@ -7555,9 +7674,9 @@
       "name": "Ironkin Steeljacks with Melee Weapons",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
+        "Ironkin Steeljacks with Melee Weapons",
         "Ironkin Steeljacks",
-        "Ironkin Steeljacks with Melee Weapons"
+        "Infantry"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -7723,18 +7842,11 @@
       "abilities": [
         {
           "name": "Merciless Eradication",
-          "text": "Each time an enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**) that is within Engagement Range of this unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
+          "text": "Each time an enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles**^^) that is within Engagement Range of this unit Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
         },
         {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
-        },
-        {
-          "name": "Preymark crest",
-          "text": "Each time a model in the bearer's unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [Precision] ability."
+          "name": "Preymark Crest",
+          "text": "Each time a model in the bearer's unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [PRECISION] ability."
         }
       ],
       "rules": [
@@ -7756,7 +7868,7 @@
       ],
       "selfEffects": [
         {
-          "rule": "Preymark crest",
+          "rule": "Preymark Crest",
           "stats": [
             {
               "on": "ranged",
@@ -7773,7 +7885,7 @@
               "fromText": true
             }
           ],
-          "condition": "Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [Precision] ability."
+          "condition": "Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, on a Critical Wound, that attack has the [PRECISION] ability."
         }
       ]
     },
@@ -7783,8 +7895,8 @@
       "role": "Character",
       "keywords": [
         "Infantry",
-        "Character",
         "Kâhl",
+        "Character",
         "Leader"
       ],
       "factionKeywords": [
@@ -8015,29 +8127,34 @@
           "text": "While this model is leading a unit, weapons equipped by models in that unit have the [LETHAL HITS] ability."
         },
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following units: EINHYR HEARTHGUARD, HEARTHKYN WARRIORS"
-        },
-        {
           "name": "Seized Opportunity",
-          "text": "Once per phase, one model from your army with this ability can use it when its unit destroys an enemy unit. If it does, gain 1YP."
+          "text": "Once per phase, one model from your army with this ability can use it when its unit destroys an enemy unit. If it does, you gain 1YP."
         },
         {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "name": "Rampart Crest",
+          "text": "While this model is leading a unit, models in that unit have a 5+ invulnerable save."
+        },
+        {
+          "name": "Teleport Crest",
+          "text": "While the bearer is leading a unit, models in that unit have the Deep Strike ability."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Hearthkyn Warriors\n- Einhyr Hearthguard"
         }
       ],
       "rules": [
+        {
+          "id": "b4dd-3e1f-41cb-218f",
+          "name": "Leader"
+        },
         {
           "id": "351a-a702-9080-7f08",
           "name": "Prioritised Efficiency"
         },
         {
-          "id": "b4dd-3e1f-41cb-218f",
-          "name": "Leader"
+          "id": "waha-000011285",
+          "name": "Strategic Commander"
         }
       ],
       "maxInArmy": {
@@ -8047,8 +8164,8 @@
       },
       "leader": {
         "unitIds": [
-          "09d3-6357-7888-00d9",
-          "ba4f-c3f9-6925-af0c"
+          "ba4f-c3f9-6925-af0c",
+          "09d3-6357-7888-00d9"
         ]
       },
       "leading": {
@@ -8066,6 +8183,19 @@
             "op": "append",
             "value": "Lethal Hits",
             "fromText": true
+          },
+          {
+            "on": "unit",
+            "stat": "InvSv",
+            "op": "atMost",
+            "value": 5,
+            "fromText": true
+          }
+        ],
+        "abilities": [
+          {
+            "name": "Deep Strike",
+            "text": "While the bearer is leading a unit, models in that unit have the Deep Strike ability."
           }
         ]
       },
@@ -8083,10 +8213,10 @@
       "name": "Kapricus Carrier",
       "role": "Dedicated Transport",
       "keywords": [
-        "Dedicated Transport",
-        "Transport",
         "Vehicle",
         "Fly",
+        "Transport",
+        "Dedicated Transport",
         "Hernkyn",
         "Kapricus",
         "Carrier"
@@ -8212,21 +8342,11 @@
       "abilities": [
         {
           "name": "Scanner Uplinks",
-          "text": "In your shooting phase, after this model has shot, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**) hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
+          "text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles**^^) hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
         },
         {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
-        },
-        {
-          "name": "Firebase Control (Aura)",
-          "text": "While a friendly ^^**Leagues of Votann Infantry^^** unit is wholly within 6\" of this ^^**Transport^^**, ranged weapons equipped by models in that ^^**Infantry^^** unit have the [^^**sustained hits 1^^**] ability.",
-          "detachmentIds": [
-            "437f-0cb8-194f-a716"
-          ]
+          "name": "Transport",
+          "text": "This model has a transport capacity of 5 Hernkyn Yaegir models.\n\nAt the start of the Declare Battle Formations step, you can select one ^^**Hernkyn Yaegir**^^ unit from your army that has not been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this ^^**Transport**^^; the other can start the battle embarked within another ^^**Transport**^^, or it can be deployed as a separate unit."
         }
       ],
       "rules": [
@@ -8257,13 +8377,6 @@
           "fromCopy": 4,
           "points": 10
         }
-      ],
-      "extras": [
-        {
-          "type": "Transport",
-          "name": "Kapricus Carrier",
-          "text": "This model has a transport capacity of 5 ^^**Hernkyn Yaegir**^^ models.\n\nAt the start of the Declare Battle Formations step, you can select one ^^**Hernkyn Yaegir^^** unit from your army that has not been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this ^^**Transport^^**; the other can start the battle embarked within another ^^**Transport^^**, or it can be deployed as a separate unit."
-        }
       ]
     },
     {
@@ -8271,11 +8384,11 @@
       "name": "Kapricus Defenders",
       "role": "Vehicle",
       "keywords": [
+        "Kapricus",
+        "Defenders",
         "Vehicle",
         "Fly",
-        "Hernkyn",
-        "Kapricus",
-        "Defenders"
+        "Hernkyn"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -8451,28 +8564,21 @@
       "abilities": [
         {
           "name": "Opportunistic Manoeuvre",
-          "text": "In your Shooting phase, after this unit has shot, it can make a Normal Move of up to D6\". If it does, until the end of the turn, this unit is not eligible to declare a charge."
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "text": "In your Shooting phase, after this unit has shot, it can make a Normal move of up to D6\". If it does, until the end of the turn, this unit is not eligible to declare a charge."
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
+          "id": "b68a-5ded-65ac-98c",
+          "name": "Deadly Demise 1"
         },
         {
           "id": "ada6-bac1-ffe0-d6f7",
           "name": "Scouts 9\""
         },
         {
-          "id": "b68a-5ded-65ac-98c",
-          "name": "Deadly Demise 1"
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -10403,9 +10509,9 @@
       "name": "Memnyr Strategist",
       "role": "Character",
       "keywords": [
+        "Memnyr Strategist",
         "Character",
         "Infantry",
-        "Memnyr Strategist",
         "Leader"
       ],
       "factionKeywords": [
@@ -10489,32 +10595,25 @@
       "abilities": [
         {
           "name": "Computational Mastermind",
-          "text": "At the end of your Command phase, before you determine if units from your army have Hostile Acquisition or Fortify Takeover, for each objective marker you control that has one or more models with this ability in range of it, you can spend 1YP or gain 1YP."
+          "text": "At the end of your Command phase, before you determine if units from your army have Hostile Acquisition or Fortify Takeover, for each objective marker you control that has one or more models with this ability within range of it, you can spend 1YP or gain 1YP."
         },
         {
           "name": "Predictive Guidance",
-          "text": "Once per battle round, when you target this unit with the **Fire Overwatch/Heroic Intervention** stratagem, you can use this ability. If you do, that use of that stratagem is ‑1 CP."
+          "text": "Once per battle round, when you target this unit with the Fire Overwatch/Heroic Intervention **stratagem**, you can use this ability. If you do, that use of that **stratagem** is -1 CP."
         },
         {
           "name": "Leader",
-          "text": "This model can be attached to the following units: IRONKIN STEELJACKS WITH HEAVY VOLKANITE DISINTEGRATORS, IRONKIN STEELJACKS WITH MELEE WEAPONS"
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
+          "text": "This model can be attached to the following units:\n- Ironkin Steeljacks with Heavy Volkanite Disintegrators\n- Ironkin Steeljacks with Melee Weapons"
         }
       ],
       "rules": [
         {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
-        },
-        {
           "id": "b4dd-3e1f-41cb-218f",
           "name": "Leader"
+        },
+        {
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -11131,11 +11230,11 @@
       "name": "Sagitaur",
       "role": "Dedicated Transport",
       "keywords": [
-        "Vehicle",
-        "Transport",
-        "Dedicated Transport",
         "Sagitaur",
-        "Frame"
+        "Dedicated Transport",
+        "Transport",
+        "Frame",
+        "Vehicle"
       ],
       "factionKeywords": [
         "Leagues of Votann"
@@ -11230,7 +11329,7 @@
             {
               "name": "L7 missile launcher - blast",
               "kind": "ranged",
-              "range": "24\"",
+              "range": "36\"",
               "A": "D6",
               "skill": "4+",
               "S": "4",
@@ -11243,7 +11342,7 @@
             {
               "name": "L7 missile launcher - focused",
               "kind": "ranged",
-              "range": "24\"",
+              "range": "36\"",
               "A": "1",
               "skill": "4+",
               "S": "9",
@@ -11334,38 +11433,21 @@
       "abilities": [
         {
           "name": "Blistering Advance",
-          "text": "Units can disembark from this ^^**Transport^^** after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally in the remainder of the turn."
+          "text": "Units can disembark from this ^^**Transport**^^ after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation."
         },
         {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
-        },
-        {
-          "name": "Firebase Control (Aura)",
-          "text": "While a friendly ^^**Leagues of Votann Infantry^^** unit is wholly within 6\" of this ^^**Transport^^**, ranged weapons equipped by models in that ^^**Infantry^^** unit have the [^^**sustained hits 1^^**] ability.",
-          "detachmentIds": [
-            "437f-0cb8-194f-a716"
-          ]
+          "name": "Transport",
+          "text": "This model has a transport capacity of 6 Leagues of Votann Infantry models. It cannot transport Artillery, Exoarmour, Exoframe or Ironkin Steeljacks models.\n\nAt the start of the Declare Battle Formations step, you can select one Hearthkyn Warriors unit from your army that has not been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this ^^**Transport**^^; the other can start the battle embarked within another ^^**Transport**^^, or it can be deployed as a separate unit."
         }
       ],
       "rules": [
-        {
-          "id": "351a-a702-9080-7f08",
-          "name": "Prioritised Efficiency"
-        },
         {
           "id": "b68a-5ded-65ac-98c",
           "name": "Deadly Demise 1"
         },
         {
-          "id": "ada6-bac1-ffe0-d6f7",
-          "name": "Scouts 6\"",
-          "detachmentIds": [
-            "39c2-616a-92c8-ad9d"
-          ]
+          "id": "351a-a702-9080-7f08",
+          "name": "Prioritised Efficiency"
         }
       ],
       "maxInArmy": {
@@ -11377,13 +11459,6 @@
         {
           "fromCopy": 4,
           "points": 10
-        }
-      ],
-      "extras": [
-        {
-          "type": "Transport",
-          "name": "Sagitaur",
-          "text": "This model has a transport capacity of 6 **LEAGUES OF VOTANN INFANTRY **models. It cannot transport **ARTILLERY, EXOARMOUR, EXOFRAME** or **IRONKIN STEELJACKS** models.\n\nAt the start of the Declare Battle Formations step, you can select one ^^**Hearthkyn Warriors^^** unit from your army that has not been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this ^^**Transport^^**; the other can start the battle embarked within another ^^**Transport^^**, or it can be deployed as a separate unit."
         }
       ]
     },
@@ -12594,10 +12669,11 @@
       "name": "Ûthar the Destined",
       "role": "Epic Hero",
       "keywords": [
-        "Infantry",
-        "Character",
         "Epic Hero",
+        "Character",
         "Ûthar the Destined",
+        "Kâhl",
+        "Infantry",
         "Leader"
       ],
       "factionKeywords": [
@@ -12684,23 +12760,16 @@
           "text": "Once per turn, you can spend 1YP to change one Hit roll, one Wound roll or one saving throw made for this model to an unmodified 6."
         },
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following units: EINHYR HEARTHGUARD, HEARTHKYN WARRIORS"
+          "name": "Tactical Leader (Once per battle round, per army)",
+          "text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
-          "name": "Grim Efficiency",
-          "text": "Once per battle round, when a friendly ^^**Leagues of Votann**^^ unit within 12\" of this model is targeted with a Stratagem, this model can use this ability. If it does, reduce the CP cost of that Stratagem by 1CP."
-        },
-        {
-          "name": "Guerrilla Adepts",
-          "text": "In your Shooting phase, just after this unit is selected to shoot, this unit can use this ability. If it does, select one enemy unit (excluding ^^**Monsters^^** and ^^**Vehicles^^**). Until the end of the phase, attacks made by models in this unit can only attack that enemy unit (and only if it is an eligible target) and, after resolving those attacks, if one or more of those attacks hit that enemy unit, until the start of your next Shooting phase, that enemy unit is assailed (this simply labels that unit for the purposes of this ability and some Enhancements or Stratagems). If that unit is already assailed, until the start of your next Shooting phase, it is also pinned. While a unit is pinned, subtract 2\" from its Move characteristic and subtract 2 from Charge rolls made for it.",
-          "detachmentIds": [
-            "e73f-ac86-44b1-c3f2"
-          ]
-        },
-        {
-          "name": "Rampart crest",
+          "name": "Rampart Crest",
           "text": "While the bearer is leading a unit, models in that unit have a 5+ invulnerable save."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Hearthkyn Warriors\n- Einhyr Hearthguard"
         }
       ],
       "rules": [
@@ -12711,6 +12780,10 @@
         {
           "id": "351a-a702-9080-7f08",
           "name": "Prioritised Efficiency"
+        },
+        {
+          "id": "waha-000011285",
+          "name": "Strategic Commander"
         }
       ],
       "maxInArmy": {
@@ -12720,8 +12793,8 @@
       },
       "leader": {
         "unitIds": [
-          "09d3-6357-7888-00d9",
-          "ba4f-c3f9-6925-af0c"
+          "ba4f-c3f9-6925-af0c",
+          "09d3-6357-7888-00d9"
         ]
       },
       "leading": {
@@ -13519,7 +13592,7 @@
     {
       "id": "b68a-5ded-65ac-98c",
       "name": "Deadly Demise",
-      "text": "This ability always takes the form **Deadly Demise X**. Each time a model in this unit is **destroyed**, after the units embarked within it (if any) have made their **emergency disembark moves**, roll one D6. On a 6, that model suffers a **deadly demise**; each unit within 6\" of that model suffers a number of **mortal wounds** denoted by **X** (if this is a random number, roll separately for each unit within 6\"). \n***Example:** An Impulsor with a unit of Intercessors embarked within it is **destroyed** by ranged attacks. First, any unresolved attacks made by the attacking unit are resolved. Then the Intercessors make an **emergency disembark move**. Then the roll is made for the **Deadly Demise** ability, and on a 6, that ability is resolved. Finally, the Impulsor is removed from the battlefield.*"
+      "text": "DEADLY DEMISE24.08\n\nThis ability always takes the form **Deadly Demise X**. Each time a model with this ability is **destroyed**, after the units embarked within it (if any) have made their **emergency disembark moves**, roll one D6. On a 6, that model suffers a **deadly demise**; each unit within 6\" of that model suffers a number of **mortal wounds** denoted by **X** (if this is a random number, roll separately for each unit within 6\")."
     },
     {
       "id": "7cb5-dd6b-dd87-ad3b",
@@ -13539,7 +13612,7 @@
     {
       "id": "9bf4-280f-bbe2-6fbb",
       "name": "Feel No Pain",
-      "text": "This ability always takes the form **Feel No Pain X+**. Each time a model with this ability would lose a wound, roll one D6: on an **X+**, that wound is not lost."
+      "text": "FEEL NO PAIN24.12\n\nThis ability always takes the form **Feel No Pain X+**. Each time a model with this ability would lose a wound, roll one D6: on an **X+**, that wound is not lost."
     },
     {
       "id": "676c-ecb5-d24d-3540",
@@ -13549,7 +13622,7 @@
     {
       "id": "13b2-6518-dab3-7ea1",
       "name": "Firing Deck",
-      "text": "This ability always takes the form **Firing Deck X**. In your Shooting phase, each time this **TRANSPORT** is **selected to shoot**, if one or more units are embarked within it, resolve the following sequence: \n1. Select up to **X** models embarked within this **TRANSPORT** (excluding models whose units have already been **selected to shoot** this phase). \n2. For each selected model, select one of its ranged weapons (excluding **[ONE SHOT]** weapons). \n3. Until this **TRANSPORT** has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons. \n4. Until the end of the turn, units embarked within this **TRANSPORT** are not eligible to shoot."
+      "text": "FIRING DECK24.14\n\nThis ability always takes the form **Firing Deck X**. In your Shooting phase, each time this ^^**Transport**^^ is **selected to shoot**, if one or more units are embarked within it, resolve the following sequence:\n\n- Select up to **X** models embarked within this ^^**Transport**^^ (excluding models whose units have already been **selected to shoot** this phase).\n- For each selected model, select one of its ranged weapons (excluding ^^**[one**^^ SHOT] weapons).\n- Until this ^^**Transport**^^ has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons.\n- Until the end of the turn, units embarked within this ^^**Transport**^^ are not **eligible to shoot**."
     },
     {
       "id": "8367-374c-f87-c627",
@@ -13574,12 +13647,12 @@
     {
       "id": "c05d-f4c3-f091-4938",
       "name": "Infiltrators",
-      "text": "During deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from your opponent’s deployment zone and all enemy units."
+      "text": "INFILTRATORS24.20\n\nDuring deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from your opponent's deployment zone and all enemy units."
     },
     {
       "id": "b4dd-3e1f-41cb-218f",
       "name": "Leader",
-      "text": "Before the battle, in the Muster Armies step, for each leader and support unit in your army, you can select one friendly bodyguard unit that unit can lead. That unit will then lead that bodyguard unit for the battle and form an attached unit with it. Unless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it."
+      "text": "LEADER24.22\n\nBefore the battle, in the Muster Armies step, for each **leader** and **support** unit in your army, you can select one friendly **bodyguard** unit that unit can **lead**. That unit will then **lead** that **bodyguard** unit for the battle and form an **attached** unit with it.\n\nUnless otherwise stated, each **bodyguard** unit can only have one **leader** unit and one **support** unit attached to it."
     },
     {
       "id": "d1d1-611e-5191-1095",
@@ -13589,7 +13662,7 @@
     {
       "id": "a8a0-8fe7-898-e0f3",
       "name": "Lone Operative",
-      "text": "Unless part of an **attached** unit, this unit is not **visible** to enemy models unless they are within 12\" of this unit, and it cannot be targeted by **[INDIRECT FIRE]** weapons unless the attacking model is within 12\" of this unit. \nIf this ability takes the form **Lone Operative X\"**, unless part of an **attached** unit, this unit is not **visible** to enemy models unless they are within **X\"** of this unit, and it cannot be targeted by **[INDIRECT FIRE]** weapons unless the attacking model is within **X\"** of this unit."
+      "text": "LONE OPERATIVE24.24\n\nUnless part of an **attached** unit, this unit is not **visible** to enemy models unless they are within 12\" of this unit, and it cannot be targeted by ^^**[indirect Fire]**^^ weapons unless the attacking model is within 12\" of this unit.\n\nIf this ability takes the form **Lone Operative X\"**, unless part of an **attached** unit, this unit is not **visible** to enemy models unless they are within **X\"** of this unit, and it cannot be targeted by ^^**[indirect Fire]**^^ weapons unless the attacking model is within **X\"** of this unit."
     },
     {
       "id": "7cdb-fb99-44a9-8849",
@@ -13619,7 +13692,7 @@
     {
       "id": "351a-a702-9080-7f08",
       "name": "Prioritised Efficiency",
-      "text": "If your Army Faction is ^^**Leagues of Votann^^**, ^^**Leagues of Votann^^** units from your army have one of two abilities: Hostile Acquisition or Fortify Takeover (see below). During the battle, which ability those ^^**Leagues of Votann^^** units have will change depending on how many Yield points (YP) you currently have:\n- At the start of the battle, your units have Hostile Acquisition until the start of your next Command phase.\n\n- At the end of your Command phase, if you have fewer than 7YP, your units have Hostile Acquisition until the start of your next Command phase.\n\n- At the end of your Command phase, if you have 7YP or more, your units have Fortify Takeover until the start of your next Command phase.\n\n**Hostile Acquisition**\n- Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, add 1 to the Hit roll.\n\n- You can re‑roll Advance and Charge rolls made for this unit.\n\n**Fortify Takeover**\n- Each time a model in this unit makes an attack that targets an enemy unit, if this unit is within range of one or more objective markers you control, add 1 to the Hit roll.\n\n- Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit’s Toughness characteristic and this unit is not a Vehicle, subtract 1 from the Wound roll.\n\n\n**Yield Points**\nAt the end of each player’s Command phase, you gain 1YP if you control one or more objective markers within your deployment zone, and, from the second battle round onwards, you gain 1 additional YP for each of the following conditions you satisfy:\nYou control one or more objective markers not within your deployment zone.\nYou control two or more objective markers not within your deployment zone.\nYou control more objective markers than your opponent.\n\n\nIn your turn, YP gained in this way are always gained before checking which ability ^^**Leagues of Votann**^^ units from your army have.\n\n\nWhenever a rule allows you to spend YP, reduce the number of YP you have by that amount (your YP cannot go below 0), otherwise you cannot use that rule.",
+      "text": "If your Army Faction is ^^**Leagues Of Votann**^^, Leagues of Votann units from your army have one of two abilities: Hostile Acquisition or Fortify Takeover (see below). During the battle, which ability those ^^**Leagues Of Votann**^^ units have will change depending on how many Yield points (YP) you currently have:\n\n- At the start of the battle, your units have Hostile Acquisition until the start of your next Command phase.\n- At the end of your Command phase, if you have fewer than 7YP, your units have Hostile Acquisition until the start of your next Command phase.\n- At the end of your Command phase, if you have 7YP or more, your units have Fortify Takeover until the start of your next Command phase.\n\nHostile Acquisition\n\n- Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, add 1 to the Hit roll.\n- You can re-roll Advance and Charge rolls made for this unit.\n\nFortify Takeover\n\n- Each time a model in this unit makes an attack that targets an enemy unit, if this unit is within range of one or more objective markers you control, add 1 to the Hit roll.\n- Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit's Toughness characteristic and this unit is not a ^^**Vehicle**^^, subtract 1 from the Wound roll.\n\nYield Points\nAt the end of each player's Command phase, you gain 1YP if you control one or more objective markers within your deployment zone, and, from the second battle round onwards, you gain 1 additional YP for each of the following conditions you satisfy:\n\n- You control one or more objective markers not within your deployment zone.\n- You control two or more objective markers not within your deployment zone.\n- You control more objective markers than your opponent.\n\nIn your turn, YP gained in this way are always gained before checking which ability ^^**Leagues Of Votann**^^ units from your army have.\n\nWhenever a rule allows you to spend YP, reduce the number of YP you have by that amount (your YP cannot go below 0), otherwise you cannot use that rule.\n\n**Designer's Note:** This means you can use rules that let you gain or spend YP to influence which ability your units have - Hostile Acquisition or Fortify Takeover - depending on which will be most beneficial to you. Remember that your army only changes ability at the end of your Command phase, so you will - sometimes need to plan ahead if you want your army to stay in or change ability.\n\n**Example:** In her third turn, Freida's units had the Hostile Acquisition ability, as she had 6YP at the end of her Command phase. In her fourth turn, at the end of her Command phase, she controls one objective marker within her deployment zone, and one objective marker not within her deployment zone, and her opponent controls two objective markers. Freida gains 2YP, so she now has 8YP, and her units now have the Fortify Takeover ability instead.\n\nDuring her turn, Freida uses a Stratagem that allows her to spend YP. She spends 2YP, bringing her total down to 6YP. However, units from her army still have Fortify Takeover - it will only change if, at the end of her next Command phase, she still has fewer than 7YP.",
       "army": true,
       "effects": [
         {
@@ -13629,10 +13702,10 @@
             {
               "roll": "hit",
               "mod": 1,
-              "condition": "when Hostile Acquisition is chosen"
+              "condition": "when chosen: Hostile Acquisition Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, add 1 to the Hit roll."
             }
           ],
-          "condition": "when Hostile Acquisition is chosen"
+          "condition": "when chosen: Hostile Acquisition Each time a model in this unit makes an attack that targets an enemy unit within range of one or more objective markers, add 1 to the Hit roll."
         },
         {
           "rule": "Prioritised Efficiency",
@@ -13641,15 +13714,15 @@
             {
               "roll": "advance",
               "mod": "reroll",
-              "condition": "when Hostile Acquisition is chosen"
+              "condition": "when chosen: Hostile Acquisition You can re-roll Advance and Charge rolls made for this unit."
             },
             {
               "roll": "charge",
               "mod": "reroll",
-              "condition": "when Hostile Acquisition is chosen"
+              "condition": "when chosen: Hostile Acquisition You can re-roll Advance and Charge rolls made for this unit."
             }
           ],
-          "condition": "when Hostile Acquisition is chosen"
+          "condition": "when chosen: Hostile Acquisition You can re-roll Advance and Charge rolls made for this unit."
         },
         {
           "rule": "Prioritised Efficiency",
@@ -13658,10 +13731,10 @@
             {
               "roll": "hit",
               "mod": 1,
-              "condition": "when Fortify Takeover is chosen"
+              "condition": "when chosen: Fortify Takeover Each time a model in this unit makes an attack that targets an enemy unit, if this unit is within range of one or more objective markers you control, add 1 to the Hit roll."
             }
           ],
-          "condition": "when Fortify Takeover is chosen"
+          "condition": "when chosen: Fortify Takeover Each time a model in this unit makes an attack that targets an enemy unit, if this unit is within range of one or more objective markers you control, add 1 to the Hit roll."
         },
         {
           "rule": "Prioritised Efficiency",
@@ -13671,10 +13744,10 @@
               "roll": "wound",
               "mod": -1,
               "against": true,
-              "condition": "when Fortify Takeover is chosen"
+              "condition": "when chosen: Fortify Takeover Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit's Toughness characteristic and this unit is not a Vehicle, subtract 1 from the Wound roll."
             }
           ],
-          "condition": "when Fortify Takeover is chosen"
+          "condition": "when chosen: Fortify Takeover Each time an attack targets this unit, if the Strength characteristic of that attack is greater than this unit's Toughness characteristic and this unit is not a Vehicle, subtract 1 from the Wound roll."
         }
       ]
     },
@@ -13691,12 +13764,12 @@
     {
       "id": "ada6-bac1-ffe0-d6f7",
       "name": "Scouts",
-      "text": "This ability always takes the form **Scouts X\"**. In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following: \n- If that unit is in **strategic reserves**, you can set up that unit anywhere that is wholly within your deployment zone. \n- If that unit is wholly within your deployment zone, it can make a **scout move**. \n- If that unit is embarked within a **DEDICATED TRANSPORT** that is wholly within your deployment zone, and if every model embarked within that **DEDICATED TRANSPORT** has the Scouts ability, that **DEDICATED TRANSPORT** can make a **scout move**."
+      "text": "SCOUTS24.31\n\nThis ability always takes the form **Scouts X\"**. In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following:\n\n- If that unit is in **strategic reserves**, you can set up that unit anywhere that is wholly within your deployment zone.\n- If that unit is wholly within your deployment zone, it can make a **scout move** (see below).\n- If that unit is embarked within a ^^**Dedicated Transport**^^ that is wholly within your deployment zone, and if every model embarked within that ^^**Dedicated Transport**^^ has the **Scouts** ability, that ^^**Dedicated Transport**^^ can make a **scout move**.\n\n\r\n\r\n\r\nSCOUT MOVE24.32\n\r\n\r\n\n\r\n\r\n\r\n\r\n\r\n**MAXIMUM DISTANCE:** The **X\"** in **Scouts X\"**.\n\n**ELIGIBLE IF:** It is the Resolve Pre-battle Abilities step, and your unit is wholly within your deployment zone.\n\n**EFFECT:** Your unit moves as described in Moving (03).\n\n**AFTER MOVING:** Your unit must be more than 8\" horizontally from all enemy units."
     },
     {
       "id": "bec5-4288-34a6-ccfa",
       "name": "Stealth",
-      "text": "If every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the **benefit of cover** against that attack (13.08)."
+      "text": "STEALTH24.33\n\nIf every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the **benefit of cover** against that attack (13.08)."
     },
     {
       "id": "1897-c22c-9597-12b1",
@@ -13712,6 +13785,11 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    },
+    {
+      "id": "waha-000011285",
+      "name": "Strategic Commander",
+      "text": "At the start of the battle round, if a model with this ability is your ^^**Warlord**^^, gain 1 CP."
     }
   ],
   "officialChanges": [

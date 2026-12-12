@@ -8,7 +8,7 @@
     "catalogueRevision": 2
   },
   "source": {
-    "repo": "BSData/wh40k-11e",
+    "repo": "BSData/wh40k-11e + wahapedia.ru",
     "commit": "e5a5ae69b9104f703d4e52833e514e8461d65676",
     "file": "Aeldari - Drukhari.json",
     "gameSystemRevision": 18
@@ -24,7 +24,7 @@
       "rules": [
         {
           "name": "Alliance of Agony",
-          "text": "At the start of the battle, you gain 2 Pain tokens for each of the following combinations your army contains (these do not need to be in the same Attached unit):\n■ One or more **^^Archon^^** models and one or more **^^Kabalite Warriors^^** units.\n■ One or more **^^Succubus^^** models and one or more **^^Wyches^^** units.\n■ One or more **^^Haemonculus^^** models and one or more **^^Wracks^^** units.\n\nDesigner’s Note: These are all cumulative, so if your army contains at least one of all of the combinations listed above, you start the battle with 6 Pain tokens."
+          "text": "At the start of the battle, you gain 2 Pain tokens for each of the following combinations your army contains (these do not need to be in the same Attached unit):\n\n- One or more Archon models and one or more Kabalite Warriors units.\n- One or more Succubus models and one or more Wyches units.\n- One or more Haemonculus models and one or more Wracks units.\n\n**Designer's Note:** These are all cumulative, so if your army contains at least one of all of the combinations listed above, you start the battle with 6 Pain tokens."
         }
       ],
       "stratagems": [
@@ -81,13 +81,13 @@
       ],
       "rules": [
         {
-          "name": "Rain of Cruelty",
-          "text": "Each time a ^^**Drukhari**^^ unit from your army disembarks from a ^^**Transport**^^, until the end of the turn:\nRanged weapons equipped by models in that disembarking units have the ^^**[Ignores Cover]**^^ ability.\nMelee weapons equipped by models in that disembarking unit have the ^^**[Lance]**^^ ability."
+          "name": "Rain Of Cruelty",
+          "text": "Each time a Drukhari unit from your army disembarks from a Transport, until the end of the turn:\n\n- Ranged weapons equipped by models in that disembarking unit have the [ignores cover] ability.\n- Melee weapons equipped by models in that disembarking unit have the [lance] ability."
         }
       ],
       "unitEffects": [
         {
-          "rule": "Rain of Cruelty",
+          "rule": "Rain Of Cruelty",
           "who": [
             [
               "Drukhari"
@@ -102,10 +102,10 @@
               "fromText": true
             }
           ],
-          "condition": "Each time a Drukhari unit from your army disembarks from a Transport, until the end of the turn Ranged weapons equipped by models in that disembarking units have the [Ignores Cover] ability."
+          "condition": "Each time a Drukhari unit from your army disembarks from a Transport, until the end of the turn Ranged weapons equipped by models in that disembarking unit have the [ignores cover] ability."
         },
         {
-          "rule": "Rain of Cruelty",
+          "rule": "Rain Of Cruelty",
           "who": [
             [
               "Drukhari"
@@ -120,7 +120,7 @@
               "fromText": true
             }
           ],
-          "condition": "Each time a Drukhari unit from your army disembarks from a Transport, until the end of the turn Melee weapons equipped by models in that disembarking unit have the [Lance] ability."
+          "condition": "Each time a Drukhari unit from your army disembarks from a Transport, until the end of the turn Melee weapons equipped by models in that disembarking unit have the [lance] ability."
         }
       ],
       "stratagems": [
@@ -174,12 +174,12 @@
       "dp": 2,
       "tags": [
         "Priority Assets",
-        "2DP Detachment"
+        "3DP Detachment"
       ],
       "rules": [
         {
           "name": "Callous Competition",
-          "text": "At the start of the battle, Drukhari units from your army are winning the wager.\nEach time a Drukhari unit from your army destroys an enemy unit, Drukhari units from your army are winning the wager.\nEach time a Harlequins unit from your army destroys an enemy unit, Harlequin units from your army are winning the wager.\nWhile Drukhari units from your army are winning the wager, Harlequin units from your army are losing the wager, and vice versa.\nEach time a Drukhari or Harlequins model from your army makes an attack, if that model’s unit is winning the wager, re-roll a Hit roll of 1. If that model's unit is losing the wager, re‑roll a Hit roll of 1 and re‑roll a Wound roll of 1 instead."
+          "text": "At the start of the battle, Drukhari units from your army are winning the wager.\n\nEach time a ^^**Drukhari**^^ unit from your army destroys an enemy unit, ^^**Drukhari**^^ units from your army are winning the wager.\n\nEach time a Harlequins unit from your army destroys an enemy unit, ^^**Harlequin**^^ units from your army are winning the wager.\n\nWhile ^^**Drukhari**^^ units from your army are winning the wager, ^^**Harlequin**^^ units from your army are losing the wager, and vice versa.\n\nEach time a ^^**Drukhari**^^ or ^^**Harlequins**^^ model from your army makes an attack, if that model's unit is winning the wager, re-roll a Hit roll of 1. If that model's unit is losing the wager, re-roll a Hit roll of 1 and re-roll a Wound roll of 1 instead.\n\nHARLEQUINS\nYou can include Harlequins units in your army (see Codex: Aeldari). The combined points cost of such units depends on your battle size:\n\n- **Incursion:** Up to 500 pts\n- **Strike Force:** Up to 1000 pts\n- **Onslaught:** Up to 1500 pts\n\nNo ^^**Harlequins**^^ models from your army can be your ^^**Warlord**^^. If you select this Detachment, you cannot use the Corsairs and Travelling Players army rule."
         }
       ],
       "unitEffects": [
@@ -258,7 +258,7 @@
       "rules": [
         {
           "name": "Stitchflesh Abominations",
-          "text": "Each time an attack targets a **^^Haemonculus Covens^^** unit from your army, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
+          "text": "Each time an attack targets a Haemonculus Covens unit from your army, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
         }
       ],
       "unitEffects": [
@@ -334,7 +334,7 @@
       "rules": [
         {
           "name": "Murderous Agenda",
-          "text": "At the start of the first battle round, select one of the Contracts from below, then select one unit from your opponent's army that matches the 'Contract' description in the Contract. Until that Contract is completed, that unit is your Contract unit and ^^**Kabal**^^ and ^^**Blades For Hire**^^ units from your army have the ability stated in that Contract. At the start of your Command phase, if your Contract unit is destroyed, that Contract is completed and you gain 3 Pain tokens.\n\n**Trophy Hunters**\n**Contract:** One ^^**Character**^^ unit.\n**Ability:** Each time a ^^**Kabal**^^ or ^^**Blades for Hire**^^ model in this unit makes an attack that targets the Contract unit, that attack has the ^^**[Precision]**^^ ability.\n\n**Sow Fear and Terror**\n**Contract:** One ^^**Infantry**^^ or ^^**Mounted**^^ unit (excluding units containing only ^^**Character**^^ models). At the start of Your Command phase, this Contract is completed if all non-^^**Character**^^ models in that unit are destroyed.\n**Ability:** Each time a ^^**Kabal**^^ or ^^**Blades for Hire**^^ model in this unit makes an attack that targets an ^^**Infantry**^^ or ^^**Mounted**^^ unit, that attack has the ^^**[Sustained Hits 1]**^^ ability.\n\n**Show of Strength**\n**Contract:** One ^^**Monster**^^ or ^^**Vehicle**^^ unit.\n**Ability:** Each time a ^^**Kabal**^^ or ^^**Blades for Hire**^^ model in this unit makes an attack that targets a ^^**Monster**^^ or ^^**Vehicle**^^ unit, that attack has the ^^**[Lethal Hits]**^^ ability."
+          "text": "At the start of the first battle round, select one of the Contracts below, then select one unit from your opponent's army that matches the 'Contract' description in that Contract. Until that Contract is completed, that unit is your Contract unit and Kabal and Blades for Hire units from your army have the ability stated in that Contract. At the start of your Command phase, if your Contract unit is destroyed, that Contract is completed and you gain 3 Pain tokens.\n\nTrophy Hunters\n**Contract:** One ^^**Character**^^ unit.\n**Ability:** Each time a ^^**Kabal**^^ or ^^**Blades For Hire**^^ model in this unit makes an attack that targets the Contract unit, that attack has the [precision] ability.\n\nSow Fear and Terror\n**Contract:** One ^^**Infantry**^^ or ^^**Mounted**^^ unit (excluding units containing only ^^**Character**^^ models). At the start of your Command phase, this Contract is completed if all non-^^**Character**^^ models in that unit are destroyed.\n**Ability:** Each time a ^^**Kabal**^^ or ^^**Blades For Hire**^^ model in this unit makes an attack that targets an ^^**Infantry**^^ or ^^**Mounted**^^ unit, that attack has the [sustained hits 1] ability.\n\nShow of Strength\n**Contract:** One ^^**Monster**^^ or ^^**Vehicle**^^ unit.\n**Ability:** Each time a ^^**Kabal**^^ or ^^**Blades For Hire**^^ model in this unit makes an attack that targets a ^^**Monster**^^ or ^^**Vehicle**^^ unit, that attack has the [lethal hits] ability."
         }
       ],
       "unitEffects": [
@@ -478,7 +478,7 @@
       "rules": [
         {
           "name": "Combat Drugs",
-          "text": "At the start of your Command phase, select which Combat Drugs will be active for your army until the start of your next Command phase. To do so, either select one from the list below (you cannot select the same Combat Drug more than once per battle), or randomly select two by rolling two D6. When doing so randomly, Combat Drugs you have previously selected can become active again, but if you randomly select one that is already active for your army, it has no additional effect.\n\n\n**1. Adrenalight**\nAdd 1 to the Attacks characteristic of melee weapons equipped by ^^**Wych Cult**^^ models from your army.\n\n\n**2. Hypex**\nAdd 2\" to the Move characteristic of ^^**Wych Cult**^^ models from your army.\n\n\n**3. Serpentin**\nImprove the Weapon Skill characteristic of melee weapons equipped by ^^**Wych Cult**^^ models from your army by 1.\n\n\n**4. Painbringer**\nAdd 1 to the Toughness characteristic of ^^**Wych CUlt**^^ models from your army.\n\n\n**5. Grave Lotus**\nAdd 1 to the Strength characteristic of melee weapons equipped by ^^**Wych Cult**^^ models from your army.\n\n\n**6. Splintermind**\nImprove the Leadership characteristic of ^^**Wych Cult**^^ models from your army by 1, and improve the Ballistic Skill characteristic of ranged weapons equipped by ^^**Wych Cult**^^ models from your army by 1."
+          "text": "At the start of your Command phase, select which Combat Drugs will be active for your army until the start of your next Command phase. To do so, either select one from the list below (you cannot select the same Combat Drug more than once per battle), or randomly select two by rolling two D6. When doing so randomly, Combat Drugs you have previously selected can become active again, but if you randomly select one that is already active for your army, it has no additional effect.\n\n1. Adrenalight\nAdd 1 to the Attacks characteristic of melee weapons equipped by Wych Cult models from your army.\n\n2. Hypex\nAdd 2\" to the Move characteristic of ^^**Wych Cult**^^ models from your army.\n\n3. Serpentin\nImprove the Weapon Skill characteristic of melee weapons equipped by ^^**Wych Cult**^^ models from your army by 1.\n\n4. Painbringer\nAdd 1 to the Toughness characteristic of ^^**Wych Cult**^^ models from your army.\n\n5. Grave Lotus\nAdd 1 to the Strength characteristic of melee weapons equipped by ^^**Wych Cult**^^ models from your army.\n\n6. Splintermind\nImprove the Leadership characteristic of ^^**Wych Cult**^^ models from your army by 1, and improve the Ballistic Skill characteristic of ranged weapons equipped by ^^**Wych Cult**^^ models from your army by 1."
         }
       ],
       "unitEffects": [
@@ -498,7 +498,7 @@
               "fromText": true
             }
           ],
-          "condition": "when Adrenalight is chosen"
+          "condition": "when chosen: Add 1 to the Attacks characteristic of melee weapons equipped by Wych Cult models from your army."
         },
         {
           "rule": "Combat Drugs",
@@ -516,7 +516,7 @@
               "fromText": true
             }
           ],
-          "condition": "when Hypex is chosen"
+          "condition": "when chosen: Add 2\" to the Move characteristic of Wych Cult models from your army."
         },
         {
           "rule": "Combat Drugs",
@@ -534,7 +534,7 @@
               "fromText": true
             }
           ],
-          "condition": "when Serpentin is chosen"
+          "condition": "when chosen: Improve the Weapon Skill characteristic of melee weapons equipped by Wych Cult models from your army by 1."
         },
         {
           "rule": "Combat Drugs",
@@ -552,7 +552,7 @@
               "fromText": true
             }
           ],
-          "condition": "when Painbringer is chosen"
+          "condition": "when chosen: Add 1 to the Toughness characteristic of Wych Cult models from your army."
         },
         {
           "rule": "Combat Drugs",
@@ -570,7 +570,7 @@
               "fromText": true
             }
           ],
-          "condition": "when Grave Lotus is chosen"
+          "condition": "when chosen: Add 1 to the Strength characteristic of melee weapons equipped by Wych Cult models from your army."
         },
         {
           "rule": "Combat Drugs",
@@ -595,7 +595,7 @@
               "fromText": true
             }
           ],
-          "condition": "when Splintermind is chosen"
+          "condition": "when chosen: Improve the Leadership characteristic of Wych Cult models from your army by 1, and improve the Ballistic Skill characteristic of ranged weapons equipped by Wych Cult models from your army by 1."
         }
       ],
       "stratagems": [
@@ -653,7 +653,7 @@
       "rules": [
         {
           "name": "Exacting Cruelty",
-          "text": "Friendly **WYCH CULT** units' melee attacks have **[LETHAL HITS: non-MONSTER/VEHICLE]**.\n\nThis **detachment** has the **WYCH CULT** tag and cannot be taken with another **WYCH CULT detachment**."
+          "text": "- Friendly WYCH CULT units' melee attacks have [LETHAL HITS: non-MONSTER/VEHICLE].\n- If a friendly ^^**Wych Cult**^^ unit made a charge move this turn, that unit's melee attacks have +1 **S**."
         }
       ],
       "unitEffects": [
@@ -706,7 +706,7 @@
       "rules": [
         {
           "name": "Contracted Harvest",
-          "text": "Friendly **BLADES FOR HIRE/KABAL** units’ ranged attacks have **[SUSTAINED HITS 1: non-MONSTER/VEHICLE]**.\n\nThis **detachment** has the **KABAL** tag and cannot be taken with another **KABAL detachment**."
+          "text": "- Friendly BLADES FOR HIRE/KABAL units' ranged attacks have [SUSTAINED HITS 1: non-MONSTER/VEHICLE].\n- If a friendly ^^**Blades For Hire**^^/^^**Kabal**^^ unit made a charge move this turn, that unit's melee attacks have +1 **S**."
         }
       ],
       "unitEffects": [
@@ -762,7 +762,7 @@
       "rules": [
         {
           "name": "Darkest Artifice",
-          "text": "Attacks that target friendly **CRONOS/TALOS** units with a **S** greater than that unit’s **T** have ‑1 to **wound rolls**.\n\n\nThis **detachment** has the **COVENS** tag and cannot be taken with another **COVENS detachment**."
+          "text": "- Friendly CRONOS/TALOS units have +2 **T**.\n- If a friendly HAEMONCULUS COVENS unit made a charge move this turn, that unit's melee attacks have +1 **S**."
         }
       ],
       "unitEffects": [
@@ -815,7 +815,7 @@
       "name": "Crucible of Malediction",
       "points": 15,
       "detachmentId": "e299-e560-ccec-eeb3",
-      "text": "**^^Haemonculus^^** model only. Once per battle, in your Shooting phase, the bearer can use this Enhancement. If it does, you can spend 1 Pain token. Then, each enemy unit within 12\" of the bearer must take a Battle-shock test, subtracting 1 from that test if you spent 1 Pain token. Each time a **^^Psyker^^** unit fails that test, it suffers 3 mortal wounds.",
+      "text": "Haemonculus model only. Once per battle, in your Shooting phase, the bearer can use this Enhancement. If it does, you can spend 1 Pain token. Then, each enemy unit within 12\" of the bearer must take a Battle-shock test, subtracting 1 from that test if you spent 1 Pain token. Each time a ^^**Psyker**^^ unit fails that test, it suffers 3 mortal wounds.",
       "keywords": [
         "Haemonculus"
       ],
@@ -830,7 +830,7 @@
       "name": "Eye of Spite",
       "points": 15,
       "detachmentId": "e299-e560-ccec-eeb3",
-      "text": "**^^Succubus^^** model only. Improve the Attacks and Armour Penetration characteristics of the bearer’s melee weapons by 1. Each time the bearer's unit is selected to fight, you can spend 1 Pain token; if you do, until the end of the phase, improve the Attacks and Armour Penetration characteristics of the bearer’s melee weapons by 2 instead.",
+      "text": "Succubus model only. Improve the Attacks and Armour Penetration characteristics of the bearer's melee weapons by 1. Each time the bearer's unit is selected to fight, you can spend 1 Pain token; if you do, until the end of the phase, improve the Attacks and Armour Penetration characteristics of the bearer's melee weapons by 2 instead.",
       "effects": {
         "sometimes": [
           {
@@ -901,7 +901,7 @@
       "name": "Labyrinthine Cunning",
       "points": 25,
       "detachmentId": "e299-e560-ccec-eeb3",
-      "text": "**^^Archon^^** model only. At the start of your Command phase, if the bearer is on the battlefield, you can do one of the following:\nSpend 1 Pain token and gain 1CP.\nRoll one D6: on a 4+, you gain 1CP.",
+      "text": "ARCHON model only.\n\n- This unit's ranged attacks have [ASSAULT].\n- When this unit is selected to make an advance/fall-back move, that **advance**/**fall-back move** does not prevent this unit from being:\n\n- Eligible to shoot.\n- Eligible to declare a charge.\n- Eligible to start an action.",
       "keywords": [
         "Archon"
       ],
@@ -909,14 +909,25 @@
         [
           "Archon"
         ]
-      ]
+      ],
+      "effects": {
+        "stats": [
+          {
+            "on": "ranged",
+            "stat": "keywords",
+            "op": "append",
+            "value": "Assault",
+            "fromText": true
+          }
+        ]
+      }
     },
     {
       "id": "715-eb25-e05a-dda9",
       "name": "Dark Vitality",
       "points": 20,
       "detachmentId": "e299-e560-ccec-eeb3",
-      "text": "**^^Drukhari^^** model only. The bearer's unit is always Empowered - you do not need to spend any Pain tokens to activate that unit's Pain abilities",
+      "text": "^^**Drukhari**^^ model only. The bearer's unit is always Empowered - you do not need to spend any Pain tokens to activate that unit's Pain abilities.",
       "bearers": [
         [
           "Drukhari"
@@ -928,7 +939,7 @@
       "name": "Archraider",
       "points": 15,
       "detachmentId": "e688-8140-bc36-3cee",
-      "text": "^^**Harlequins**^^ or ^^**Drukhari**^^ model only. In the Declare Battle Formations step, if the bearer starts the battle embarked within a ^^**Dedicated Transport**^^, that ^^**Dedicated Transport**^^ has the Scouts 9\" ability.",
+      "text": "Harlequins or Drukhari model only. In the Declare Battle Formations step, if the bearer starts the battle embarked within a Dedicated Transport, that ^^**Dedicated Transport**^^ has the Scouts 9\" ability.",
       "effects": {
         "sometimesAbilities": [
           {
@@ -952,7 +963,7 @@
       "name": "Webway walker",
       "points": 15,
       "detachmentId": "e688-8140-bc36-3cee",
-      "text": "^^**Harlequins**^^ or ^^**Drukhari**^^ model only. Models in the bearer’s unit have the Deep Strike ability. Each time the bearer’s unit is set up on the battlefield using the Deep Strike ability, if that unit is currently losing the wager, until the end of the turn, you can re‑roll Charge rolls made for that unit.",
+      "text": "Harlequins or Drukhari model only. Models in the bearer's unit have the Deep Strike ability. Each time the bearer's unit is set up on the battlefield using the Deep Strike ability, if that unit is currently losing the wager, until the end of the turn, you can re-roll Charge rolls made for that unit.",
       "effects": {
         "abilities": [
           {
@@ -975,7 +986,7 @@
       "name": "Reaper's Cowl",
       "points": 25,
       "detachmentId": "e688-8140-bc36-3cee",
-      "text": "^^**Harlequins**^^ model only. Models in the bearer’s unit have the Stealth and Infiltrators abilities.",
+      "text": "Harlequins model only. Models in the bearer's unit have the Stealth and Infiltrators abilities.",
       "effects": {
         "abilities": [
           {
@@ -1002,7 +1013,7 @@
       "name": "Conductor of Torment",
       "points": 20,
       "detachmentId": "e688-8140-bc36-3cee",
-      "text": "^^**Drukhari**^^ model only. In your Command phase, you can do one of the following:\n■ If your ^^**Drukhari**^^ units are currently losing the wager, you can gain 1 Pain token. If you do, ^^**Drukhari**^^ units from your army are now winning the wager.\n■ If your ^^**Drukhari**^^ units are currently winning the wager, you can discard 1 Pain token. If you do, ^^**Harlequins**^^ units from your army are now winning the wager.",
+      "text": "Drukhari model only. In your Command phase, you\ncan do one of the following:\n\n- If your ^^**Drukhari**^^ units are currently losing the wager, you can gain 1 Pain token. If you do, ^^**Drukhari**^^ units from your army are now winning the wager.\n- If your ^^**Drukhari**^^ units are currently winning the wager, you can discard 1 Pain token. If you do, Harlequins units from your army are now winning the wager.",
       "keywords": [
         "Drukhari"
       ],
@@ -1017,7 +1028,7 @@
       "name": "Phantasmal Smoke",
       "points": 15,
       "detachmentId": "7596-e2c8-71fb-1b4f",
-      "text": "^^**Drukhari**^^ model only. While the bearer’s unit is wholly within 6\" of a friendly ^^**Drukhari Transport**^^:\nModels in the bearer’s unit have the  Stealth ability\nEach time a ranged attack targets the bearer's unit, models in that unit have the Benefit of Cover against that attack.",
+      "text": "^^**Drukhari**^^ model only. While the bearer's unit is wholly within 6\" of a friendly Drukhari Transport:\n\n- Models in the bearer's unit have the Stealth ability.\n- Each time a ranged attack targets the bearer's unit, models in that unit have the Benefit of Cover against that attack.",
       "bearers": [
         [
           "Drukhari"
@@ -1029,7 +1040,7 @@
       "name": "Sadistic Fulcrum",
       "points": 15,
       "detachmentId": "7596-e2c8-71fb-1b4f",
-      "text": "^^**Drukhari**^^ model only. Each time you spend 1 Pain token to Empower the bearer’s unit in the Shooting phase, select one friendly ^^**Drukhari Transport**^^ within 6\" of the bearer’s unit; until the end of the phase, each time that ^^**Transport**^^ makes an attack, you can re-roll the Hit roll.",
+      "text": "^^**Drukhari**^^ model only. Each time you spend 1 Pain token to Empower the bearer's unit in the Shooting phase, select one friendly Drukhari Transport within 6\" of the bearer's unit; until the end of the phase, each time that ^^**Transport**^^ makes an attack, you can re-roll the Hit roll.",
       "bearers": [
         [
           "Drukhari"
@@ -1041,7 +1052,7 @@
       "name": "Spiteful Raider",
       "points": 10,
       "detachmentId": "7596-e2c8-71fb-1b4f",
-      "text": "^^**Drukhari**^^ model only. Each time the bearer’s unit destroys an enemy unit in the Fight phase, if that enemy unit was within range of one or more objective markers when the bearer’s unit was selected to fight, you gain 1 additional Pain token.",
+      "text": "^^**Drukhari**^^ model only. Each time the bearer's unit destroys an enemy unit in the Fight phase, if that enemy unit was within range of one or more objective markers when the bearer's unit was selected to fight, you gain 1 additional Pain token.",
       "bearers": [
         [
           "Drukhari"
@@ -1053,7 +1064,7 @@
       "name": "Nightmare Shroud",
       "points": 20,
       "detachmentId": "7596-e2c8-71fb-1b4f",
-      "text": "^^**Drukhari**^^ model only. Each time the bearer’s unit disembarks from a ^^**Transport**^^, until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer’s unit.",
+      "text": "^^**Drukhari**^^ model only. Each time the bearer's unit disembarks from a Transport, until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer's unit.",
       "bearers": [
         [
           "Drukhari"
@@ -1065,7 +1076,7 @@
       "name": "Master Regenesist",
       "points": 25,
       "detachmentId": "47c7-52f9-c23d-1e4e",
-      "text": "^^**Haemonculus**^^ model only. Each time the bearer uses its Fleshcraft ability, you can return up to D3+3 destroyed Bodyguard models to the bearer's unit instead of D3+1.",
+      "text": "Haemonculus model only. Each time the bearer uses its Fleshcraft ability, you can return up to D3+3 destroyed Bodyguard models to the bearer's unit instead of D3+1.",
       "keywords": [
         "Haemonculus"
       ],
@@ -1080,7 +1091,7 @@
       "name": "Master Nemesine",
       "points": 5,
       "detachmentId": "47c7-52f9-c23d-1e4e",
-      "text": "^^**Haemonculus**^^ model only. The bearer's weapons have the ^^**[Anti-Beast 2+]**^^ and ^^**[Anti-Monster 4+]**^^ abilities.",
+      "text": "Haemonculus model only. The bearer's weapons have the [anti-beast 2+] and [anti-monster 4+] abilities.",
       "effects": {
         "stats": [
           {
@@ -1127,7 +1138,7 @@
       "name": "Master Artisan",
       "points": 20,
       "detachmentId": "47c7-52f9-c23d-1e4e",
-      "text": "^^**Haemonculus**^^ model only. Add 1 to the bearer's Wounds characteristic and add 1 to the Toughness characteristic of models in the bearer's unit.",
+      "text": "Haemonculus model only. Add 1 to the bearers Wounds characteristic and add 1 to the Toughness characteristic of models in the bearer's unit.",
       "effects": {
         "stats": [
           {
@@ -1159,7 +1170,7 @@
       "name": "Master Repugnomancer [Aura]",
       "points": 15,
       "detachmentId": "47c7-52f9-c23d-1e4e",
-      "text": "^^**Haemonculus**^^ model only. Add 3\" to the range of the bearer's Fear Incarnate ability, and each time a friendly ^^**Drukhari**^^ within 9\" of the bearer fails a Battle-shock test or is destroyed, roll one D6; on a 4+, you gain 1 Pain token.",
+      "text": "Haemonculus model only. Add 3\" to the range of the bearer's Fear Incarnate ability, and each time a friendly Drukhari unit within 9\" of the bearer fails a Battle-shock test or is destroyed, roll one D6: on a 4+, you gain 1 Pain token.",
       "keywords": [
         "Haemonculus"
       ],
@@ -1174,7 +1185,7 @@
       "name": "Leechbite Plate",
       "points": 5,
       "detachmentId": "b033-0c01-012e-fcca",
-      "text": "^^**Archon**^^ model only. The bearer has a Save characteristic of 3+. At the start of either player's Command phase, you can spend 1 Pain token; if you do, the bearer regains all of its lost wounds.",
+      "text": "Archon model only. The bearer has a Save characteristic of 3+. At the start of either player's Command phase, you can spend 1 Pain token: if you do, the bearer regains all of its lost wounds.",
       "effects": {
         "sometimes": [
           {
@@ -1213,7 +1224,7 @@
       "name": "Webway Awl",
       "points": 25,
       "detachmentId": "b033-0c01-012e-fcca",
-      "text": "^^**Archon**^^ model only. Models in the bearer's unit have the Deep Strike ability, and you can target the bearer's unit with the Rapid Ingress Stratagem for 0CP.",
+      "text": "Archon model only. Models in the bearer's unit have the Deep Strike ability, and you can target the bearer's unit with the Rapid Ingress Stratagem for 0CP.",
       "effects": {
         "abilities": [
           {
@@ -1236,7 +1247,7 @@
       "name": "Informant Network",
       "points": 30,
       "detachmentId": "b033-0c01-012e-fcca",
-      "text": "^^**Archon**^^ model only. At the start of the Declare Battle Formations step, select up to three ^^**Kabalite Warriors**^^ and/or ^^**Hand of the Archon**^^ units from your army; those units gain the Infiltrators ability.",
+      "text": "Archon model only. At the start of the Declare Battle Formations step, select up to three Kabalite Warriors and/or Hand of the Archon units from your army; those units gain the Infiltrators ability.",
       "keywords": [
         "Archon"
       ],
@@ -1251,7 +1262,7 @@
       "name": "Towering Arrogance",
       "points": 20,
       "detachmentId": "b033-0c01-012e-fcca",
-      "text": "^^**Archon**^^ models only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.",
+      "text": "Archon model only. While the bearer is leading a unit, improve the Leadership and Objective Control characteristics of models in that unit by 1.",
       "effects": {
         "stats": [
           {
@@ -1286,7 +1297,7 @@
       "name": "Pharmacophex",
       "points": 15,
       "detachmentId": "7008-2116-f479-a791",
-      "text": "^^**Succubus**^^ model only. At the start of your Command phase, after selecting which Combat Drugs will be active for your army, roll one D6 and consult the Combat Drugs list. The result rolled applies to the bearer's unit until the start of your next Command phase in addition to any other Combat Drugs that are active for your army. If you randomly select one that is already active for your army, it has no additional effect.",
+      "text": "Succubus model only. At the start of your Command phase, after selecting which Combat Drugs will be active for your army, roll one D6 and consult the Combat Drugs list. The result rolled applies to the bearer's unit until the start of your next Command phase in addition to any other Combat Drugs that are active for your army. If you randomly select one that is already active for your army, it has no additional effect.",
       "keywords": [
         "Succubus"
       ],
@@ -1301,7 +1312,7 @@
       "name": "Chronoshard",
       "points": 15,
       "detachmentId": "7008-2116-f479-a791",
-      "text": "^^** Succubus**^^ model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer's unit have the Fights First ability.",
+      "text": "Succubus model only. Once per battle, at the start of the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer's unit have the Fights First ability.",
       "effects": {
         "sometimesAbilities": [
           {
@@ -1325,7 +1336,7 @@
       "name": "Periapt of Torments",
       "points": 25,
       "detachmentId": "7008-2116-f479-a791",
-      "text": "^^**Succubus**^^ model only. Enemy units cannot use the Fire Overwatch stratagem to shoot at the bearer's unit.",
+      "text": "Succubus model only. Enemy units cannot use the Fire Overwatch Stratagem to shoot at the bearer's unit.",
       "keywords": [
         "Succubus"
       ],
@@ -1340,7 +1351,7 @@
       "name": "Morghenna's Curse",
       "points": 20,
       "detachmentId": "7008-2116-f479-a791",
-      "text": "^^**Succubus**^^ model only. Improve the Armour Penetration and Damage characteristics of the bearer's melee weapons by 1.",
+      "text": "Succubus model only. Improve the Armour Penetration and Damage characteristics of the bearers melee weapons by 1.",
       "effects": {
         "stats": [
           {
@@ -1373,7 +1384,7 @@
       "name": "Hyperstimm Trafficker",
       "points": 20,
       "detachmentId": "7d47-b713-955c-1bf0",
-      "text": "**SUCCUBUS** model only. This unit has +1 **T**.",
+      "text": "SUCCUBUS model only. This unit has +1 **T**.",
       "effects": {
         "stats": [
           {
@@ -1414,7 +1425,7 @@
       "name": "Towering Arrogance",
       "points": 15,
       "detachmentId": "c649-7147-7e69-5db6",
-      "text": "**ARCHON** model only. This unit has:\n- +1 **Ld** and **OC**.",
+      "text": "ARCHON model only. This unit has:\n\n- +1 **Ld** and **OC**.",
       "effects": {
         "stats": [
           {
@@ -1447,7 +1458,7 @@
       "name": "Contempt For Rivals",
       "points": 20,
       "detachmentId": "c649-7147-7e69-5db6",
-      "text": "**ARCHON** model only. This unit’s attacks have **[PRECISION]**.",
+      "text": "ARCHON model only. This unit's attacks have [PRECISION].",
       "effects": {
         "stats": [
           {
@@ -1478,7 +1489,7 @@
       "name": "Gnarlskin Experimentor",
       "points": 20,
       "detachmentId": "1653-ad59-40e0-a08f",
-      "text": "**HAEMONCULUS** model only. Attacks that target this unit with a **S** greater than your unit’s **T** have ‑1 to **wound rolls**.",
+      "text": "HAEMONCULUS model only. Attacks that target this unit with a **S** greater than your unit's **T** have -1 to wound rolls.",
       "effects": {
         "rolls": [
           {
@@ -1503,7 +1514,7 @@
       "name": "Elixir of the Corpse Courts",
       "points": 15,
       "detachmentId": "1653-ad59-40e0-a08f",
-      "text": "**CRONOS/TALOS** unit only. This unit has **5+ InSv**.",
+      "text": "CRONOS/TALOS unit only. This unit has 5+ InSv.",
       "effects": {
         "stats": [
           {
@@ -1525,7 +1536,35 @@
         [
           "Talos"
         ]
+      ],
+      "characterFor": [
+        [
+          "Cronos"
+        ],
+        [
+          "Talos"
+        ]
       ]
+    },
+    {
+      "id": "waha-000011032002",
+      "name": "Prelude Performer",
+      "points": 20,
+      "detachmentId": "7d47-b713-955c-1bf0",
+      "text": "SUCCUBUS model only. This unit has Scouts 8\".",
+      "bearers": [
+        [
+          "Succubus"
+        ]
+      ],
+      "effects": {
+        "abilities": [
+          {
+            "name": "Scouts 8\"",
+            "text": "This unit has Scouts 8\"."
+          }
+        ]
+      }
     }
   ],
   "units": [
@@ -1534,9 +1573,9 @@
       "name": "Archon",
       "role": "Character",
       "keywords": [
-        "Character",
         "Infantry",
         "Kabal",
+        "Character",
         "Aeldari",
         "Archon",
         "Leader"
@@ -1781,24 +1820,24 @@
       ],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following units:\n- **COURT OF THE ARCHON**\n- **HAND OF THE ARCHON**\n- **INCUBI**\n- **KABALITE WARRIORS**"
+          "name": "Hatred Eternal (Pain)",
+          "text": "In your Shooting phase or the Fight phase, when you select this model's unit to shoot or fight, you can spend 1 Pain token to Empower that unit. While that unit is Empowered, each time a model in that unit makes an attack, you can re-roll the Hit roll."
         },
         {
           "name": "Overlord",
-          "text": "Once per battle, at the start of any phase, you can select one friendly ^^**Drukhari**^^ unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked."
+          "text": "Once per battle, at the start of any phase, you can select one friendly Drukhari unit that is Battle-shocked and within 12\" of this model. That unit is no longer Battle-shocked."
         },
         {
-          "name": "Devious Mastermind",
-          "text": "Once per battle round, one model from your army with this ability can use it when its unit is targeted with a stratagem. If it does, reduce the CP cost of that use of that Stratagem by 1CP."
-        },
-        {
-          "name": "Hatred Eternal (Pain)",
-          "text": "In your Shooting or the Fight phase, when you select this model's unit to shoot or fight, you can spend 1 Pain token to Empower that unit. While that unit is Empowered, each time a model in that unit makes an attack, you can re-roll the Hit roll."
+          "name": "Tactical Leader (Once per battle round, per army)",
+          "text": "When you target this unit with a core stratagem, that use is -1 CP."
         },
         {
           "name": "Shadowfield",
-          "text": "While this model has an **InSv**, this unit cannot re‑roll **save rolls**. When this model loses a wound (excluding from **mortal wounds**), this model has no **InSv** until the end of the battle."
+          "text": "While this model has an InSv, this unit cannot re-roll save rolls. When this model loses a wound (excluding from mortal wounds), this model has no **InSv** until the end of the battle."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Hand of the Archon\n- Incubi\n- Kabalite Warriors"
         }
       ],
       "rules": [
@@ -1809,6 +1848,10 @@
         {
           "id": "5e02-2ddc-f55-e6dd",
           "name": "Power from Pain"
+        },
+        {
+          "id": "waha-000011279",
+          "name": "Strategic Commander"
         }
       ],
       "maxInArmy": {
@@ -1818,7 +1861,6 @@
       },
       "leader": {
         "unitIds": [
-          "b221-43a3-8bee-117c",
           "76ab-197c-bd41-181b",
           "1529-793d-481b-82bf",
           "d20b-783-ccf6-b29d"
@@ -2726,9 +2768,10 @@
       "name": "Beastmaster",
       "role": "Character",
       "keywords": [
+        "Character",
         "Aeldari",
-        "Beast",
-        "Character"
+        "Beasts",
+        "Beast"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -2920,12 +2963,12 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Beastmaster",
-          "text": "While this unit contains a Beastmaster model, you can re-roll Charge rolls made for this unit."
-        },
-        {
           "name": "Goaded Savagery (Pain)",
           "text": "In the Fight phase, when you select this unit to fight, you can spend 1 of your Pain tokens to Empower this unit. While this unit is Empowered, if it contains a ^^**Beastmaster**^^ model, each time a ^^**Beast**^^ model in this unit makes a melee attack, you can re-roll the Hit roll and you can re-roll the Wound roll."
+        },
+        {
+          "name": "Beastmaster",
+          "text": "While this unit contains a ^^**Beastmaster**^^ model, you can re-roll Charge rolls made for this unit."
         }
       ],
       "rules": [
@@ -2945,17 +2988,6 @@
       },
       "selfEffects": [
         {
-          "rule": "Beastmaster",
-          "stats": [],
-          "rolls": [
-            {
-              "roll": "charge",
-              "mod": "reroll"
-            }
-          ],
-          "contains": "Beastmaster"
-        },
-        {
           "rule": "Goaded Savagery (Pain)",
           "stats": [],
           "rolls": [
@@ -2973,6 +3005,17 @@
             }
           ],
           "condition": "when chosen: While this unit is Empowered, if it contains a Beastmaster model, each time a Beast model in this unit makes a melee attack, you can re-roll the Hit roll and you can re-roll the Wound roll."
+        },
+        {
+          "rule": "Beastmaster",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "charge",
+              "mod": "reroll"
+            }
+          ],
+          "contains": "Beastmaster"
         }
       ]
     },
@@ -2982,13 +3025,15 @@
       "role": "Mounted",
       "keywords": [
         "Mounted",
-        "Grenades",
-        "Anhrathe",
+        "Aeldari",
         "Corsair Cloud Dancer Band",
-        "Corsairs and Travelling Players",
-        "Aeldari"
+        "Anhrathe",
+        "Grenades",
+        "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
+        "Asuryani",
+        "Ynnari",
         "Drukhari"
       ],
       "character": false,
@@ -3028,18 +3073,18 @@
             "W": "2",
             "Ld": "6+",
             "OC": "2",
-            "base": "60x35.5mm"
+            "base": "32mm flying base"
           },
           "loadout": [
-            "b258-26db-5e44-3ee1",
-            "f75a-8eb9-d2b7-2f22",
-            "9c18-5286-10dd-b001"
+            "waha-000004170-w2",
+            "waha-000004170-w6",
+            "waha-000004170-w5"
           ]
         },
         {
-          "name": "Corsair Cloud Dancer",
-          "min": 0,
-          "max": 7,
+          "name": "Corsair Cloud Dancers",
+          "min": 3,
+          "max": 6,
           "stats": {
             "M": "14\"",
             "T": "4",
@@ -3047,74 +3092,18 @@
             "W": "2",
             "Ld": "6+",
             "OC": "2",
-            "base": "60x35.5mm"
+            "base": "32mm flying base"
           },
           "loadout": [
-            "d12e-f8e0-32b0-2837",
-            "c880-d83b-baf9-de7b",
-            "9c18-5286-10dd-b001"
+            "waha-000004170-w2",
+            "waha-000004170-w6",
+            "waha-000004170-w5"
           ]
         }
       ],
       "weapons": [
         {
-          "id": "b258-26db-5e44-3ee1",
-          "name": "Close combat weapon",
-          "profiles": [
-            {
-              "name": "Close combat weapon",
-              "kind": "melee",
-              "range": "Melee",
-              "A": "2",
-              "skill": "3+",
-              "S": "3",
-              "AP": "0",
-              "D": "1",
-              "keywords": []
-            }
-          ]
-        },
-        {
-          "id": "f75a-8eb9-d2b7-2f22",
-          "name": "Twin shuriken catapult",
-          "profiles": [
-            {
-              "name": "Twin shuriken catapult",
-              "kind": "ranged",
-              "range": "18\"",
-              "A": "2",
-              "skill": "3+",
-              "S": "4",
-              "AP": "-1",
-              "D": "1",
-              "keywords": [
-                "Assault",
-                "Twin-linked"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "36e0-c6fe-fd05-fc98",
-          "name": "Shuriken cannon",
-          "profiles": [
-            {
-              "name": "Shuriken cannon",
-              "kind": "ranged",
-              "range": "24\"",
-              "A": "3",
-              "skill": "3+",
-              "S": "6",
-              "AP": "-1",
-              "D": "2",
-              "keywords": [
-                "Sustained Hits 1"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "c5fc-7500-8453-3230",
+          "id": "waha-000004170-w1",
           "name": "Dark lance",
           "profiles": [
             {
@@ -3131,83 +3120,7 @@
           ]
         },
         {
-          "id": "5bc4-2306-5471-6696",
-          "name": "Dissonance cannon",
-          "profiles": [
-            {
-              "name": "Dissonance cannon",
-              "kind": "ranged",
-              "range": "24\"",
-              "A": "3",
-              "skill": "3+",
-              "S": "6",
-              "AP": "-1",
-              "D": "2",
-              "keywords": [
-                "Devastating Wounds"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "a0ee-c96a-1804-f68b",
-          "name": "Splinter cannon",
-          "profiles": [
-            {
-              "name": "Splinter cannon",
-              "kind": "ranged",
-              "range": "36\"",
-              "A": "3",
-              "skill": "3+",
-              "S": "3",
-              "AP": "-1",
-              "D": "2",
-              "keywords": [
-                "Anti-Infantry 3+",
-                "Sustained Hits 1"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "cd65-2e31-a32c-3b3",
-          "name": "Void sabre",
-          "profiles": [
-            {
-              "name": "Void sabre",
-              "kind": "melee",
-              "range": "Melee",
-              "A": "3",
-              "skill": "3+",
-              "S": "4",
-              "AP": "-2",
-              "D": "1",
-              "keywords": []
-            }
-          ]
-        },
-        {
-          "id": "5e4d-3ba3-c3b2-5f20",
-          "name": "Dissonance pistol",
-          "profiles": [
-            {
-              "name": "Dissonance pistol",
-              "kind": "ranged",
-              "range": "12\"",
-              "A": "1",
-              "skill": "3+",
-              "S": "6",
-              "AP": "-1",
-              "D": "1",
-              "keywords": [
-                "Devastating Wounds",
-                "Pistol"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "9c18-5286-10dd-b001",
+          "id": "waha-000004170-w2",
           "name": "Brace of pistols",
           "profiles": [
             {
@@ -3227,44 +3140,24 @@
           ]
         },
         {
-          "id": "d12e-f8e0-32b0-2837",
-          "name": "Close combat weapon",
+          "id": "waha-000004170-w3",
+          "name": "Void sabre",
           "profiles": [
             {
-              "name": "Close combat weapon",
+              "name": "Void sabre",
               "kind": "melee",
               "range": "Melee",
-              "A": "2",
+              "A": "3",
               "skill": "3+",
-              "S": "3",
-              "AP": "0",
+              "S": "4",
+              "AP": "-2",
               "D": "1",
               "keywords": []
             }
           ]
         },
         {
-          "id": "c880-d83b-baf9-de7b",
-          "name": "Twin shuriken catapult",
-          "profiles": [
-            {
-              "name": "Twin shuriken catapult",
-              "kind": "ranged",
-              "range": "18\"",
-              "A": "2",
-              "skill": "3+",
-              "S": "4",
-              "AP": "-1",
-              "D": "1",
-              "keywords": [
-                "Assault",
-                "Twin-linked"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "8d8e-9df6-3ce5-1fbf",
+          "id": "waha-000004170-w4",
           "name": "Shuriken cannon",
           "profiles": [
             {
@@ -3283,43 +3176,44 @@
           ]
         },
         {
-          "id": "e98-c9ef-8cac-3a5c",
-          "name": "Dark lance",
+          "id": "waha-000004170-w5",
+          "name": "Close combat weapon",
           "profiles": [
             {
-              "name": "Dark lance",
-              "kind": "ranged",
-              "range": "36\"",
-              "A": "1",
+              "name": "Close combat weapon",
+              "kind": "melee",
+              "range": "Melee",
+              "A": "2",
               "skill": "3+",
-              "S": "12",
-              "AP": "-3",
-              "D": "D6+2",
+              "S": "3",
+              "AP": "0",
+              "D": "1",
               "keywords": []
             }
           ]
         },
         {
-          "id": "dbd6-8d90-c999-4889",
-          "name": "Dissonance cannon",
+          "id": "waha-000004170-w6",
+          "name": "Twin shuriken catapult",
           "profiles": [
             {
-              "name": "Dissonance cannon",
+              "name": "Twin shuriken catapult",
               "kind": "ranged",
-              "range": "24\"",
-              "A": "3",
+              "range": "18\"",
+              "A": "2",
               "skill": "3+",
-              "S": "6",
-              "AP": "-1",
-              "D": "2",
+              "S": "4",
+              "AP": "-3",
+              "D": "1",
               "keywords": [
-                "Devastating Wounds"
+                "Assault",
+                "Twin-linked"
               ]
             }
           ]
         },
         {
-          "id": "762d-d3a2-751-c785",
+          "id": "waha-000004170-w7",
           "name": "Splinter cannon",
           "profiles": [
             {
@@ -3337,130 +3231,202 @@
               ]
             }
           ]
+        },
+        {
+          "id": "waha-000004170-w8",
+          "name": "Scatter laser",
+          "profiles": [
+            {
+              "name": "Scatter laser",
+              "kind": "ranged",
+              "range": "36\"",
+              "A": "6",
+              "skill": "3+",
+              "S": "5",
+              "AP": "0",
+              "D": "1",
+              "keywords": []
+            }
+          ]
+        },
+        {
+          "id": "waha-000004170-w9",
+          "name": "Dissonance pistol",
+          "profiles": [
+            {
+              "name": "Dissonance pistol",
+              "kind": "ranged",
+              "range": "12\"",
+              "A": "1",
+              "skill": "3+",
+              "S": "6",
+              "AP": "-1",
+              "D": "1",
+              "keywords": [
+                "Devastating Wounds",
+                "Pistol"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "waha-000004170-w10",
+          "name": "Dissonance cannon",
+          "profiles": [
+            {
+              "name": "Dissonance cannon",
+              "kind": "ranged",
+              "range": "24\"",
+              "A": "3",
+              "skill": "3+",
+              "S": "6",
+              "AP": "-1",
+              "D": "2",
+              "keywords": [
+                "Devastating Wounds"
+              ]
+            }
+          ]
         }
       ],
       "wargear": [
         {
-          "id": "34d9-48b3-99cf-eaa0",
-          "name": "Replace twin shuriken catapult",
+          "id": "waha-000004170-o1-cloud-dancer-felarch",
+          "name": "twin shuriken catapult",
           "model": "Cloud Dancer Felarch",
           "min": 1,
           "max": 1,
-          "defaultChoiceId": "f75a-8eb9-d2b7-2f22",
+          "defaultChoiceId": "waha-000004170-o1-cloud-dancer-felarch-c0",
           "choices": [
             {
-              "id": "f75a-8eb9-d2b7-2f22",
-              "name": "Twin shuriken catapult",
+              "id": "waha-000004170-o1-cloud-dancer-felarch-c0",
+              "name": "twin shuriken catapult",
               "weaponIds": [
-                "f75a-8eb9-d2b7-2f22"
+                "waha-000004170-w6"
               ],
               "points": 0
             },
             {
-              "id": "36e0-c6fe-fd05-fc98",
-              "name": "Shuriken cannon",
+              "id": "waha-000004170-o1-cloud-dancer-felarch-c1",
+              "name": "dark lance",
               "weaponIds": [
-                "36e0-c6fe-fd05-fc98"
+                "waha-000004170-w1"
               ],
               "points": 0
             },
             {
-              "id": "c5fc-7500-8453-3230",
-              "name": "Dark lance",
+              "id": "waha-000004170-o1-cloud-dancer-felarch-c2",
+              "name": "dissonance cannon",
               "weaponIds": [
-                "c5fc-7500-8453-3230"
+                "waha-000004170-w10"
               ],
               "points": 0
             },
             {
-              "id": "5bc4-2306-5471-6696",
-              "name": "Dissonance cannon",
+              "id": "waha-000004170-o1-cloud-dancer-felarch-c3",
+              "name": "scatter laser",
               "weaponIds": [
-                "5bc4-2306-5471-6696"
+                "waha-000004170-w8"
               ],
               "points": 0
             },
             {
-              "id": "a0ee-c96a-1804-f68b",
-              "name": "Splinter cannon",
+              "id": "waha-000004170-o1-cloud-dancer-felarch-c4",
+              "name": "shuriken cannon",
               "weaponIds": [
-                "a0ee-c96a-1804-f68b"
+                "waha-000004170-w4"
+              ],
+              "points": 0
+            },
+            {
+              "id": "waha-000004170-o1-cloud-dancer-felarch-c5",
+              "name": "splinter cannon",
+              "weaponIds": [
+                "waha-000004170-w7"
               ],
               "points": 0
             }
           ]
         },
         {
-          "id": "79ba-9cef-ac09-f121",
-          "name": "Felarch weapon",
+          "id": "waha-000004170-o1-corsair-cloud-dancers",
+          "name": "twin shuriken catapult",
+          "model": "Corsair Cloud Dancers",
+          "min": 1,
+          "max": 1,
+          "defaultChoiceId": "waha-000004170-o1-corsair-cloud-dancers-c0",
+          "choices": [
+            {
+              "id": "waha-000004170-o1-corsair-cloud-dancers-c0",
+              "name": "twin shuriken catapult",
+              "weaponIds": [
+                "waha-000004170-w6"
+              ],
+              "points": 0
+            },
+            {
+              "id": "waha-000004170-o1-corsair-cloud-dancers-c1",
+              "name": "dark lance",
+              "weaponIds": [
+                "waha-000004170-w1"
+              ],
+              "points": 0
+            },
+            {
+              "id": "waha-000004170-o1-corsair-cloud-dancers-c2",
+              "name": "dissonance cannon",
+              "weaponIds": [
+                "waha-000004170-w10"
+              ],
+              "points": 0
+            },
+            {
+              "id": "waha-000004170-o1-corsair-cloud-dancers-c3",
+              "name": "scatter laser",
+              "weaponIds": [
+                "waha-000004170-w8"
+              ],
+              "points": 0
+            },
+            {
+              "id": "waha-000004170-o1-corsair-cloud-dancers-c4",
+              "name": "shuriken cannon",
+              "weaponIds": [
+                "waha-000004170-w4"
+              ],
+              "points": 0
+            },
+            {
+              "id": "waha-000004170-o1-corsair-cloud-dancers-c5",
+              "name": "splinter cannon",
+              "weaponIds": [
+                "waha-000004170-w7"
+              ],
+              "points": 0
+            }
+          ]
+        },
+        {
+          "id": "waha-000004170-o2",
+          "name": "Wargear",
           "model": "Cloud Dancer Felarch",
           "min": 0,
           "max": 1,
           "defaultChoiceId": null,
           "choices": [
             {
-              "id": "cd65-2e31-a32c-3b3",
-              "name": "Void sabre",
+              "id": "waha-000004170-o2-c0",
+              "name": "dissonance pistol",
               "weaponIds": [
-                "cd65-2e31-a32c-3b3"
+                "waha-000004170-w9"
               ],
               "points": 0
             },
             {
-              "id": "5e4d-3ba3-c3b2-5f20",
-              "name": "Dissonance pistol",
+              "id": "waha-000004170-o2-c1",
+              "name": "void sabre",
               "weaponIds": [
-                "5e4d-3ba3-c3b2-5f20"
-              ],
-              "points": 0
-            }
-          ]
-        },
-        {
-          "id": "90c4-781f-c656-ad97",
-          "name": "Replace twin shuriken catapult",
-          "model": "Corsair Cloud Dancer",
-          "min": 1,
-          "max": 1,
-          "defaultChoiceId": "c880-d83b-baf9-de7b",
-          "choices": [
-            {
-              "id": "c880-d83b-baf9-de7b",
-              "name": "Twin shuriken catapult",
-              "weaponIds": [
-                "c880-d83b-baf9-de7b"
-              ],
-              "points": 0
-            },
-            {
-              "id": "8d8e-9df6-3ce5-1fbf",
-              "name": "Shuriken cannon",
-              "weaponIds": [
-                "8d8e-9df6-3ce5-1fbf"
-              ],
-              "points": 0
-            },
-            {
-              "id": "e98-c9ef-8cac-3a5c",
-              "name": "Dark lance",
-              "weaponIds": [
-                "e98-c9ef-8cac-3a5c"
-              ],
-              "points": 0
-            },
-            {
-              "id": "dbd6-8d90-c999-4889",
-              "name": "Dissonance cannon",
-              "weaponIds": [
-                "dbd6-8d90-c999-4889"
-              ],
-              "points": 0
-            },
-            {
-              "id": "762d-d3a2-751-c785",
-              "name": "Splinter cannon",
-              "weaponIds": [
-                "762d-d3a2-751-c785"
+                "waha-000004170-w3"
               ],
               "points": 0
             }
@@ -3470,13 +3436,13 @@
       "abilities": [
         {
           "name": "Reckless Abandon",
-          "text": "You can target this unit with the **Heroic Intervention stratagem**, regardless of any other uses of that **stratagem** this phase. If you do:\n- That use is ‑1 CP.\n- That use does not prevent any uses of that **stratagem** on other units this phase."
+          "text": "You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that **stratagem** this phase. If you do:\n\n- That use is -1 CP.\n- That use does not prevent any uses of that **stratagem** on other units this phase."
         }
       ],
       "rules": [
         {
           "id": "ada6-bac1-ffe0-d6f7",
-          "name": "Scouts"
+          "name": "Scouts 7\""
         }
       ],
       "notWithDetachmentIds": [
@@ -3493,14 +3459,16 @@
       "name": "Corsair Reaver Band",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
-        "Grenades",
-        "Anhrathe",
+        "Aeldari",
         "Corsair Reaver Band",
-        "Corsairs and Travelling Players",
-        "Aeldari"
+        "Anhrathe",
+        "Grenades",
+        "Infantry",
+        "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
+        "Ynnari",
+        "Asuryani",
         "Drukhari"
       ],
       "character": false,
@@ -3900,7 +3868,6 @@
               "D": "2",
               "keywords": [
                 "Anti-Infantry 3+",
-                "Heavy",
                 "Sustained Hits 1"
               ]
             }
@@ -3937,7 +3904,7 @@
             {
               "name": "Dark lance",
               "kind": "ranged",
-              "range": "48\"",
+              "range": "36\"",
               "A": "1",
               "skill": "4+",
               "S": "12",
@@ -4372,11 +4339,11 @@
       "abilities": [
         {
           "name": "Reaver Band",
-          "text": "In your opponent's Movement phase, when an enemy unit ends a Normal, Advance or Fall Back move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to D6\"."
+          "text": "In your opponent's Movement phase, when an enemy unit ends a Normal, Advance or Fall Back move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, it can make a Normal move of up to D6\"."
         },
         {
           "name": "Corsairs",
-          "text": "If a model from your army with the Leader ability can be attached to a ^^Corsair Voidreavers^^ unit, it can be attached to this unit instead."
+          "text": "If a model from your army with the Leader ability can be attached to a Corsair Voidreavers unit, it can be attached to this unit instead."
         }
       ],
       "rules": [],
@@ -4533,23 +4500,33 @@
             "fba8-7910-805b-d4bf"
           ]
         }
-      ]
+      ],
+      "bodyguard": {
+        "leadersOf": [
+          {
+            "unitIds": [
+              "cc68-ad19-7285-7a11"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "662e-14c3-c894-e830",
       "name": "Corsair Skyreavers",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
-        "Aeldari",
-        "Anhrathe",
-        "Jump Pack",
-        "Fly",
+        "Corsair Skyreavers",
         "Grenades",
-        "Corsair Skyreavers"
+        "Fly",
+        "Jump Pack",
+        "Anhrathe",
+        "Aeldari",
+        "Infantry"
       ],
       "factionKeywords": [
-        "Asuryani"
+        "Asuryani",
+        "Ynnari"
       ],
       "character": false,
       "epicHero": false,
@@ -4797,17 +4774,15 @@
           "name": "Corsair blaster",
           "profiles": [
             {
-              "name": "Corsair blaster",
-              "kind": "ranged",
-              "range": "18\"",
-              "A": "1",
+              "name": "Corsair blade",
+              "kind": "melee",
+              "range": "Melee",
+              "A": "3",
               "skill": "3+",
-              "S": "8",
-              "AP": "-4",
-              "D": "D6+1",
-              "keywords": [
-                "Assault"
-              ]
+              "S": "4",
+              "AP": "-2",
+              "D": "1",
+              "keywords": []
             }
           ]
         },
@@ -4934,12 +4909,16 @@
       ],
       "rules": [
         {
+          "id": "7cb5-dd6b-dd87-ad3b",
+          "name": "Deep Strike"
+        },
+        {
           "id": "ada6-bac1-ffe0-d6f7",
           "name": "Scouts 7\""
         },
         {
-          "id": "7cb5-dd6b-dd87-ad3b",
-          "name": "Deep Strike"
+          "id": "waha-000009894",
+          "name": "Battle Focus"
         }
       ],
       "alliedFrom": "Asuryani",
@@ -5032,16 +5011,17 @@
       "role": "Battleline",
       "keywords": [
         "Infantry",
+        "Anhrathe",
         "Battleline",
         "Grenades",
-        "Anhrathe",
-        "Corsair Voidreavers",
         "Aeldari",
+        "Corsair Voidreavers",
         "Ynnari",
         "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
-        "Asuryani"
+        "Asuryani",
+        "Ynnari"
       ],
       "character": false,
       "epicHero": false,
@@ -5501,13 +5481,21 @@
       "abilities": [
         {
           "name": "Reavers of the Void",
-          "text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Hit roll instead."
+          "text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target of that attack is within range of an objective marker, you can re-roll the Hit roll instead."
+        },
+        {
+          "name": "Mistshield",
+          "text": "The bearer has a 4+ invulnerable save."
         }
       ],
       "rules": [
         {
           "id": "ada6-bac1-ffe0-d6f7",
           "name": "Scouts 7\""
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
         }
       ],
       "alliedFrom": "Asuryani",
@@ -5553,7 +5541,7 @@
             {
               "roll": "hit",
               "mod": "reroll",
-              "condition": "If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Hit roll instead."
+              "condition": "If the target of that attack is within range of an objective marker, you can re-roll the Hit roll instead."
             }
           ]
         }
@@ -5564,16 +5552,17 @@
       "name": "Corsair Voidscarred",
       "role": "Infantry",
       "keywords": [
-        "Infantry",
-        "Anhrathe",
         "Corsair Voidscarred",
+        "Anhrathe",
         "Grenades",
         "Aeldari",
+        "Infantry",
         "Ynnari",
         "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
-        "Asuryani"
+        "Asuryani",
+        "Ynnari"
       ],
       "character": false,
       "epicHero": false,
@@ -5600,7 +5589,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5619,7 +5608,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5638,7 +5627,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5658,7 +5647,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5677,7 +5666,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5695,7 +5684,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5714,7 +5703,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5733,7 +5722,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5751,7 +5740,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5769,7 +5758,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -5787,7 +5776,7 @@
             "T": "3",
             "Sv": "4+",
             "W": "1",
-            "Ld": "6+",
+            "Ld": "7+",
             "OC": "1",
             "base": "28.5mm"
           },
@@ -6298,21 +6287,21 @@
       "abilities": [
         {
           "name": "Piratical Raiders",
-          "text": "At the start of the battle, select one unit from your opponent’s army. Each time a model in this unit makes an attack that targets that unit, that attack has the [LETHAL HITS] and [PRECISION] abilities."
+          "text": "At the start of the battle, select one unit from your opponent's army. Weapons equipped by models in this unit have the [LETHAL HITS] and [PRECISION] abilities while targeting that unit."
         },
         {
-          "name": "Channeler stones",
-          "text": "Once per turn, the first time a saving throw is failed for the bearer’s unit, change the Damage characteristic of that attack to 0."
-        },
-        {
-          "name": "Faolchú",
-          "text": "Ranged weapons equipped by models in the bearer’s unit have the **[IGNORES COVER]** ability."
+          "name": "Channeller Stones",
+          "text": "Once per turn, the first time a saving throw is failed for the bearer's unit, change the Damage characteristic of that attack to 0."
         }
       ],
       "rules": [
         {
           "id": "ada6-bac1-ffe0-d6f7",
           "name": "Scouts 7\""
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
         }
       ],
       "alliedFrom": "Asuryani",
@@ -6383,53 +6372,12 @@
           ]
         }
       ],
-      "selfEffects": [
+      "compositionPoints": [
         {
-          "rule": "Piratical Raiders",
-          "stats": [
-            {
-              "on": "ranged",
-              "stat": "keywords",
-              "op": "append",
-              "value": "Lethal Hits",
-              "fromText": true
-            },
-            {
-              "on": "melee",
-              "stat": "keywords",
-              "op": "append",
-              "value": "Lethal Hits",
-              "fromText": true
-            },
-            {
-              "on": "ranged",
-              "stat": "keywords",
-              "op": "append",
-              "value": "Precision",
-              "fromText": true
-            },
-            {
-              "on": "melee",
-              "stat": "keywords",
-              "op": "append",
-              "value": "Precision",
-              "fromText": true
-            }
-          ],
-          "condition": "when chosen: Each time a model in this unit makes an attack that targets that enemy unit, that attack has the [LETHAL HITS] and [PRECISION] abilities."
-        },
-        {
-          "rule": "Faolchú",
-          "stats": [
-            {
-              "on": "ranged",
-              "stat": "keywords",
-              "op": "append",
-              "value": "Ignores Cover",
-              "fromText": true
-            }
-          ],
-          "contains": "Voidscarred with Faolchú"
+          "models": {
+            "Voidscarred w/ pistol and sword": 1
+          },
+          "points": 70
         }
       ]
     },
@@ -6677,16 +6625,16 @@
       "wargear": [],
       "abilities": [
         {
+          "name": "Deadly Retinue (Pain)",
+          "text": "At the start of your Shooting phase or at the start of the Fight phase, you can spend 1 Pain token to Empower this unit. While this unit is Empowered:\n\n- If it contains one or more Lhamaean models, melee weapons equipped by models in this unit have the [LETHAL HITS] ability.\n- If it contains one or more Medusae models, ranged weapons equipped by models in this unit have the [IGNORES COVER] ability.\n- If it contains one or more Sslyth models, each time a melee attack targets this unit, subtract 1 from the Wound roll.\n- If this unit contains one or more Ur-ghul models, this unit has the Fights First ability."
+        },
+        {
           "name": "Court of the Archon",
           "text": "While a ^^**Character**^^ model is leading a unit that contains one or more Lhamaean, Medusae, Sslyth and/or Ur-ghul models, that ^^**Character**^^ model has the Feel No Pain 4+ ability."
         },
         {
-          "name": "Deadly Retinue (Pain)",
-          "text": "At the start of your Shooting phase or at the start of the Fight phase, you can spend 1 Pain token to Empower this unit. While this unit is Empowered:\n■ If it contains one or more Lhamaean models, melee weapons equipped by models in this unit have the ^^**[LETHAL HITS]**^^ ability.\n■ If it contains one or more Medusae models, ranged weapons equipped by models in this unit have the ^^**[IGNORES COVER]**^^ ability.\n■ If it contains one or more Sslyth models, each time a melee attack targets this unit, subtract 1 from the Wound roll.\n■ If this unit contains one or more Ur-ghul models, this unit has the Fights First ability."
-        },
-        {
-          "name": "Court of the Archon [Legends]",
-          "text": "This unit can be led by an ^^**Archon**^^. Alternatively, in the Declare Battle Formations step, this unit can join one ^^**Kabalite Warriors**^^ or ^^**Hand of the Archon**^^ unit from your army that is being led by an ^^**Archon**^^ (a unit cannot have more than one ^^**Court of the Archon**^^ unit joined to it). If it does, until the end of the battle, every model in this unit counts as part of that ^^**Kabalite Warriors**^^ or ^^**Hand of the Archon**^^ unit, and its Starting Strength is increased accordingly."
+          "name": "Court Of The Archon",
+          "text": "This unit can be led by an Archon. Alternatively, in the Declare Battle Formations step, this unit can join one Kabalite Warriors or Hand of the Archon unit from your army that is being led by an ^^**Archon**^^ (a unit cannot have more than one ^^**Court Of The Archon**^^ unit joined to it). If it does, until the end of the battle, every model in this unit counts as part of that ^^**Kabalite Warriors**^^ or ^^**Hand Of The Archon**^^ unit, and its Starting Strength is increased accordingly."
         }
       ],
       "rules": [
@@ -6759,11 +6707,11 @@
       "name": "Cronos",
       "role": "Monster",
       "keywords": [
-        "Cronos",
-        "Aeldari",
         "Haemonculus Covens",
+        "Fly",
         "Monster",
-        "Fly"
+        "Aeldari",
+        "Cronos"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -6887,12 +6835,12 @@
       ],
       "abilities": [
         {
-          "name": "Pain Engine (Aura)",
-          "text": "Each time you spend 1 Pain token to Empower a friendly unit within 9\" of this unit, roll one D6, adding 1 to the result if one or more models in this unit are not equipped with a spirit vortex: on a 5+, you gain 1 Pain token.\n\n\n**Designer's Note:** Pain tokens you spend for reasons other than Empowering a unit do not trigger this ability."
-        },
-        {
           "name": "Pain Parasite (Pain)",
           "text": "In your Shooting phase or the Fight phase, when you select this unit to shoot or fight, you can spend 1 Pain token to Empower this unit. While Empowered, each time this unit shoots or fights, after it has resolved its attacks, if one or more enemy models were destroyed as a result of those attacks, one model in this unit regains up to 3 lost wounds (if all models in this unit have their starting number of wounds and this unit is below its Starting Strength, 1 model is returned to this unit with 3 wounds remaining)."
+        },
+        {
+          "name": "Pain Engine (Aura)",
+          "text": "Each time you spend 1 Pain token to Empower a friendly unit within 9\" of this unit, roll one D6, adding 1 to the result if one or more models in this unit are not equipped with a spirit vortex: on a 5+, you gain 1 Pain token.\n\n**Designer's Note:** Pain tokens you spend for reasons other than Empowering a unit do not trigger this ability."
         }
       ],
       "rules": [
@@ -6920,14 +6868,15 @@
       "name": "Death Jester",
       "role": "Character",
       "keywords": [
-        "Character",
         "Infantry",
+        "Character",
+        "Aeldari",
         "Death Jester",
         "Harlequin Allies",
-        "Aeldari",
         "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
+        "Drukhari",
         "Harlequins"
       ],
       "character": true,
@@ -7007,11 +6956,11 @@
       "abilities": [
         {
           "name": "Death is Not Enough",
-          "text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding Monsters and Vehicles) hit by one or more of those attacks. That enemy unit must take a Battle-shock test. If one or more of those attacks destroyed a model in that enemy unit, subtract 1 from that test."
+          "text": "In your Shooting phase, after this model has shot, select one enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles**^^) hit by one or more of those attacks. That enemy unit must take a Battle-shock test. If one or more of those attacks destroyed a model in that enemy unit, subtract 1 from that test."
         },
         {
           "name": "Cruel Amusement",
-          "text": "In your Shooting phase, each time this model is selected to shoot, select one of the abilities below. Until the end of the phase, this model’s Shrieker Cannon has that ability:\n■ [IGNORES COVER]\n■ [PRECISION]\n■ [SUSTAINED HITS 3]"
+          "text": "In your Shooting phase, each time this model is selected to shoot, select one of the abilities below. Until the end of the phase, this model's shrieker cannon has that ability.\n\n- [IGNORES COVER]\n- [PRECISION]\n- [SUSTAINED HITS 3]"
         },
         {
           "name": "Flip Belt",
@@ -7026,6 +6975,14 @@
         {
           "id": "a8a0-8fe7-898-e0f3",
           "name": "Lone Operative"
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
+        },
+        {
+          "id": "waha-000009896",
+          "name": "Disparate Paths"
         }
       ],
       "maxInArmy": {
@@ -7039,11 +6996,11 @@
       "name": "Drazhar",
       "role": "Epic Hero",
       "keywords": [
-        "Epic Hero",
         "Drazhar",
         "Aeldari",
         "Infantry",
         "Character",
+        "Epic Hero",
         "Blades for Hire",
         "Leader"
       ],
@@ -7117,20 +7074,20 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following unit:\n■ Incubi"
-        },
-        {
           "name": "Master of Blades (Pain)",
           "text": "In the Fight phase, when you select this model's unit to fight, you can spend 1 Pain token to Empower that unit. While that unit is Empowered, each time a model in that unit makes a melee attack, add 1 to the Wound roll."
         },
         {
           "name": "Onslaught",
-          "text": "While this model is leading a unit, each time a model in that unit makes a Pile-In or Consolidation move, it can move up to 6\" instead of up to 3\"."
+          "text": "While this model is leading a unit, each time a model in that unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\"."
         },
         {
           "name": "Silent Executioner",
-          "text": "Each time this model make an attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll. If that target is Below Half-Strength, you can re-roll the Wound roll as well."
+          "text": "Each time this model makes an attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll. If that target is Below Half-strength, you can re-roll the Wound roll as well."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Incubi"
         }
       ],
       "rules": [
@@ -7161,7 +7118,7 @@
             {
               "roll": "hit",
               "mod": "reroll",
-              "condition": "Each time this model make an attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll."
+              "condition": "Each time this model makes an attack that targets a unit that is below its Starting Strength, you can re-roll the Hit roll."
             }
           ],
           "onlyModel": true
@@ -7173,7 +7130,7 @@
             {
               "roll": "wound",
               "mod": "reroll",
-              "condition": "If that target is Below Half-Strength, you can re-roll the Wound roll as well."
+              "condition": "If that target is Below Half-strength, you can re-roll the Wound roll as well."
             }
           ]
         }
@@ -7992,9 +7949,9 @@
       "role": "Infantry",
       "keywords": [
         "Grotesques",
-        "Aeldari",
         "Haemonculus Covens",
-        "Infantry"
+        "Infantry",
+        "Aeldari"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -8117,16 +8074,16 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Monstrous Hulks",
-          "text": "This unit cannot embark within a ^^**Venom**^^, but it can embark within other ^^**Drukhari Transports**^^; when doing so, each ^^**Grotesque**^^ model takes up the space of 3 models."
-        },
-        {
           "name": "Macro-steroids (Pain)",
-          "text": "In the Fight phase, when you select this unit to fight, you can spend 1 of your Pain tokens to Empower this unit. While Empowered, melee weapons equipped by models in this unit have a Strength characteristic of 8 and the ^^**[LETHAL HITS]**^^ ability."
+          "text": "In the Fight phase, when you select this unit to fight, you can spend 1 of your Pain tokens to Empower this unit. While Empowered, melee weapons equipped by models in this unit have a Strength characteristic of 8 and the [LETHAL HITS] ability."
         },
         {
           "name": "Monstrous Charge",
-          "text": "Each time this unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in this unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers D3 mortal wounds."
+          "text": "Each time this unit ends a Charge move, select one enemy unit within Engagement Range of it, then roll one D6 for each model in this unit that is within Engagement Range of that enemy unit: for each 4+, that enemy unit suffers D3 mortal wounds."
+        },
+        {
+          "name": "Monstrous Hulks",
+          "text": "This unit cannot embark within a Venom, but it can embark within other Drukhari Transports; when doing so, each Grotesque model takes up the space of 3 models."
         }
       ],
       "rules": [
@@ -8172,11 +8129,11 @@
       "name": "Haemonculus",
       "role": "Character",
       "keywords": [
-        "Haemonculus",
         "Haemonculus Covens",
+        "Infantry",
+        "Haemonculus",
         "Aeldari",
         "Character",
-        "Infantry",
         "Leader"
       ],
       "factionKeywords": [
@@ -8259,30 +8216,30 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following unit:\n■ Wracks"
+          "name": "Fleshcraft (Pain)",
+          "text": "In your Command phase, you can spend 1 Pain token to Empower this model's unit. Each time you do, you can return up to D3+1 destroyed Bodyguard models to that unit."
         },
         {
           "name": "Fear Incarnate (Aura)",
-          "text": "While an enemy unit is within 6\" of this model, worsen the Leadership characteristic of models in that unit by 1. In addition, in the Battle-shock step of your opponent's Command phase, if such an enemy unit is below its Starting Strength, it must take a Battle-shock test."
+          "text": "While an enemy unit is within 6\" of this model, worsen the Leadership characteristic of models in that unit by 1. In addition, in the Battle-shock step of your opponent's Command phase, if such an enemy unit is below its Starting Strength, it must take a Battle-shock test."
         },
         {
           "name": "Pain Adept",
           "text": "In your Command phase, if one or more models from your army with this ability are on the battlefield, roll one D6: on a 4+, you gain 1 Pain token."
         },
         {
-          "name": "Fleshcraft (Pain)",
-          "text": "In your Command phase, you can spend 1 Pain token to Empower this model's unit. Each time you do, you can return up to D3+1 destroyed Bodyguard models to that unit."
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Wracks"
         }
       ],
       "rules": [
         {
-          "id": "b4dd-3e1f-41cb-218f",
-          "name": "Leader"
-        },
-        {
           "id": "9bf4-280f-bbe2-6fbb",
           "name": "Feel No Pain 5+"
+        },
+        {
+          "id": "b4dd-3e1f-41cb-218f",
+          "name": "Leader"
         },
         {
           "id": "5e02-2ddc-f55-e6dd",
@@ -8307,9 +8264,9 @@
       "keywords": [
         "Infantry",
         "Kabal",
-        "Aeldari",
+        "Hand of the Archon",
         "Grenades",
-        "Hand of the Archon"
+        "Aeldari"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -9030,7 +8987,7 @@
       "abilities": [
         {
           "name": "Assassins' Poisons (Pain)",
-          "text": "In your Shooting phase or the Fight phase, when you select this unit to shoot or fight, you can spend 1 Pain token to Empower this unit. While Empowered, weapons equipped by models in this unit (excluding blast pistols, blasters and dark lances) have the ^^**[Lethal Hits]**^^ and ^^**[Precision]**^^ abilities."
+          "text": "In your Shooting phase or the Fight phase, when you select this unit to shoot or fight, you can spend 1 Pain token to Empower this unit. While Empowered, weapons equipped by models in this unit (excluding blast pistols, blasters and dark lances) have the [LETHAL HITS] and [PRECISION] abilities."
         },
         {
           "name": "Archon's Will",
@@ -9039,28 +8996,16 @@
         {
           "name": "Archon's Retinue",
           "text": "If this unit has a Leader unit attached to it during the Declare Battle Formations step, that Leader unit gains the Scouts 7\" ability."
-        },
-        {
-          "name": "Stimm-needler",
-          "text": "Once per turn, the first time a saving throw is failed for a model in the bearer's unit, change the Damage characteristic of that attack to 0."
         }
       ],
       "rules": [
         {
-          "id": "5e02-2ddc-f55-e6dd",
-          "name": "Power from Pain"
-        },
-        {
-          "id": "6a04-6476-b45b-aef8",
+          "id": "ada6-bac1-ffe0-d6f7",
           "name": "Scouts 7\""
         },
         {
-          "id": "4111-82e3-9444-e942",
-          "name": "Anti"
-        },
-        {
-          "id": "8bf7-8812-923d-29e4",
-          "name": "Pistol"
+          "id": "5e02-2ddc-f55-e6dd",
+          "name": "Power from Pain"
         }
       ],
       "maxInArmy": {
@@ -9101,7 +9046,7 @@
               "fromText": true
             }
           ],
-          "condition": "when chosen: While Empowered, weapons equipped by models in this unit (excluding blast pistols, blasters and dark lances) have the [Lethal Hits] and [Precision] abilities."
+          "condition": "when chosen: While Empowered, weapons equipped by models in this unit (excluding blast pistols, blasters and dark lances) have the [LETHAL HITS] and [PRECISION] abilities."
         },
         {
           "rule": "Archon's Will",
@@ -9123,11 +9068,11 @@
       "name": "Hellions",
       "role": "Mounted",
       "keywords": [
-        "Hellions",
-        "Aeldari",
-        "Wych Cult",
+        "Fly",
         "Mounted",
-        "Fly"
+        "Hellions",
+        "Wych Cult",
+        "Aeldari"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -9470,17 +9415,17 @@
         },
         {
           "name": "Skyboard Evasion",
-          "text": "In your opponent's Movement phase, if an enemy unit ends a move within 8” of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6”."
+          "text": "In your opponent's Movement phase, if an enemy unit ends a move within 8\" of this unit, if this unit is not within Engagement Range of one or more enemy units, this unit can make a Normal move of up to D6\"."
         }
       ],
       "rules": [
         {
-          "id": "5e02-2ddc-f55-e6dd",
-          "name": "Power from Pain"
-        },
-        {
           "id": "7cb5-dd6b-dd87-ad3b",
           "name": "Deep Strike"
+        },
+        {
+          "id": "5e02-2ddc-f55-e6dd",
+          "name": "Power from Pain"
         }
       ],
       "maxInArmy": {
@@ -9522,10 +9467,10 @@
       "name": "Incubi",
       "role": "Infantry",
       "keywords": [
-        "Incubi",
-        "Aeldari",
         "Infantry",
-        "Blades for Hire"
+        "Aeldari",
+        "Blades for Hire",
+        "Incubi"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -9701,12 +9646,12 @@
       ],
       "abilities": [
         {
-          "name": "Tormentors",
-          "text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units with this ability must take a Battle-shock test. Each time a model in this unit makes a melee attack that targets a Battle-shocked unit, add 1 to the Hit roll."
+          "name": "Decapitating Strikes (Pain)",
+          "text": "In the Fight phase, when you select this unit to fight, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit makes a melee attack that targets an ^^**Infantry**^^ unit, that attack has the [DEVASTATING WOUNDS] ability."
         },
         {
-          "name": "Decapitating Strikes (Pain)",
-          "text": "In the Fight phase, when you select this unit to fight, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit makes a melee attack that targets an ^^**Infantry**^^ unit, that attack has the ^^**[Devastating Wounds]**^^ ability."
+          "name": "Tormentors",
+          "text": "At the start of the Fight phase, each enemy unit within Engagement Range of one or more units with this ability must take a Battle-shock test. Each time a model in this unit makes a melee attack that targets a Battle-shocked unit, add 1 to the Hit roll."
         }
       ],
       "rules": [
@@ -9743,18 +9688,6 @@
       ],
       "selfEffects": [
         {
-          "rule": "Tormentors",
-          "stats": [],
-          "rolls": [
-            {
-              "roll": "hit",
-              "mod": 1,
-              "kind": "melee",
-              "condition": "Each time a model in this unit makes a melee attack that targets a Battle-shocked unit, add 1 to the Hit roll."
-            }
-          ]
-        },
-        {
           "rule": "Decapitating Strikes (Pain)",
           "stats": [
             {
@@ -9765,7 +9698,19 @@
               "fromText": true
             }
           ],
-          "condition": "when chosen: While Empowered, each time a model in this unit makes a melee attack that targets an Infantry unit, that attack has the [Devastating Wounds] ability."
+          "condition": "when chosen: While Empowered, each time a model in this unit makes a melee attack that targets an Infantry unit, that attack has the [DEVASTATING WOUNDS] ability."
+        },
+        {
+          "rule": "Tormentors",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": 1,
+              "kind": "melee",
+              "condition": "Each time a model in this unit makes a melee attack that targets a Battle-shocked unit, add 1 to the Hit roll."
+            }
+          ]
         }
       ]
     },
@@ -9776,8 +9721,8 @@
       "keywords": [
         "Kabalite Warriors",
         "Aeldari",
-        "Kabal",
         "Battleline",
+        "Kabal",
         "Infantry"
       ],
       "factionKeywords": [
@@ -10330,12 +10275,12 @@
       ],
       "abilities": [
         {
-          "name": "Cruel Enforcers",
-          "text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under you control, until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase."
-        },
-        {
           "name": "Sadistic Raiders (Pain)",
           "text": "In your Shooting phase or the Fight phase, when you select this unit to shoot or fight, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit makes an attack, re-roll a Wound roll of 1. If the target is within range of an objective marker, you can re-roll the Wound roll instead."
+        },
+        {
+          "name": "Cruel Enforcers",
+          "text": "At the end of your Command phase, if this unit is within range of an objective marker you control, that objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase."
         }
       ],
       "rules": [
@@ -10380,13 +10325,13 @@
       "name": "Kharseth",
       "role": "Epic Hero",
       "keywords": [
-        "Infantry",
-        "Aeldari",
-        "Character",
+        "Kharseth",
         "Epic Hero",
         "Psyker",
         "Anhrathe",
-        "Kharseth",
+        "Character",
+        "Aeldari",
+        "Infantry",
         "Leader"
       ],
       "factionKeywords": [
@@ -10471,26 +10416,30 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following units:\n- **CORSAIR REAVER BAND**\n- **CORSAIR VOIDREAVERS**\n- **CORSAIR VOIDSCARRED**"
-        },
-        {
           "name": "Aethersense (Psychic)",
           "text": "Enemy units that are set up on the battlefield from Reserves cannot be set up within 12\" of this model."
         },
         {
           "name": "Fury of the Void (Psychic)",
-          "text": "In your Shooting phase, after this model’s unit has shot, select one enemy unit hit by one or more attacks made with this model’s Dread of the Deep Void. Until the end of the turn, that unit is riven. Each time an ^^**Aeldari**^^ model from your army makes an attack that targets a riven unit, add 1 to the Strength characteristic of that attack."
+          "text": "In your Shooting phase, after this model's unit has shot, select one enemy unit hit by one or more attacks made with this model's Dread of the Deep Void. Until the end of the turn, that unit is riven. Each time an ^^**Aeldari**^^ model from your army makes an attack that targets a riven unit, add 1 to the Strength characteristic of that attack."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Corsair Voidreavers\n- Corsair Voidscarred\n- Corsair Reaver Band"
         }
       ],
       "rules": [
+        {
+          "id": "b4dd-3e1f-41cb-218f",
+          "name": "Leader"
+        },
         {
           "id": "ada6-bac1-ffe0-d6f7",
           "name": "Scouts 7\""
         },
         {
-          "id": "b4dd-3e1f-41cb-218f",
-          "name": "Leader"
+          "id": "waha-000009894",
+          "name": "Battle Focus"
         }
       ],
       "alliedFrom": "Asuryani",
@@ -10504,9 +10453,9 @@
       },
       "leader": {
         "unitIds": [
-          "758b-bfd2-96ed-52b",
           "cc68-ad19-7285-7a11",
-          "cbb7-6669-a014-36fe"
+          "cbb7-6669-a014-36fe",
+          "758b-bfd2-96ed-52b"
         ]
       }
     },
@@ -10515,12 +10464,12 @@
       "name": "Lady Malys",
       "role": "Epic Hero",
       "keywords": [
-        "Infantry",
-        "Kabal",
-        "Character",
-        "Aeldari",
         "Archon",
         "Epic Hero",
+        "Aeldari",
+        "Character",
+        "Kabal",
+        "Infantry",
         "Lady Malys",
         "Leader"
       ],
@@ -10539,7 +10488,7 @@
       ],
       "models": [
         {
-          "name": "Lady Malys",
+          "name": "Lady Malys – Epic Hero",
           "min": 1,
           "max": 1,
           "stats": {
@@ -10553,14 +10502,15 @@
             "base": "32mm"
           },
           "loadout": [
-            "0734-058c-042f-bbae"
+            "waha-000004155-w1",
+            "waha-000004155-w2"
           ]
         }
       ],
       "weapons": [
         {
-          "id": "0734-058c-042f-bbae",
-          "name": "Melee Weapons",
+          "id": "waha-000004155-w1",
+          "name": "Lady's Blade",
           "profiles": [
             {
               "name": "Lady's Blade",
@@ -10575,7 +10525,13 @@
                 "Devastating Wounds",
                 "Hazardous"
               ]
-            },
+            }
+          ]
+        },
+        {
+          "id": "waha-000004155-w2",
+          "name": "Razor fan",
+          "profiles": [
             {
               "name": "Razor fan",
               "kind": "melee",
@@ -10595,23 +10551,27 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following units:\n■ Hand of the Archon\n■ Incubi\n■ Kabalite Warriors"
-        },
-        {
           "name": "Archon of the Poisoned Tongue (Pain)",
-          "text": "In your Shooting phase or the Fight phase, when you select this model's unit to shoot or fight, you can spend 1 Pain token to Empower that unit. If you do, select one of the following abilities: **^^[Sustained Hits 1]; [Lethal Hits]^^**. Until the end of the phase, while that unit is Empowered, weapons equipped by models in that unit have that selected ability."
+          "text": "In your Shooting phase or the Fight phase, when you select this model's\nunit to shoot or fight, you can spend 1 Pain token to Empower that unit. If you do, select one of the following abilities: [SUSTAINED HITS 1]; [LETHAL HITS]. Until the end of the phase, while that unit is Empowered, weapons equipped by models in that unit have that selected ability."
         },
         {
           "name": "Precognisant",
-          "text": "If you army includes this model, after both players have deployed their armies, select up to three ^^**Drukhari**^^ units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves."
+          "text": "If your army includes this model, after both players have deployed their armies, select up to three Drukhari units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves if you wish, regardless of how many units are already in Strategic Reserves."
         },
         {
-          "name": "Mind Like a Steel Trap",
-          "text": "Once per turn, when your opponent targets a unit from their army within 12” of this model with a **stratagem**, you can use this ability. If you do increase the CP cost of that use of that **stratagem** by 1CP."
+          "name": "Mind Like a Steel Trap (Aura)",
+          "text": "Once per turn, when your opponent targets a unit from their army within 12\" of this model with a stratagem, you can use this ability. If you do increase the CP cost of that use of that **stratagem** by 1CP."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Hand of the Archon\n- Incubi\n- Kabalite Warriors"
         }
       ],
       "rules": [
+        {
+          "id": "9bf4-280f-bbe2-6fbb",
+          "name": "Feel No Pain 5+"
+        },
         {
           "id": "b4dd-3e1f-41cb-218f",
           "name": "Leader"
@@ -10621,8 +10581,8 @@
           "name": "Power from Pain"
         },
         {
-          "id": "5e10-6d62-2624-80a8",
-          "name": "Feel No Pain 5+"
+          "id": "waha-000011279",
+          "name": "Strategic Commander"
         }
       ],
       "maxInArmy": {
@@ -10652,12 +10612,12 @@
       "role": "Epic Hero",
       "keywords": [
         "Lelith Hesperax",
-        "Aeldari",
-        "Wych Cult",
         "Succubus",
-        "Epic Hero",
-        "Character",
         "Infantry",
+        "Wych Cult",
+        "Character",
+        "Epic Hero",
+        "Aeldari",
         "Leader"
       ],
       "factionKeywords": [
@@ -10719,20 +10679,20 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following unit:\n■ Wyches"
-        },
-        {
           "name": "Brides of Death (Pain)",
-          "text": "In the Fight phase, when you select this model's unit to fight, you can spend 1 Pain token to Empower that unit. While that unit is Empowered, each time a model in that unit makes a melee attack, improve the Strength and Armour Penetration characteristics of that attack by 1."
-        },
-        {
-          "name": "Thrilling Spectacle",
-          "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, this model has a 3+ invulnerable save and change the Attacks characteristic of melee weapons equipped by this model to 12."
+          "text": "In the Fight phase, when you select this model's unit to fight, you can spend 1 Pain token to Empower that unit. While that unit is Empowered, each time a model in that unit makes a melee attack, improve the Strength and Armour Penetration characteristics of that attack by 1."
         },
         {
           "name": "Blur of Blades",
           "text": "While this model is leading a unit, models in that unit have the Fights First ability."
+        },
+        {
+          "name": "Thrilling Spectacle",
+          "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, this model has a 3+ invulnerable save and change the Attacks characteristic of melee weapons equipped by this model to 12."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Wyches"
         }
       ],
       "rules": [
@@ -10789,10 +10749,10 @@
       "name": "Mandrakes",
       "role": "Infantry",
       "keywords": [
-        "Mandrakes",
         "Aeldari",
-        "Infantry",
-        "Blades for Hire"
+        "Blades for Hire",
+        "Mandrakes",
+        "Infantry"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -10938,7 +10898,7 @@
       "abilities": [
         {
           "name": "Fade Away (Pain)",
-          "text": "At the end of your opponent’s Fight phase, if this unit is not within Engagement Range of one or more enemy units, you can spend 1 Pain token to Empower this unit. Each time you do, remove this unit from the battlefield and place it into Strategic Reserves."
+          "text": "At the end of your opponent's Fight phase, if this unit is not within Engagement Range of one or more enemy units, you can spend 1 Pain token to Empower this unit. Each time you do, remove this unit from the battlefield and place it into Strategic Reserves."
         },
         {
           "name": "Shade Weavers",
@@ -10946,6 +10906,10 @@
         }
       ],
       "rules": [
+        {
+          "id": "7cb5-dd6b-dd87-ad3b",
+          "name": "Deep Strike"
+        },
         {
           "id": "c05d-f4c3-f091-4938",
           "name": "Infiltrators"
@@ -10957,10 +10921,6 @@
         {
           "id": "5e02-2ddc-f55-e6dd",
           "name": "Power from Pain"
-        },
-        {
-          "id": "7cb5-dd6b-dd87-ad3b",
-          "name": "Deep Strike"
         }
       ],
       "maxInArmy": {
@@ -10981,11 +10941,11 @@
       "role": "Epic Hero",
       "keywords": [
         "Prince Yriel",
-        "Infantry",
+        "Aeldari",
         "Character",
         "Epic Hero",
-        "Aeldari",
         "Anhrathe",
+        "Infantry",
         "Leader"
       ],
       "factionKeywords": [
@@ -11087,16 +11047,16 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following units:\n- **CORSAIR REAVER BAND**\n- **CORSAIR VOIDREAVERS**\n- **CORSAIR VOIDSCARRED**"
-        },
-        {
           "name": "Piratical Hero",
-          "text": "While this model is leading a unit, each time a model in that unit makes an attack, that attack has the ^^**[Sustained Hits 1]**^^ ability and add 1 to the Hit roll."
+          "text": "While this model is leading a unit, each time a model in that unit makes an attack, that attack has the [SUSTAINED HITS 1] ability and add 1 to the Hit roll."
         },
         {
           "name": "Prince of Corsairs",
-          "text": "After both players have deployed their armies, if this model is on the battlefield (or any ^^**Transport**^^ it is embarked within is on the battlefield), select up to three ^^**Aeldari**^^ units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves, regardless of how many units are already in Strategic Reserves."
+          "text": "After both players have deployed their armies, if this unit is on the battlefield (or any Transport it is embarked within is on the battlefield), select up to three ^^**Aeldari**^^ units from your army and redeploy them. When doing so, you can set those units up in Strategic Reserves, regardless of how many units are already in Strategic Reserves."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Corsair Voidscarred\n- Corsair Reaver Band\n- Corsair Voidreavers"
         }
       ],
       "rules": [
@@ -11107,6 +11067,14 @@
         {
           "id": "ada6-bac1-ffe0-d6f7",
           "name": "Scouts 7\""
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
+        },
+        {
+          "id": "waha-000011279",
+          "name": "Strategic Commander"
         }
       ],
       "alliedFrom": "Asuryani",
@@ -11120,9 +11088,9 @@
       },
       "leader": {
         "unitIds": [
+          "cbb7-6669-a014-36fe",
           "758b-bfd2-96ed-52b",
-          "cc68-ad19-7285-7a11",
-          "cbb7-6669-a014-36fe"
+          "cc68-ad19-7285-7a11"
         ]
       },
       "leading": {
@@ -11150,7 +11118,7 @@
                 "fromText": true
               }
             ],
-            "condition": "While this model is leading a unit, each time a model in that unit makes an attack, that attack has the [Sustained Hits 1] ability and add 1 to the Hit roll."
+            "condition": "While this model is leading a unit, each time a model in that unit makes an attack, that attack has the [SUSTAINED HITS 1] ability and add 1 to the Hit roll."
           }
         ]
       }
@@ -11160,13 +11128,13 @@
       "name": "Raider",
       "role": "Dedicated Transport",
       "keywords": [
-        "Raider",
-        "Aeldari",
-        "Dedicated Transport",
+        "Frame",
         "Fly",
-        "Vehicle",
+        "Dedicated Transport",
         "Transport",
-        "Frame"
+        "Vehicle",
+        "Raider",
+        "Aeldari"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -11286,11 +11254,15 @@
       "abilities": [
         {
           "name": "Splinter Racks (Pain)",
-          "text": "In your Shooting phase, when you select this model to shoot, you can spend 1 Pain token to Empower this model. While Empowered, if one or more units are embarked within this model, each time this model makes an attack with a ranged weapon that has the ^^**Anti**^^ ability, you can re-roll the Hit roll."
+          "text": "In your Shooting phase, when you select this model to shoot, you can spend 1 Pain token to Empower this model. While Empowered, if one or more units are embarked within this model, each time this model makes an attack with a ranged weapon that has the [ANTI] ability, you can re-roll the Hit roll."
         },
         {
           "name": "Vanguard of the Dark City",
-          "text": "At the start of your Command phase, select one of the abilities in the Vanguard of the Dark City section for this model. Until the start of your next Command phase, this model has that ability."
+          "text": "At the start of your Command phase, select one of the abilities in the Vanguard of the Dark City section (see above) for this model. Until the start of your next Command phase, this model has that ability."
+        },
+        {
+          "name": "Transport",
+          "text": "This model has a transport capacity of 11 Drukhari Infantry models (excluding Jump Pack models)."
         }
       ],
       "rules": [
@@ -11299,12 +11271,12 @@
           "name": "Deadly Demise D3"
         },
         {
-          "id": "13b2-6518-dab3-7ea1",
-          "name": "Firing Deck 11"
-        },
-        {
           "id": "7cb5-dd6b-dd87-ad3b",
           "name": "Deep Strike"
+        },
+        {
+          "id": "13b2-6518-dab3-7ea1",
+          "name": "Firing Deck 11"
         },
         {
           "id": "5e02-2ddc-f55-e6dd",
@@ -11325,61 +11297,46 @@
       "extras": [
         {
           "type": "Vanguard of the Dark City",
-          "name": "Aethersails",
-          "text": "While one or more ^^**Drukhari**^^ units are embarked within this model, you can re-roll Advance and Charge rolls made for this model."
-        },
-        {
-          "type": "Transport",
-          "name": "Raider",
-          "text": "This model has a transport capacity of 11 ^^**Drukhari Infantry **^^ models (excluding ^^**Jump Pack**^^ models)."
-        },
-        {
-          "type": "Vanguard of the Dark City",
           "name": "Masters of the Shadowed Sky",
-          "text": "At the end of your Command phase, if this model is within range of an objective marker you control, and if one or more ^^**Kabalite Warriors**^^ units are embarked within it, that objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase."
+          "text": "At the end of your Command phase, if this model is within range of an objective marker you control, and if one or more Kabalite Warriors units are embarked within it, that objective marker remains under your control until your opponent's Level of Control over that objective marker is greater than yours at the end of a phase."
         },
         {
           "type": "Vanguard of the Dark City",
           "name": "Speed of the Kill",
-          "text": "Each time a ^^**Wyches**^^ unit disembarks from this model (excluding Emergency Disembarkations), models in that ^^**Wyches**^^ unit must be setup wholly within 6\" of this model."
+          "text": "Each time a Wyches unit disembarks from this model (excluding Emergency Disembarkations), models in that ^^**Wyches**^^ unit must be set up wholly within 6\" of this model."
         },
         {
           "type": "Vanguard of the Dark City",
           "name": "Visions of Butchery",
-          "text": "While one or more ^^**Wracks**^^ units are embarked within this model, for each ^^**Wracks**^^ model embarked within this model, add 1 to the Attacks characteristic of this model's Bladevanes and chainsnares."
+          "text": "While one or more Wracks units are embarked within this model, for each ^^**Wracks**^^ model embarked within this model, add 1 to the Attacks characteristic of this model's bladevanes and chainsnares."
+        },
+        {
+          "type": "Vanguard of the Dark City",
+          "name": "Aethersails",
+          "text": "While one or more Drukhari units are embarked within this model, you can re-roll Advance and Charge rolls made for this model."
         }
       ],
       "selfEffects": [
         {
           "rule": "Splinter Racks (Pain)",
-          "stats": [],
+          "stats": [
+            {
+              "on": "ranged",
+              "stat": "keywords",
+              "op": "append",
+              "value": "Anti",
+              "fromText": true
+            }
+          ],
           "rolls": [
             {
               "roll": "hit",
               "mod": "reroll",
-              "condition": "when chosen: While Empowered, if one or more units are embarked within this model, each time this model makes an attack with a ranged weapon that has the Anti ability, you can re-roll the Hit roll."
+              "condition": "when chosen: While Empowered, if one or more units are embarked within this model, each time this model makes an attack with a ranged weapon that has the [ANTI] ability, you can re-roll the Hit roll."
             }
           ],
           "onlyModel": true,
-          "condition": "when chosen: While Empowered, if one or more units are embarked within this model, each time this model makes an attack with a ranged weapon that has the Anti ability, you can re-roll the Hit roll."
-        },
-        {
-          "rule": "Aethersails",
-          "stats": [],
-          "rolls": [
-            {
-              "roll": "advance",
-              "mod": "reroll",
-              "condition": "Only when Aethersails is chosen (Vanguard of the Dark City): While one or more Drukhari units are embarked within this model, you can re-roll Advance and Charge rolls made for this model."
-            },
-            {
-              "roll": "charge",
-              "mod": "reroll",
-              "condition": "Only when Aethersails is chosen (Vanguard of the Dark City): While one or more Drukhari units are embarked within this model, you can re-roll Advance and Charge rolls made for this model."
-            }
-          ],
-          "onlyModel": true,
-          "condition": "Only when Aethersails is chosen (Vanguard of the Dark City)."
+          "condition": "when chosen: While Empowered, if one or more units are embarked within this model, each time this model makes an attack with a ranged weapon that has the [ANTI] ability, you can re-roll the Hit roll."
         },
         {
           "rule": "Visions of Butchery",
@@ -11402,7 +11359,25 @@
             }
           ],
           "onlyModel": true,
-          "condition": "Only when Visions of Butchery is chosen (Vanguard of the Dark City): While one or more Wracks units are embarked within this model, for each Wracks model embarked within this model, add 1 to the Attacks characteristic of this model's Bladevanes and chainsnares."
+          "condition": "Only when Visions of Butchery is chosen (Vanguard of the Dark City): While one or more Wracks units are embarked within this model, for each Wracks model embarked within this model, add 1 to the Attacks characteristic of this model's bladevanes and chainsnares."
+        },
+        {
+          "rule": "Aethersails",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "advance",
+              "mod": "reroll",
+              "condition": "Only when Aethersails is chosen (Vanguard of the Dark City): While one or more Drukhari units are embarked within this model, you can re-roll Advance and Charge rolls made for this model."
+            },
+            {
+              "roll": "charge",
+              "mod": "reroll",
+              "condition": "Only when Aethersails is chosen (Vanguard of the Dark City): While one or more Drukhari units are embarked within this model, you can re-roll Advance and Charge rolls made for this model."
+            }
+          ],
+          "onlyModel": true,
+          "condition": "Only when Aethersails is chosen (Vanguard of the Dark City)."
         }
       ]
     },
@@ -11411,12 +11386,12 @@
       "name": "Ravager",
       "role": "Vehicle",
       "keywords": [
+        "Kabal",
+        "Vehicle",
         "Ravager",
         "Aeldari",
-        "Kabal",
-        "Fly",
-        "Vehicle",
-        "Frame"
+        "Frame",
+        "Fly"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -11537,26 +11512,26 @@
       ],
       "abilities": [
         {
-          "name": "Damaged: 1-4 Wounds Remaining",
-          "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+          "name": "Agonising Suppression (Pain)",
+          "text": "In your Shooting phase, when you select this model to shoot, you can spend 1 Pain token to Empower this model. While Empowered, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
         },
         {
           "name": "Eradicate the Foe",
-          "text": "Each time this model makes an attack that targets an enemy unit that is at its Starting Strength, you can re-roll the Hit roll."
+          "text": "Each time this model makes an attack that targets an enemy unit that is at its Starting Strength, you can re-roll the Hit roll."
         },
         {
-          "name": "Agonising Suppression (Pain)",
-          "text": "In your Shooting phase, when you select this model to shoot, you can spend 1 Pain token to Empower this model. While Empowered, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll."
+          "name": "Damaged: 1-4 wounds remaining",
+          "text": "While this model has 1-4 wounds remaining, each time it makes an attack, subtract 1 from the Hit roll."
         }
       ],
       "rules": [
         {
-          "id": "7cb5-dd6b-dd87-ad3b",
-          "name": "Deep Strike"
-        },
-        {
           "id": "b68a-5ded-65ac-98c",
           "name": "Deadly Demise D3"
+        },
+        {
+          "id": "7cb5-dd6b-dd87-ad3b",
+          "name": "Deep Strike"
         },
         {
           "id": "5e02-2ddc-f55-e6dd",
@@ -11570,18 +11545,6 @@
       },
       "selfEffects": [
         {
-          "rule": "Damaged: 1-4 Wounds Remaining",
-          "stats": [],
-          "rolls": [
-            {
-              "roll": "hit",
-              "mod": -1,
-              "condition": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-            }
-          ],
-          "onlyModel": true
-        },
-        {
           "rule": "Eradicate the Foe",
           "stats": [],
           "rolls": [
@@ -11589,6 +11552,18 @@
               "roll": "hit",
               "mod": "reroll",
               "condition": "Each time this model makes an attack that targets an enemy unit that is at its Starting Strength, you can re-roll the Hit roll."
+            }
+          ],
+          "onlyModel": true
+        },
+        {
+          "rule": "Damaged: 1-4 wounds remaining",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": -1,
+              "condition": "While this model has 1-4 wounds remaining, each time it makes an attack, subtract 1 from the Hit roll."
             }
           ],
           "onlyModel": true
@@ -11600,11 +11575,11 @@
       "name": "Raven Strike Fighter",
       "role": "Vehicle",
       "keywords": [
-        "Vehicle",
-        "Fly",
-        "Aircraft",
+        "Raven Strike Fighter",
         "Aeldari",
-        "Raven Strike Fighter"
+        "Aircraft",
+        "Vehicle",
+        "Fly"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -11701,12 +11676,12 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Ground-attack Craft",
-          "text": "Each time a model in this unit makes a ranged attack that targets an enemy unit  (excluding unit that can ^^**Fly**^^), add 1 to the Hit roll."
-        },
-        {
           "name": "Shredding Fire (Pain)",
           "text": "In your Shooting phase, when you select this unit to shoot, you can spend 1 Pain token to Empower this unit. While Empowered, the Armour Penetration characteristic of its ranged weapons is increased by 1."
+        },
+        {
+          "name": "Ground-attack Craft",
+          "text": "Each time a model in this unit makes a ranged attack that targets an enemy unit (excluding units that can ^^**Fly**^^), add 1 to the Hit roll."
         }
       ],
       "rules": [
@@ -11737,7 +11712,7 @@
               "roll": "hit",
               "mod": 1,
               "kind": "ranged",
-              "condition": "Each time a model in this unit makes a ranged attack that targets an enemy unit (excluding unit that can Fly), add 1 to the Hit roll."
+              "condition": "Each time a model in this unit makes a ranged attack that targets an enemy unit (excluding units that can Fly), add 1 to the Hit roll."
             }
           ]
         }
@@ -11748,11 +11723,11 @@
       "name": "Razorwing Jetfighter",
       "role": "Vehicle",
       "keywords": [
-        "Razorwing Jetfighter",
-        "Aeldari",
-        "Aircraft",
         "Vehicle",
-        "Fly"
+        "Fly",
+        "Aircraft",
+        "Aeldari",
+        "Razorwing Jetfighter"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -11990,12 +11965,12 @@
       ],
       "abilities": [
         {
-          "name": "Ground-attack Craft",
-          "text": "Each time a model in this unit makes a ranged attack that targets an enemy unit (excluding units that can ^^**Fly**^^), add 1 to the Hit roll."
-        },
-        {
           "name": "Nowhere to Run (Pain)",
           "text": "In your Shooting phase, when you select this unit to shoot, you can spend 1 Pain token to Empower this unit. While Empowered, after this unit has shot, select one enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles**^^) hit by one or more of those attacks; until the start of your next turn, that enemy unit is pinned. While a unit is pinned, subtract 2 from that unit's Move characteristic and subtract 2 from Charge rolls made for that unit."
+        },
+        {
+          "name": "Ground Attack Craft",
+          "text": "Each time a model in this unit makes a ranged attack that targets an enemy unit (excluding units that can ^^**Fly**^^), add 1 to the Hit roll."
         }
       ],
       "rules": [
@@ -12019,7 +11994,7 @@
       },
       "selfEffects": [
         {
-          "rule": "Ground-attack Craft",
+          "rule": "Ground Attack Craft",
           "stats": [],
           "rolls": [
             {
@@ -12037,11 +12012,11 @@
       "name": "Reaper",
       "role": "Vehicle",
       "keywords": [
-        "Vehicle",
-        "Kabal",
-        "Fly",
+        "Reaper",
         "Aeldari",
-        "Reaper"
+        "Fly",
+        "Kabal",
+        "Vehicle"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -12151,16 +12126,16 @@
       "wargear": [],
       "abilities": [
         {
+          "name": "Electromagentic Cascade (Pain)",
+          "text": "In your Shooting phase, when you select this model to shoot, you can spend 1 Pain token to Empower this model. While Empowered:\n\n- Each time this model makes a ranged attack that targets a ^^**Vehicle**^^ unit, that attack has the [SUSTAINED HITS 2] ability.\n- Each time this model makes a ranged attack that targets a non-^^**Vehicle**^^ unit, that attack has the [SUSTAINED HITS 1] ability."
+        },
+        {
           "name": "Eradicate the Foe",
           "text": "Each time this model makes an attack that targets an enemy unit that is at its Starting Strength, re-roll a Hit roll of 1. If the target unit has a Starting Strength of 1, this ability only applies if that unit has its starting number of wounds."
         },
         {
-          "name": "Damaged: 1-4 Wounds Remaining",
-          "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-        },
-        {
-          "name": "Electromagnetic Cascade (Pain)",
-          "text": "In your Shooting phase, when you select this model to shoot, you can spend 1 Pain token to Empower this model. While Empowered: \n■ Each time this model makes a ranged attack that targets a ^^**Vehicle**^^ unit, that attack has the ^^**[SUSTAINED HITS 2]**^^ ability. \n■ Each time this model makes a ranged attack that targets a non-^^**Vehicle**^^ unit, that attack has the ^^**[SUSTAINED HITS 1]**^^ ability."
+          "name": "Damaged: 1-4 wounds remaining",
+          "text": "While this model has 1-4 wounds remaining, each time it makes an attack, subtract 1 from the Hit roll."
         }
       ],
       "rules": [
@@ -12184,31 +12159,7 @@
       },
       "selfEffects": [
         {
-          "rule": "Eradicate the Foe",
-          "stats": [],
-          "rolls": [
-            {
-              "roll": "hit",
-              "mod": "reroll1",
-              "condition": "Each time this model makes an attack that targets an enemy unit that is at its Starting Strength, re-roll a Hit roll of 1."
-            }
-          ],
-          "onlyModel": true
-        },
-        {
-          "rule": "Damaged: 1-4 Wounds Remaining",
-          "stats": [],
-          "rolls": [
-            {
-              "roll": "hit",
-              "mod": -1,
-              "condition": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
-            }
-          ],
-          "onlyModel": true
-        },
-        {
-          "rule": "Electromagnetic Cascade (Pain)",
+          "rule": "Electromagentic Cascade (Pain)",
           "stats": [
             {
               "on": "ranged",
@@ -12222,7 +12173,7 @@
           "condition": "when chosen: While Empowered Each time this model makes a ranged attack that targets a Vehicle unit, that attack has the [SUSTAINED HITS 2] ability."
         },
         {
-          "rule": "Electromagnetic Cascade (Pain)",
+          "rule": "Electromagentic Cascade (Pain)",
           "stats": [
             {
               "on": "ranged",
@@ -12234,6 +12185,30 @@
           ],
           "onlyModel": true,
           "condition": "when chosen: While Empowered Each time this model makes a ranged attack that targets a non-Vehicle unit, that attack has the [SUSTAINED HITS 1] ability."
+        },
+        {
+          "rule": "Eradicate the Foe",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": "reroll1",
+              "condition": "Each time this model makes an attack that targets an enemy unit that is at its Starting Strength, re-roll a Hit roll of 1."
+            }
+          ],
+          "onlyModel": true
+        },
+        {
+          "rule": "Damaged: 1-4 wounds remaining",
+          "stats": [],
+          "rolls": [
+            {
+              "roll": "hit",
+              "mod": -1,
+              "condition": "While this model has 1-4 wounds remaining, each time it makes an attack, subtract 1 from the Hit roll."
+            }
+          ],
+          "onlyModel": true
         }
       ]
     },
@@ -12242,11 +12217,11 @@
       "name": "Reavers",
       "role": "Mounted",
       "keywords": [
-        "Reavers",
-        "Wych Cult",
-        "Aeldari",
+        "Mounted",
         "Fly",
-        "Mounted"
+        "Wych Cult",
+        "Reavers",
+        "Aeldari"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -12846,12 +12821,12 @@
       ],
       "abilities": [
         {
-          "name": "Eviscerating Fly-by",
-          "text": "Each time this unit ends a Normal or Advance move, you can select one enemy unit (excluding ^^**Monster **^^and ^^**Vehicle**^^ units) that it moved over during that move, then roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound."
-        },
-        {
           "name": "Matchless Swiftness (Pain)",
           "text": "In your Movement phase, when you select this unit to Advance, you can spend 1 Pain token to Empower this unit. While Empowered, each time this unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 8\" to the Move characteristic of models in this unit."
+        },
+        {
+          "name": "Eviscerating Fly-by",
+          "text": "Each time this unit ends a Normal or Advance move, you can select one enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles**^^) that it moved over during that move, then roll one D6 for each model in this unit: for each 4+, that enemy unit suffers 1 mortal wound."
         }
       ],
       "rules": [
@@ -12949,14 +12924,14 @@
       "name": "Scourges with Heavy Weapons",
       "role": "Infantry",
       "keywords": [
+        "Scourges with Heavy Weapons",
         "Scourges",
         "Aeldari",
-        "Fly",
-        "Grenades",
-        "Infantry",
         "Jump Pack",
-        "Blades for Hire",
-        "Scourges with Heavy Weapons"
+        "Grenades",
+        "Fly",
+        "Infantry",
+        "Blades for Hire"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -13373,12 +13348,12 @@
       ],
       "abilities": [
         {
-          "name": "Airborne Evasion",
-          "text": "In your Shooting phase, after this unit has shot, if it is not within Engagement Range of any enemy units, it can make a Normal move of up to 6\". If it does, until the end of the turn, this unit is not eligible to declare a charge."
+          "name": "Winged Strike (Pain)",
+          "text": "In your Shooting phase, when you select this unit to shoot, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit makes a ranged attack, you can re-roll the Hit roll."
         },
         {
-          "name": "Winged Strike (Pain)",
-          "text": "In your Shooting phase, when you select this unit to shoot, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit makes a range attack, you can re-roll the Hit roll."
+          "name": "Airborne Evasion",
+          "text": "In your Shooting phase, after this unit has shot, if it is not within Engagement Range of one or more enemy units, it can make a Normal move of up to 6\". If it does, until the end of the turn, this unit is not eligible to declare a charge."
         }
       ],
       "rules": [
@@ -13410,10 +13385,11 @@
             {
               "roll": "hit",
               "mod": "reroll",
-              "condition": "when chosen: While Empowered, each time a model in this unit makes a range attack, you can re-roll the Hit roll."
+              "kind": "ranged",
+              "condition": "when chosen: While Empowered, each time a model in this unit makes a ranged attack, you can re-roll the Hit roll."
             }
           ],
-          "condition": "when chosen: While Empowered, each time a model in this unit makes a range attack, you can re-roll the Hit roll."
+          "condition": "when chosen: While Empowered, each time a model in this unit makes a ranged attack, you can re-roll the Hit roll."
         }
       ]
     },
@@ -13422,14 +13398,14 @@
       "name": "Scourges with Shardcarbines",
       "role": "Infantry",
       "keywords": [
-        "Scourges",
-        "Aeldari",
-        "Fly",
         "Grenades",
+        "Fly",
         "Infantry",
-        "Jump Pack",
+        "Aeldari",
+        "Scourges with Shardcarbines",
+        "Scourges",
         "Blades for Hire",
-        "Scourges with Shardcarbines"
+        "Jump Pack"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -13813,12 +13789,12 @@
       ],
       "abilities": [
         {
-          "name": "Murderous Crossfire",
-          "text": "After this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly ^^**Drukhari**^^ unit makes a ranged attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn."
-        },
-        {
           "name": "Swooping Descent (Pain)",
           "text": "In your Movement phase, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit is set up on the battlefield using the Deep Strike ability, it can be set up anywhere on the battlefield that is more than 6\" horizontally away from all enemy units. When doing so, if this unit is set up within 8\" of one or more enemy units, until the end of the turn, it is not eligible to declare a charge."
+        },
+        {
+          "name": "Murderous Crossfire",
+          "text": "After this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, each time a friendly Drukhari unit makes a ranged attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn."
         }
       ],
       "rules": [
@@ -13863,18 +13839,19 @@
       "name": "Shadowseer",
       "role": "Character",
       "keywords": [
-        "Shadowseer",
         "Character",
-        "Infantry",
-        "Grenades",
-        "Psyker",
-        "Harlequin Allies",
         "Aeldari",
+        "Psyker",
+        "Grenades",
+        "Shadowseer",
+        "Infantry",
+        "Harlequin Allies",
         "Corsairs and Travelling Players",
         "Leader"
       ],
       "factionKeywords": [
-        "Harlequins"
+        "Harlequins",
+        "Drukhari"
       ],
       "character": true,
       "epicHero": false,
@@ -14010,38 +13987,42 @@
       ],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following unit:\n■ Troupe"
-        },
-        {
           "name": "Fog of Dreams (Psychic)",
-          "text": "While this model is leading a unit, that unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+          "text": "While this model is leading a unit, that unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
         },
         {
           "name": "Treacherous Illusion (Psychic)",
-          "text": "Melee weapons equipped by enemy models have the [Hazardous] ability while targeting this model's unit."
+          "text": "Melee weapons equipped by enemy models have the [HAZARDOUS] ability while targeting this model's unit."
+        },
+        {
+          "name": "Flip Belt",
+          "text": "Each time the bearer's unit makes a Normal, Advance, Fall Back or Charge move, ignore any vertical distance when determining the total distance the bearer can be moved during that move."
         },
         {
           "name": "Travelling Players",
           "text": "Unless otherwise stated, you cannot include more than one of this model in your army."
         },
         {
-          "name": "Flip Belt",
-          "text": "Each time the bearer's unit makes a Normal, Advance, Fall Back or Charge move, ignore any vertical distance when determining the total distance the bearer can be moved during that move."
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Troupe"
         }
       ],
       "rules": [
-        {
-          "id": "bec5-4288-34a6-ccfa",
-          "name": "Stealth"
-        },
         {
           "id": "b4dd-3e1f-41cb-218f",
           "name": "Leader"
         },
         {
-          "id": "c05d-f4c3-f091-4938",
-          "name": "Infiltrators"
+          "id": "bec5-4288-34a6-ccfa",
+          "name": "Stealth"
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
+        },
+        {
+          "id": "waha-000009896",
+          "name": "Disparate Paths"
         }
       ],
       "maxInArmy": {
@@ -14060,15 +14041,16 @@
       "name": "Skyweavers",
       "role": "Mounted",
       "keywords": [
-        "Skyweavers",
-        "Fly",
-        "Mounted",
         "Smoke",
-        "Harlequin Allies",
+        "Fly",
         "Aeldari",
+        "Skyweavers",
+        "Mounted",
+        "Harlequin Allies",
         "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
+        "Drukhari",
         "Harlequins"
       ],
       "character": false,
@@ -14260,13 +14242,17 @@
       "abilities": [
         {
           "name": "Acrobatic Grace",
-          "text": "- This unit has **Stealth**.\n- Melee attacks that target this unit have ‑1 to **hit rolls**."
+          "text": "- This unit has Stealth.\n- Melee attacks that target this unit have -1 to hit rolls."
         }
       ],
       "rules": [
         {
-          "id": "bec5-4288-34a6-ccfa",
-          "name": "Stealth"
+          "id": "waha-000009894",
+          "name": "Battle Focus"
+        },
+        {
+          "id": "waha-000009896",
+          "name": "Disparate Paths"
         }
       ],
       "maxInArmy": {
@@ -14304,15 +14290,16 @@
       "name": "Solitaire",
       "role": "Epic Hero",
       "keywords": [
-        "Solitaire",
+        "Infantry",
         "Character",
         "Epic Hero",
-        "Infantry",
-        "Harlequin Allies",
         "Aeldari",
+        "Solitaire",
+        "Harlequin Allies",
         "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
+        "Drukhari",
         "Harlequins"
       ],
       "character": true,
@@ -14370,11 +14357,15 @@
       "abilities": [
         {
           "name": "Blitz",
-          "text": "Once per battle, in your Movement phase, before this model makes a Normal move it can use this ability. If it does, until the end of\nthe turn, add 2D6\" to this model’s Move characteristic and add 3 to the\nAttacks characteristic of this model’s Solitaire weapons."
+          "text": "Once per battle, in your Movement phase, before this model makes a Normal move, it can use this ability. If it does, until the end of the turn, add 2D6\" to this model's Move characteristic and add 3 to the Attacks characteristic of this model's Solitaire weapons."
         },
         {
           "name": "Blur of Movement",
-          "text": "This model is eligible to declare a charge in a turn in which it Advanced."
+          "text": "This model is eligible to declare a charge in a turn in which it Advanced."
+        },
+        {
+          "name": "Path Of Damnation",
+          "text": "This model cannot be your ^^**Warlord**^^."
         },
         {
           "name": "Flip Belt",
@@ -14393,6 +14384,14 @@
         {
           "id": "bec5-4288-34a6-ccfa",
           "name": "Stealth"
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
+        },
+        {
+          "id": "waha-000009896",
+          "name": "Disparate Paths"
         }
       ],
       "maxInArmy": {
@@ -14406,17 +14405,18 @@
       "name": "Starfangs",
       "role": "Vehicle",
       "keywords": [
-        "Vehicle",
         "Aeldari",
-        "Fly",
-        "Ynnari",
-        "Starfangs",
         "Anhrathe",
+        "Vehicle",
+        "Starfangs",
         "Grenades",
-        "Smoke"
+        "Smoke",
+        "Fly",
+        "Ynnari"
       ],
       "factionKeywords": [
-        "Asuryani"
+        "Asuryani",
+        "Ynnari"
       ],
       "character": false,
       "epicHero": false,
@@ -14516,7 +14516,7 @@
       "abilities": [
         {
           "name": "Hallucinogen Grenades",
-          "text": "At the start of your opponent’s Shooting phase, this unit can use this ability. If it does, select one ^^**Aeldari**^^ Infantry unit from your army visible to and within 36\" of this unit: until the end of the phase, that unit has the Stealth ability."
+          "text": "At the start of your opponent's Shooting phase, this unit can use this ability. If it does, select one Aeldari Infantry unit from your army visible to and within 36\" of this unit: until the end of the phase, that unit has the Stealth ability."
         }
       ],
       "rules": [
@@ -14527,6 +14527,10 @@
         {
           "id": "ada6-bac1-ffe0-d6f7",
           "name": "Scouts 7\""
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
         }
       ],
       "alliedFrom": "Asuryani",
@@ -14544,19 +14548,21 @@
       "name": "Starweaver",
       "role": "Dedicated Transport",
       "keywords": [
-        "Star Weaver",
-        "Dedicated Transport",
-        "Fly",
-        "Smoke",
         "Vehicle",
-        "Transport",
         "Aeldari",
+        "Transport",
+        "Dedicated Transport",
+        "Smoke",
+        "Frame",
+        "Starweaver",
+        "Fly",
+        "Star Weaver",
         "Harlequin Allies",
-        "Corsairs and Travelling Players",
-        "Frame"
+        "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
-        "Harlequins"
+        "Harlequins",
+        "Drukhari"
       ],
       "character": false,
       "epicHero": false,
@@ -14632,7 +14638,15 @@
       "abilities": [
         {
           "name": "Rapid Embarkation",
-          "text": "At the end of the Fight phase, if there are no models currently embarked within this **^^Transport^^**, you can select one friendly **^^Harlequins Infantry^^** unit that has 6 or fewer models that is wholly within 6\" of this **^^Transport^^**. Unless that unit is within Engagement Range of one or more enemy units, it can embark within this **^^Transport^^**. That unit can embark within this **TRANSPORT** in a turn it disembarked from this **TRANSPORT**."
+          "text": "At the end of the Fight phase, if there are no models currently embarked within this ^^**Transport**^^, you can select one friendly Harlequins Infantry unit that has 6 or fewer models that is wholly within 6\" of this ^^**Transport**^^. Unless that unit is within Engagement Range of one or more enemy units, it can embark within this ^^**Transport**^^. That unit can embark within this ^^**Transport**^^ in a turn it disembarked from this ^^**Transport**^^."
+        },
+        {
+          "name": "Acrobatic Escape",
+          "text": "When a unit embarked within this unit is selected to make an emergency disembark move, +1 to those hazard rolls."
+        },
+        {
+          "name": "Transport",
+          "text": "This model has a transport capacity of 6 Harlequins Infantry models."
         }
       ],
       "rules": [
@@ -14643,6 +14657,14 @@
         {
           "id": "13b2-6518-dab3-7ea1",
           "name": "Firing Deck 6"
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
+        },
+        {
+          "id": "waha-000009896",
+          "name": "Disparate Paths"
         }
       ],
       "maxInArmy": {
@@ -14655,13 +14677,6 @@
           "fromCopy": 4,
           "points": 10
         }
-      ],
-      "extras": [
-        {
-          "type": "Transport",
-          "name": "Starweaver",
-          "text": "This model has a transport capacity of 6 Harlequins Infantry models."
-        }
       ]
     },
     {
@@ -14669,11 +14684,11 @@
       "name": "Succubus",
       "role": "Character",
       "keywords": [
-        "Succubus",
-        "Wych Cult",
-        "Aeldari",
-        "Character",
         "Infantry",
+        "Wych Cult",
+        "Character",
+        "Aeldari",
+        "Succubus",
         "Leader"
       ],
       "factionKeywords": [
@@ -14739,18 +14754,22 @@
         },
         {
           "name": "Storm of Blades",
-          "text": "While this model is leading a unit, melee weapons equipped by models in that unit have the **[SUSTAINED HITS 1]** ability."
-        },
-        {
-          "name": "Leader",
-          "text": "This model can be attached to the following unit:\n■ Wyches"
+          "text": "While this model is leading a unit, melee weapons equipped by models in that unit have the [SUSTAINED HITS 1] ability."
         },
         {
           "name": "Bloody Spectacle",
           "text": "Each time this model makes a melee attack that targets a ^^**Character**^^ unit, you can re-roll the Hit roll and you can re-roll the Wound roll. Each time this model's unit destroys a ^^**Character**^^ model, you gain 1CP."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Wyches"
         }
       ],
       "rules": [
+        {
+          "id": "b4dd-3e1f-41cb-218f",
+          "name": "Leader"
+        },
         {
           "id": "5e02-2ddc-f55-e6dd",
           "name": "Power from Pain"
@@ -14804,10 +14823,10 @@
       "name": "Talos",
       "role": "Monster",
       "keywords": [
-        "Talos",
-        "Aeldari",
         "Haemonculus Covens",
         "Monster",
+        "Aeldari",
+        "Talos",
         "Fly"
       ],
       "factionKeywords": [
@@ -15160,16 +15179,16 @@
       ],
       "abilities": [
         {
-          "name": "Torture Device",
-          "text": "Each time this unit destroys an enemy unit, you gain 1 additional Pain token."
+          "name": "Mindless Killing Machines (Pain)",
+          "text": "At the start of the Fight phase, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 2+, do not remove it from play; that destroyed model can fight after the attacking unit has finished making its attacks, and it is then removed from play."
         },
         {
           "name": "Devoted to Pain",
-          "text": "If a model in this unit is equipped with 2 macro-scalpels, those weapons have the ^^**[Twin-Linked]**^^ ability."
+          "text": "If a model in this unit is equipped with 2 macro-scalpels, those weapons have the [TWIN-LINKED] ability."
         },
         {
-          "name": "Mindless Killing Machines (Pain)",
-          "text": "At the start of the Fight phase, you can spend 1 Pain token to Empower this unit. While Empowered, each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 2+, do not remove it from play; that destroyed model can fight after the attacking unit has finished making its attacks, and it is then removed from play."
+          "name": "Torture Device",
+          "text": "Each time this unit destroys an enemy unit, you gain 1 additional Pain token."
         }
       ],
       "rules": [
@@ -15216,7 +15235,7 @@
               "fromText": true
             }
           ],
-          "condition": "If a model in this unit is equipped with 2 macro-scalpels, those weapons have the [Twin-Linked] ability."
+          "condition": "If a model in this unit is equipped with 2 macro-scalpels, those weapons have the [TWIN-LINKED] ability."
         }
       ]
     },
@@ -15225,10 +15244,11 @@
       "name": "Tantalus",
       "role": "Vehicle",
       "keywords": [
-        "Vehicle",
         "Transport",
-        "Fly",
-        "Aeldari"
+        "Aeldari",
+        "Tantalus",
+        "Vehicle",
+        "Fly"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -15307,16 +15327,20 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Damaged: 1-6 Wounds Remaining",
-          "text": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+          "name": "Engine of Destruction (Pain)",
+          "text": "In your Shooting phase, when you select this model to shoot, you can spend 1 Pain token to Empower this model. While Empowered, this model's pulse disintegrators have the [RAPID FIRE 8] ability."
         },
         {
           "name": "Scything Charge",
-          "text": "Each time this model ends a Charge move, select one enemy unit within Engagement Range of it and roll one D6: on a 2-3, that enemy unit suffers D3 mortal wounds; on a 4-5, that enemy unit suffers 3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
+          "text": "Each time this model ends a Charge move, select one enemy unit within Engagement Range of it and roll one D6: on a 2-3, that enemy unit suffers D3 mortal wounds; on a 4-5, that enemy unit suffers 3 mortal wounds; on a 6, that enemy unit suffers D3+3 mortal wounds."
         },
         {
-          "name": "Engine of Destruction (Pain)",
-          "text": "In your Shooting phase, when you select this model to shoot, you can spend 1 Pain token to Empower this model. While Empowered, this model’s pulse disintegrators have the ^^**[RAPID FIRE 8]**^^ ability."
+          "name": "Transport",
+          "text": "This model has a transport capacity of 16 Drukhari Infantry models. Each Grotesque model takes up the space of 3 models. This model cannot transport models that can Fly."
+        },
+        {
+          "name": "Damaged: 1-6 wounds remaining",
+          "text": "While this model has 1-6 wounds remaining, each time it makes an attack, subtract 1 from the Hit roll."
         }
       ],
       "rules": [
@@ -15342,22 +15366,15 @@
         "strike-force": 3,
         "onslaught": 3
       },
-      "extras": [
-        {
-          "type": "Transport",
-          "name": "Tantalus",
-          "text": "This model has a transport capacity of 16 ^^**Drukhari Infantry**^^ models. Each ^^**Grotesque**^^ model takes up the space of 3 models. This model cannot transport models that can ^^**Fly**^^."
-        }
-      ],
       "selfEffects": [
         {
-          "rule": "Damaged: 1-6 Wounds Remaining",
+          "rule": "Damaged: 1-6 wounds remaining",
           "stats": [],
           "rolls": [
             {
               "roll": "hit",
               "mod": -1,
-              "condition": "While this model has 1-6 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+              "condition": "While this model has 1-6 wounds remaining, each time it makes an attack, subtract 1 from the Hit roll."
             }
           ],
           "onlyModel": true
@@ -15369,14 +15386,15 @@
       "name": "Troupe",
       "role": "Infantry",
       "keywords": [
-        "Troupe",
         "Infantry",
+        "Troupe",
         "Grenades",
-        "Harlequin Allies",
         "Aeldari",
+        "Harlequin Allies",
         "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
+        "Drukhari",
         "Harlequins"
       ],
       "character": false,
@@ -15904,7 +15922,7 @@
       "abilities": [
         {
           "name": "Dance of Death",
-          "text": "At the start of the Fight phase, select one of the following abilities for this unit to gain until the end of the phase:\n■ Hero's Prowess: Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n■ Villain's Doom: Each time a model in this unit makes an attack, add 1 to the Wound roll.\n■ Trickster's Grace: Each time an attack targets this unit, subtract 1 from the Hit roll."
+          "text": "At the start of the Fight phase, select one of the following abilities for this unit to gain until the end of the phase:\n\n- **Hero's Prowess:** Each time a model in this unit makes an attack, re-roll a Hit roll of 1.\n- **Villain's Doom:** Each time a model in this unit makes an attack, add 1 to the Wound roll.\n- **Trickster's Grace:** Each time an attack targets this unit, subtract 1 from the Hit roll."
         },
         {
           "name": "Flip Belt",
@@ -15913,8 +15931,12 @@
       ],
       "rules": [
         {
-          "id": "24-c886-e8ba-5a89",
-          "name": "Fights First"
+          "id": "waha-000009894",
+          "name": "Battle Focus"
+        },
+        {
+          "id": "waha-000009896",
+          "name": "Disparate Paths"
         }
       ],
       "maxInArmy": {
@@ -16005,16 +16027,17 @@
       "name": "Troupe Master",
       "role": "Character",
       "keywords": [
+        "Character",
+        "Aeldari",
+        "Grenades",
         "Troupe Master",
         "Infantry",
-        "Character",
-        "Grenades",
         "Harlequin Allies",
-        "Aeldari",
         "Corsairs and Travelling Players",
         "Leader"
       ],
       "factionKeywords": [
+        "Drukhari",
         "Harlequins"
       ],
       "character": true,
@@ -16230,30 +16253,38 @@
       ],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following unit:\n■ Troupe"
-        },
-        {
           "name": "Choreographer of War",
-          "text": "While this model is leading a unit, each time a model in that unit makes a Pile In or Consolidate move, it can move up to 6\" instead of 3\". In addition, it does not need to end that move closer to the closest enemy model, provided it ends as close as possible to the closest enemy unit."
+          "text": "While this model is leading a unit, each time a model in that unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". In addition, it does not need to end that move closer to the closest enemy model, provided it ends it as close as possible to the closest enemy unit."
         },
         {
-          "name": "Cegorach’s Favour",
-          "text": "Each time this model makes a melee attack you can re-roll a Hit roll of 1 and add 1 to the Wound roll."
+          "name": "Cegorach's Favour",
+          "text": "Each time this model makes a melee attack, you can re-roll a Hit roll of 1 and add 1 to the Wound roll."
+        },
+        {
+          "name": "Travelling Players",
+          "text": "Unless otherwise stated, you cannot include more than one of this model in your army."
         },
         {
           "name": "Flip Belt",
           "text": "Each time the bearer's unit makes a Normal, Advance, Fall Back or Charge move, ignore any vertical distance when determining the total distance the bearer can be moved during that move."
         },
         {
-          "name": "Travelling Players",
-          "text": "Unless otherwise stated, you cannot include more than one of this model in your army."
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Troupe"
         }
       ],
       "rules": [
         {
           "id": "b4dd-3e1f-41cb-218f",
           "name": "Leader"
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
+        },
+        {
+          "id": "waha-000009896",
+          "name": "Disparate Paths"
         }
       ],
       "maxInArmy": {
@@ -16268,7 +16299,7 @@
       },
       "selfEffects": [
         {
-          "rule": "Cegorach’s Favour",
+          "rule": "Cegorach's Favour",
           "stats": [],
           "rolls": [
             {
@@ -16291,13 +16322,13 @@
       "name": "Urien Rakarth",
       "role": "Epic Hero",
       "keywords": [
-        "Urien Rakarth",
+        "Character",
+        "Infantry",
         "Haemonculus Covens",
         "Aeldari",
-        "Haemonculus",
-        "Character",
         "Epic Hero",
-        "Infantry",
+        "Haemonculus",
+        "Urien Rakarth",
         "Leader"
       ],
       "factionKeywords": [
@@ -16380,30 +16411,30 @@
       "wargear": [],
       "abilities": [
         {
-          "name": "Leader",
-          "text": "This model can be attached to the following unit:\n■ Wracks"
-        },
-        {
-          "name": "Horrific Regeneration",
-          "text": "The first time this model is destroyed, roll one D6 at the end of the phase. On a 2+, set this model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with its full wounds remaining"
-        },
-        {
           "name": "Sculptor of Torments (Pain)",
-          "text": "In your Fight phase, when you select this model’s unit to fight, you can spend 1 of your Pain tokens to Empower this model’s unit. While that unit is Empowered, each time a model in that unit makes a melee attack, add 1 to the Wound roll."
+          "text": "In your Fight phase, when you select this model's unit to fight, you can spend 1 of your Pain tokens to Empower this model's unit. While that unit is Empowered, each time a model in that unit makes a melee attack, add 1 to the Wound roll."
         },
         {
           "name": "Father of Pain",
-          "text": "Each time an attack with a Damage characteristic of 1 is allocated to a model in this model’s unit, that model has the Feel No Pain 4+ ability against that attack."
+          "text": "Each time an attack with a Damage characteristic of 1 is allocated to a model in this model's unit, that model has the Feel No Pain 4+ ability against that attack."
+        },
+        {
+          "name": "Horrific Regeneration",
+          "text": "The first time this model is destroyed, roll one D6 at the end of the phase. On a 2+, set this model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with its full wounds remaining."
+        },
+        {
+          "name": "Leader",
+          "text": "This model can be attached to the following units:\n- Wracks"
         }
       ],
       "rules": [
         {
-          "id": "b4dd-3e1f-41cb-218f",
-          "name": "Leader"
-        },
-        {
           "id": "9bf4-280f-bbe2-6fbb",
           "name": "Feel No Pain 4+"
+        },
+        {
+          "id": "b4dd-3e1f-41cb-218f",
+          "name": "Leader"
         },
         {
           "id": "5e02-2ddc-f55-e6dd",
@@ -16426,13 +16457,13 @@
       "name": "Venom",
       "role": "Dedicated Transport",
       "keywords": [
-        "Venom",
+        "Frame",
         "Aeldari",
-        "Fly",
-        "Dedicated Transport",
+        "Venom",
         "Transport",
         "Vehicle",
-        "Frame"
+        "Dedicated Transport",
+        "Fly"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -16580,12 +16611,16 @@
       ],
       "abilities": [
         {
-          "name": "Aerialists",
-          "text": "At the end of the Fight phase, if there are no models currently embarked within this **TRANSPORT**, you can select one friendly **DRUKHARI INFANTRY** unit that has 6 or fewer models that is wholly within 6\" of this **TRANSPORT** (you cannot select a unit that can **FLY**). Unless that unit is within Engagement Range of one or more enemy units, it can embark within this **TRANSPORT**. That unit can embark within this **TRANSPORT** in a turn it disembarked from a **TRANSPORT**."
+          "name": "Rapid Deployment (Pain)",
+          "text": "In your Movement phase, when you select this model to Advance, you can spend 1 Pain token to Empower this model. While Empowered, units can disembark from this model after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation."
         },
         {
-          "name": "Rapid Deployment (Pain)",
-          "text": "In your Movement phase, when you select this model to Advance, you can spend 1 Pain token to Empower this model. While Empowered, units can disembark from this model after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally in the remainder of the turn."
+          "name": "Aerialists",
+          "text": "At the end of the Fight phase, if there are no models currently embarked within this ^^**Transport**^^, you can select one friendly DRUKHARI INFANTRY unit that has 6 or fewer models that is wholly within 6\" of this ^^**Transport**^^ (you cannot select a unit that can ^^**Fly**^^). Unless that unit is within Engagement Range of one or more enemy units, it can embark within this ^^**Transport**^^. That unit can embark within this ^^**Transport**^^ in a turn it disembarked from a ^^**Transport**^^."
+        },
+        {
+          "name": "Transport",
+          "text": "This model has a transport capacity of 6 Drukhari Infantry models (excluding Jump Pack models).\n\nBefore the battle, at the start of the Declare Battle Formations step, you can select one Kabalite Warriors, Hand of the Archon or Wyches unit from your army that has not already been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units]. One of these units must start the battle embarked within this model; the other can start the battle embarked within another ^^**Transport**^^, or it can be deployed as a separate unit."
         }
       ],
       "rules": [
@@ -16594,16 +16629,16 @@
           "name": "Deadly Demise 1"
         },
         {
+          "id": "7cb5-dd6b-dd87-ad3b",
+          "name": "Deep Strike"
+        },
+        {
           "id": "13b2-6518-dab3-7ea1",
           "name": "Firing Deck 6"
         },
         {
           "id": "bec5-4288-34a6-ccfa",
           "name": "Stealth"
-        },
-        {
-          "id": "7cb5-dd6b-dd87-ad3b",
-          "name": "Deep Strike"
         },
         {
           "id": "5e02-2ddc-f55-e6dd",
@@ -16620,13 +16655,6 @@
           "fromCopy": 4,
           "points": 10
         }
-      ],
-      "extras": [
-        {
-          "type": "Transport",
-          "name": "Venom",
-          "text": "This model has a transport capacity of 6 **DRUKHARI INFANTRY** models (excluding **JUMP PACK** models).\n\nBefore the battle, at the start of the Declare Battle Formations step, you can select one **KABALITE WARRIORS**, **HAND OF THE ARCHON** or **WYCHES** unit from your army that has not already been split. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units). One of these units must start the battle embarked within this model; the other can start the battle embarked within another **TRANSPORT**, or it can be deployed as a separate unit."
-        }
       ]
     },
     {
@@ -16634,11 +16662,12 @@
       "name": "Voidraven Bomber",
       "role": "Vehicle",
       "keywords": [
-        "Voidraven",
-        "Aeldari",
-        "Aircraft",
         "Vehicle",
-        "Fly"
+        "Voidraven Bomber",
+        "Aeldari",
+        "Fly",
+        "Aircraft",
+        "Voidraven"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -16717,7 +16746,7 @@
               "A": "D6",
               "skill": "3+",
               "S": "7",
-              "AP": "-2",
+              "AP": "-1",
               "D": "1",
               "keywords": [
                 "Blast"
@@ -16813,16 +16842,16 @@
       ],
       "abilities": [
         {
-          "name": "Damaged: 1-4 Wounds Remaining",
-          "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+          "name": "Nowhere to Hide (Pain)",
+          "text": "In your Shooting phase, when you select this unit to shoot, you can spend 1 Pain token to Empower this unit. While Empowered, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover."
         },
         {
           "name": "Void Mine",
-          "text": "At the end of your opponent’s Fight phase, select one **visible** enemy model (excluding **Lone Operative** units) within 24\" of this unit, and roll one D6 for each enemy unit within D6\" of that model:\n- For each 4+, that enemy unit suffers D6 **mortal wounds**."
+          "text": "At the end of your opponent's Fight phase, select one visible enemy model (excluding Lone Operative units) within 24\" of this unit, and roll one D6 for each enemy unit within D6\" of that model: For each 4+, that unit suffers D6 mortal wounds."
         },
         {
-          "name": "Nowhere to Hide (Pain)",
-          "text": "In your Shooting phase, when you select this unit to shoot, you can spend 1 Pain token to Empower this unit. While Empowered, after this unit has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover."
+          "name": "Damaged: 1-4 wounds remaining",
+          "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
         }
       ],
       "rules": [
@@ -16846,7 +16875,7 @@
       },
       "selfEffects": [
         {
-          "rule": "Damaged: 1-4 Wounds Remaining",
+          "rule": "Damaged: 1-4 wounds remaining",
           "stats": [],
           "rolls": [
             {
@@ -16864,15 +16893,16 @@
       "name": "Voidweaver",
       "role": "Vehicle",
       "keywords": [
-        "Voidweaver",
         "Fly",
-        "Vehicle",
-        "Harlequin Allies",
         "Aeldari",
-        "Corsairs and Travelling Players",
-        "Frame"
+        "Vehicle",
+        "Frame",
+        "Voidweaver",
+        "Harlequin Allies",
+        "Corsairs and Travelling Players"
       ],
       "factionKeywords": [
+        "Drukhari",
         "Harlequins"
       ],
       "character": false,
@@ -17026,7 +17056,7 @@
       ],
       "abilities": [
         {
-          "name": "Polychromatic Camoflage",
+          "name": "Polychromatic Camouflage",
           "text": "This unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
         }
       ],
@@ -17038,6 +17068,14 @@
         {
           "id": "bec5-4288-34a6-ccfa",
           "name": "Stealth"
+        },
+        {
+          "id": "waha-000009894",
+          "name": "Battle Focus"
+        },
+        {
+          "id": "waha-000009896",
+          "name": "Disparate Paths"
         }
       ],
       "maxInArmy": {
@@ -17052,8 +17090,8 @@
       "role": "Battleline",
       "keywords": [
         "Wracks",
-        "Haemonculus Covens",
         "Aeldari",
+        "Haemonculus Covens",
         "Battleline",
         "Infantry"
       ],
@@ -17463,12 +17501,12 @@
       ],
       "abilities": [
         {
-          "name": "Torturer’s Craft",
-          "text": "In your Shooting phase and the Fight phase, after this unit has shot or fought, select one enemy unit (excluding ^^**Vehicles**^^) hit by one or more of those attacks. That units must take a Battle-shock test."
+          "name": "Experimental Enhancements (Pain)",
+          "text": "In the Fight phase, when you select this unit to fight, you can spend 1 Pain token to Empower this unit. Each time you do, select one of the following to apply to this unit until the end of the phase:\n\n- Melee weapons equipped by non-^^**Character**^^ models in this unit have an Attacks characteristic of 3.\n- Melee weapons equipped by non-^^**Character**^^ models in this unit have an Attacks characteristic of 4 and the [HAZARDOUS] ability."
         },
         {
-          "name": "Experimental Enhancements (Pain)",
-          "text": "In the Fight phase, when you select this unit to fight, you can spend 1 Pain token to Empower this unit. Each time you do, select one of the following to apply to this unit until the end of the phase:\n\n■ Melee weapons equipped by non-^^**Character**^^ models in this unit have an Attacks characteristic of 3.\n■ Melee weapons equipped by non-^^**Character**^^ models in this unit have an Attacks characteristic of 4 and the ^^**[Hazardous]**^^ ability."
+          "name": "Torturer's Craft",
+          "text": "In your Shooting phase and the Fight phase, after this unit has shot or fought, select one enemy unit (excluding ^^**Vehicles**^^) hit by one or more of those attacks. That unit must take a Battle-shock test."
         }
       ],
       "rules": [
@@ -17588,7 +17626,7 @@
               "fromText": true
             }
           ],
-          "condition": "when chosen: Each time you do, select one of the following to apply to this unit until the end of the phase Melee weapons equipped by non-Character models in this unit have an Attacks characteristic of 4 and the [Hazardous] ability."
+          "condition": "when chosen: Each time you do, select one of the following to apply to this unit until the end of the phase Melee weapons equipped by non-Character models in this unit have an Attacks characteristic of 4 and the [HAZARDOUS] ability."
         }
       ]
     },
@@ -17597,12 +17635,12 @@
       "name": "Wyches",
       "role": "Battleline",
       "keywords": [
+        "Grenades",
         "Wyches",
-        "Wych Cult",
-        "Aeldari",
-        "Battleline",
         "Infantry",
-        "Grenades"
+        "Battleline",
+        "Aeldari",
+        "Wych Cult"
       ],
       "factionKeywords": [
         "Drukhari"
@@ -17629,7 +17667,7 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "4+* / 6+",
+            "InvSv": "6+*",
             "base": "25mm"
           },
           "loadout": [
@@ -17648,7 +17686,7 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "4+* / 6+",
+            "InvSv": "6+*",
             "base": "25mm"
           },
           "loadout": [
@@ -17666,7 +17704,7 @@
             "W": "1",
             "Ld": "7+",
             "OC": "2",
-            "InvSv": "4+* / 6+",
+            "InvSv": "6+*",
             "base": "25mm"
           },
           "loadout": [
@@ -17867,12 +17905,12 @@
       ],
       "abilities": [
         {
-          "name": "No Escape",
-          "text": "Each time an enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles**^^) within Engagement Range of one or more units from your army with this ability Falls Back, all models in that enemy unit must take Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
-        },
-        {
           "name": "Acrobatic Gladiators (Pain)",
           "text": "At the start of your Charge phase, you can spend 1 Pain token to Empower this unit. While Empowered, this unit is eligible to declare a charge in a turn in which it Advanced or Fell Back."
+        },
+        {
+          "name": "No Escape",
+          "text": "Each time an enemy unit (excluding ^^**Monsters**^^ and ^^**Vehicles**^^) within Engagement Range of one or more units from your army with this ability Falls Back, all models in that enemy unit must take a Desperate Escape test. When doing so, if that enemy unit is Battle-shocked, subtract 1 from each of those tests."
         },
         {
           "name": "Invulnerable Save (4+*)",
@@ -17931,12 +17969,12 @@
     {
       "id": "b68a-5ded-65ac-98c",
       "name": "Deadly Demise",
-      "text": "This ability always takes the form **Deadly Demise X**. Each time a model in this unit is **destroyed**, after the units embarked within it (if any) have made their **emergency disembark moves**, roll one D6. On a 6, that model suffers a **deadly demise**; each unit within 6\" of that model suffers a number of **mortal wounds** denoted by **X** (if this is a random number, roll separately for each unit within 6\"). \n***Example:** An Impulsor with a unit of Intercessors embarked within it is **destroyed** by ranged attacks. First, any unresolved attacks made by the attacking unit are resolved. Then the Intercessors make an **emergency disembark move**. Then the roll is made for the **Deadly Demise** ability, and on a 6, that ability is resolved. Finally, the Impulsor is removed from the battlefield.*"
+      "text": "DEADLY DEMISE24.08\n\nThis ability always takes the form **Deadly Demise X**. Each time a model with this ability is **destroyed**, after the units embarked within it (if any) have made their **emergency disembark moves**, roll one D6. On a 6, that model suffers a **deadly demise**; each unit within 6\" of that model suffers a number of **mortal wounds** denoted by **X** (if this is a random number, roll separately for each unit within 6\")."
     },
     {
       "id": "7cb5-dd6b-dd87-ad3b",
       "name": "Deep Strike",
-      "text": "Each time this unit makes an **ingress move** (20.04), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
+      "text": "DEEP STRIKE24.09\n\nEach time this unit makes an **ingress move** (20.04), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent's deployment zone."
     },
     {
       "id": "be1e-ac8e-1e2c-3528",
@@ -17951,7 +17989,7 @@
     {
       "id": "9bf4-280f-bbe2-6fbb",
       "name": "Feel No Pain",
-      "text": "This ability always takes the form **Feel No Pain X+**. Each time a model with this ability would lose a wound, roll one D6: on an **X+**, that wound is not lost."
+      "text": "FEEL NO PAIN24.12\n\nThis ability always takes the form **Feel No Pain X+**. Each time a model with this ability would lose a wound, roll one D6: on an **X+**, that wound is not lost."
     },
     {
       "id": "5e10-6d62-2624-80a8",
@@ -17961,12 +17999,12 @@
     {
       "id": "24-c886-e8ba-5a89",
       "name": "Fights First",
-      "text": "While every model in a unit has this ability, that unit is a **Fights First** unit. \nSee the Resolve Fights First Combats step in the Fight phase (12.04)."
+      "text": "FIGHTS FIRST24.13\n\nWhile every model in a unit has this ability, that unit is a **Fights First** unit.\n\nSee the Resolve Fights First Combats step in the Fight phase (12.04)."
     },
     {
       "id": "13b2-6518-dab3-7ea1",
       "name": "Firing Deck",
-      "text": "This ability always takes the form **Firing Deck X**. In your Shooting phase, each time this **TRANSPORT** is **selected to shoot**, if one or more units are embarked within it, resolve the following sequence: \n1. Select up to **X** models embarked within this **TRANSPORT** (excluding models whose units have already been **selected to shoot** this phase). \n2. For each selected model, select one of its ranged weapons (excluding **[ONE SHOT]** weapons). \n3. Until this **TRANSPORT** has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons. \n4. Until the end of the turn, units embarked within this **TRANSPORT** are not eligible to shoot."
+      "text": "FIRING DECK24.14\n\nThis ability always takes the form **Firing Deck X**. In your Shooting phase, each time this ^^**Transport**^^ is **selected to shoot**, if one or more units are embarked within it, resolve the following sequence:\n\n- Select up to **X** models embarked within this ^^**Transport**^^ (excluding models whose units have already been **selected to shoot** this phase).\n- For each selected model, select one of its ranged weapons (excluding ^^**[one**^^ SHOT] weapons).\n- Until this ^^**Transport**^^ has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons.\n- Until the end of the turn, units embarked within this ^^**Transport**^^ are not **eligible to shoot**."
     },
     {
       "id": "8367-374c-f87-c627",
@@ -17986,7 +18024,7 @@
     {
       "id": "c05d-f4c3-f091-4938",
       "name": "Infiltrators",
-      "text": "During deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from your opponent’s deployment zone and all enemy units."
+      "text": "INFILTRATORS24.20\n\nDuring deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from your opponent's deployment zone and all enemy units."
     },
     {
       "id": "2ebc-abdf-8129-6c57",
@@ -17996,7 +18034,7 @@
     {
       "id": "b4dd-3e1f-41cb-218f",
       "name": "Leader",
-      "text": "Before the battle, in the Muster Armies step, for each leader and support unit in your army, you can select one friendly bodyguard unit that unit can lead. That unit will then lead that bodyguard unit for the battle and form an attached unit with it. Unless otherwise stated, each bodyguard unit can only have one leader unit and one support unit attached to it."
+      "text": "LEADER24.22\n\nBefore the battle, in the Muster Armies step, for each **leader** and **support** unit in your army, you can select one friendly **bodyguard** unit that unit can **lead**. That unit will then **lead** that **bodyguard** unit for the battle and form an **attached** unit with it.\n\nUnless otherwise stated, each **bodyguard** unit can only have one **leader** unit and one **support** unit attached to it."
     },
     {
       "id": "d1d1-611e-5191-1095",
@@ -18006,7 +18044,7 @@
     {
       "id": "a8a0-8fe7-898-e0f3",
       "name": "Lone Operative",
-      "text": "Unless part of an **attached** unit, this unit is not **visible** to enemy models unless they are within 12\" of this unit, and it cannot be targeted by **[INDIRECT FIRE]** weapons unless the attacking model is within 12\" of this unit. \nIf this ability takes the form **Lone Operative X\"**, unless part of an **attached** unit, this unit is not **visible** to enemy models unless they are within **X\"** of this unit, and it cannot be targeted by **[INDIRECT FIRE]** weapons unless the attacking model is within **X\"** of this unit."
+      "text": "LONE OPERATIVE24.24\n\nUnless part of an **attached** unit, this unit is not **visible** to enemy models unless they are within 12\" of this unit, and it cannot be targeted by ^^**[indirect Fire]**^^ weapons unless the attacking model is within 12\" of this unit.\n\nIf this ability takes the form **Lone Operative X\"**, unless part of an **attached** unit, this unit is not **visible** to enemy models unless they are within **X\"** of this unit, and it cannot be targeted by ^^**[indirect Fire]**^^ weapons unless the attacking model is within **X\"** of this unit."
     },
     {
       "id": "7cdb-fb99-44a9-8849",
@@ -18026,7 +18064,7 @@
     {
       "id": "5e02-2ddc-f55-e6dd",
       "name": "Power from Pain",
-      "text": "All **^^Drukhari^^** units have a Pain ability, tagged with the word 'Pain'. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is **^^Drukhari^^**, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\n**GAINING PAIN TOKENS**\n\nIf your Army Faction is **^^Drukhari^^**, you gain Pain tokens as follows:\n■ 1 Pain token at the start of your Command phase.\n■ 1 Pain token each time an enemy unit is destroyed.\n■ 1 Pain token each time an enemy unit fails a Battle-shock test.\n\nEach time you gain a Pain token, keep it to one side – this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\n**EMPOWERED THROUGH PAIN**\n\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities."
+      "text": "Pain Abilities\nAll Drukhari units have a Pain ability, tagged with the word 'Pain'. Pain abilities only apply to a unit while it is Empowered. If your Army Faction is ^^**Drukhari**^^, you can Empower units from your army with Pain abilities by spending Pain tokens (see below).\n\n**Designer's Note:** You can also spend Pain tokens to activate additional effects in certain other rules such as Enhancements and Stratagems.\n\nGaining Pain Tokens\nIf your Army Faction is ^^**Drukhari**^^, you gain Pain tokens as follows:\n\n- **2 Pain tokens** at the start of the battle.\n- **1 Pain token** at the start of your Command phase.\n- **1 Pain token** each time an enemy unit is destroyed.\n- **1 Pain token** each time an enemy unit fails a Battle-shock test.\nEach time you gain a Pain token, keep it to one side - this is your Pain token pool. Each time you spend a Pain token, reduce your Pain token pool by the same amount.\n\nEmpowered Through Pain\nEach Pain ability will state when you can spend Pain tokens to Empower that unit. When you do, until the end of the phase, that unit is Empowered and all Pain abilities it has take effect. While an Attached unit is Empowered, the Pain abilities of all Leader and Bodyguard units in that unit take effect - you do not need to spend additional Pain tokens to activate each of those Pain abilities.\n\n**Example:** At the start of your Charge phase, you spend 1 Pain token to Empower a unit of Wyches. The unit becomes Empowered, and so its Acrobatic Gladiators ability takes effect until the end of the phase. A Succubus is leading the unit, and so its Lithe Agility ability also takes effect until the end of the phase (no additional Pain token is required to activate that ability as well)."
     },
     {
       "id": "9143-31ae-e0a6-6007",
@@ -18046,7 +18084,7 @@
     {
       "id": "ada6-bac1-ffe0-d6f7",
       "name": "Scouts",
-      "text": "This ability always takes the form **Scouts X\"**. In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following: \n- If that unit is in **strategic reserves**, you can set up that unit anywhere that is wholly within your deployment zone. \n- If that unit is wholly within your deployment zone, it can make a **scout move**. \n- If that unit is embarked within a **DEDICATED TRANSPORT** that is wholly within your deployment zone, and if every model embarked within that **DEDICATED TRANSPORT** has the Scouts ability, that **DEDICATED TRANSPORT** can make a **scout move**."
+      "text": "SCOUTS24.31\n\nThis ability always takes the form **Scouts X\"**. In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do one of the following:\n\n- If that unit is in **strategic reserves**, you can set up that unit anywhere that is wholly within your deployment zone.\n- If that unit is wholly within your deployment zone, it can make a **scout move** (see below).\n- If that unit is embarked within a ^^**Dedicated Transport**^^ that is wholly within your deployment zone, and if every model embarked within that ^^**Dedicated Transport**^^ has the **Scouts** ability, that ^^**Dedicated Transport**^^ can make a **scout move**.\n\n\r\n\r\n\r\nSCOUT MOVE24.32\n\r\n\r\n\n\r\n\r\n\r\n\r\n\r\n**MAXIMUM DISTANCE:** The **X\"** in **Scouts X\"**.\n\n**ELIGIBLE IF:** It is the Resolve Pre-battle Abilities step, and your unit is wholly within your deployment zone.\n\n**EFFECT:** Your unit moves as described in Moving (03).\n\n**AFTER MOVING:** Your unit must be more than 8\" horizontally from all enemy units."
     },
     {
       "id": "6a04-6476-b45b-aef8",
@@ -18056,7 +18094,7 @@
     {
       "id": "bec5-4288-34a6-ccfa",
       "name": "Stealth",
-      "text": "If every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the **benefit of cover** against that attack (13.08)."
+      "text": "STEALTH24.33\n\nIf every model in a unit has this ability, each time a ranged attack targets that unit, that unit has the **benefit of cover** against that attack (13.08)."
     },
     {
       "id": "1897-c22c-9597-12b1",
@@ -18072,6 +18110,37 @@
       "id": "cf93-ad4d-2f08-a79d",
       "name": "Twin-linked",
       "text": "Each time an attack is made with a **[TWIN-LINKED]** weapon, you can re-roll the **wound roll**."
+    },
+    {
+      "id": "waha-000011279",
+      "name": "Strategic Commander",
+      "text": "At the start of the battle round, if a model with this ability is your ^^**Warlord**^^, gain 1CP."
+    },
+    {
+      "id": "waha-000009894",
+      "name": "Battle Focus",
+      "text": "If your Army Faction is Asuryani, at the start of the battle round, you receive a number of Battle Focus tokens based on the battle size, as shown in the table below.\n\n**BATTLE SIZE** **BATTLE FOCUS TOKENS**\nIncursion **2**\nStrike Force **4**\nOnslaught **6**\n\nEach time one of the triggers shown in the Agile Manoeuvres section below occurs, you can spend one Battle Focus token to enable the relevant eligible unit to perform that Agile Manoeuvre. A unit is eligible to perform an Agile Manoeuvre if it has this ability and has not already performed an Agile Manoeuvre in the same phase. Unless otherwise stated, you cannot trigger the same Agile Manoeuvre more than once per phase. At the end of the battle round, all unspent Battle Focus tokens are lost.\n\nAGILE MANOEUVRES\nSWIFT AS THE WIND\n\nTRIGGER: When an eligible unit from your army is selected to make a **Normal**, **Advance** or **Fall Back move**. You can trigger this Agile Manoeuvre more than once per phase (provided a different unit performs it each time).\n\nEFFECT: Until the end of the phase, add 2\" to the Move characteristic of models in that unit.\n\nFLITTING SHADOWS\n\nTRIGGER: When an eligible unit from your army is selected to make a **Normal**, **Advance** or **Fall Back move**, is set up on the battlefield, or **declares a charge**.\n\nEFFECT: Until the end of the turn, enemy units cannot use the **Fire Overwatch** Stratagem to shoot at that unit.\n\nSTAR ENGINES\n\nTRIGGER: When an eligible ^^**Vehicle**^^ unit from your army is selected to make an Normal move.\n\nEFFECT: Until the end of the phase, add D6+1\" to the Move characteristic of models in that unit.\n\nSUDDEN STRIKE\n\nTRIGGER: When an eligible unit from your army ends a charge move.\n\nEFFECT: Until the end of the turn, each time a model in that unit makes a Pile-in or **Consolidation move**, it can move up to 6\" instead of up to 3\".\n\nOPPORTUNITY SEIZED\n\nTRIGGER: When an enemy unit ends a **Fall Back move**.\n\nEFFECT: One eligible unit from your army (excluding ^^**Titanic**^^ units) that started the phase within **Engagement Range** of that enemy unit can make a **Normal move** of up to D6+1\".\n\nFADE BACK\n\nTRIGGER: In your opponent's Shooting phase, just after an enemy unit has shot.\n\nEFFECT: One eligible unit from your army (excluding ^^**Titanic**^^ units) that was hit by one or more of those attacks can make a **Normal move** of up to D6+1\".",
+      "army": true,
+      "effects": [
+        {
+          "rule": "Battle Focus",
+          "stats": [
+            {
+              "on": "unit",
+              "stat": "M",
+              "op": "add",
+              "value": 2,
+              "fromText": true
+            }
+          ],
+          "condition": "when chosen: EFFECT: Until the end of the phase, add 2\" to the Move characteristic of models in this unit."
+        }
+      ]
+    },
+    {
+      "id": "waha-000009896",
+      "name": "Disparate Paths",
+      "text": "When mustering your army, you can include Harlequins units in your army, even though they do not have the Asuryani Faction keyword. Unless otherwise stated, you cannot select ^^**Harlequins**^^ or Ynnari as your Army Faction."
     }
   ],
   "officialChanges": [
